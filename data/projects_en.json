@@ -1,13 +1,13 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "_comment": "AUTO-GENERATED from data/projects.json by tools/translate_i18n.py.",
-  "generated_at": "2026-12-27T06:33:18Z",
+  "generated_at": "2026-12-27T07:20:01Z",
   "github_user": "EduardCY",
   "summary": {
-    "total_software": 26,
+    "total_software": 27,
     "public": 15,
-    "private": 11,
-    "active": 9,
+    "private": 12,
+    "active": 10,
     "archived": 17
   },
   "projects": [
@@ -17,8 +17,8 @@
       "category": "software",
       "sub_category": "Native Android, Health Connect& PWA",
       "domain_tags": [
-        "fullstack",
-        "mobile"
+        "mobile",
+        "fullstack"
       ],
       "origin": "personal",
       "status": "active",
@@ -477,8 +477,8 @@
       "category": "software",
       "sub_category": "Creative Tools & Image Processing",
       "domain_tags": [
-        "backend",
-        "creative"
+        "creative",
+        "backend"
       ],
       "origin": "personal",
       "status": "active",
@@ -531,9 +531,9 @@
       "category": "software",
       "sub_category": "3D Visualization & System Tools",
       "domain_tags": [
-        "creative",
         "fullstack",
-        "systems"
+        "systems",
+        "creative"
       ],
       "origin": "personal",
       "status": "active",
@@ -610,8 +610,8 @@
       "category": "software",
       "sub_category": "SaaS Web, E-commerce & Serverless",
       "domain_tags": [
-        "backend",
-        "fullstack"
+        "fullstack",
+        "backend"
       ],
       "origin": "pro",
       "status": "active",
@@ -685,8 +685,8 @@
       "category": "software",
       "sub_category": "Frontend Architecture & SSOT Automation",
       "domain_tags": [
-        "devops",
-        "fullstack"
+        "fullstack",
+        "devops"
       ],
       "origin": "personal",
       "status": "active",
@@ -834,6 +834,78 @@
       "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='VeraMarket — Marketplace Universitario Geolocalizado'><defs><linearGradient id='g-proj-sw-veramarket' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#0a101d'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-proj-sw-veramarket)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#38bdf8' font-family='monospace' font-size='9.5' font-weight='bold'>VERAMARKET-UAO</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#451a03' stroke='#f59e0b' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='8.5' font-weight='bold'>PRIVATE</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#38bdf8' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>NEXT.JS 14</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>PWA + Leaflet</text><line x1='138' y1='76' x2='148' y2='76' stroke='#38bdf8' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#38bdf8'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#818cf8' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>FASTAPI ASYNC</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>JWT &amp; OpenAPI</text><line x1='268' y1='76' x2='278' y2='76' stroke='#818cf8' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#818cf8'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>POSTGIS DB</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Spatial Index</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='206.8' height='5' fill='#3178C6'/><rect x='228.8' y='122' width='150.4' height='5' fill='#3572A5'/><rect x='379.2' y='122' width='18.8' height='5' fill='#2496ed'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>TypeScript 55% • Python 40% • Dockerfile 5%</text><text x='398' y='140' text-anchor='end' fill='#38bdf8' font-family='monospace' font-size='8'>ACTIVE • 2025 - 2026</text></svg>"
     },
     {
+      "id": "proj-sw-veramarket",
+      "repo_name": "veramarket-uao",
+      "category": "software",
+      "sub_category": "Full Stack, Geolocation & Microservices",
+      "domain_tags": [
+        "fullstack",
+        "backend"
+      ],
+      "origin": "uao",
+      "status": "active",
+      "title": "VeraMarket— Geolocated University Marketplace",
+      "tagline": "University marketplace with interactive campus map, direct negotiation and asynchronous backend",
+      "summary_executive": "Geolocated e-commerce platform designed for the UAO community. Integrates real-time spatial navigation with Leaflet/OpenStreetMap, reactive frontend in Next.js 14 and asynchronous API in FastAPI with PostgreSQL + PostGIS.",
+      "description": "Modern monorepo architecture with separation between frontend (Next.js 14 App Router, TypeScript, Tailwind CSS, Zustand, PWA) and backend (FastAPI, Pydantic v2, SQLAlchemy 2.0 async, PostgreSQL 15 + PostGIS, JWT and bcrypt).",
+      "highlights": [
+        "PostGIS geospatial indexing for on-campus delivery and commerce points.",
+        "Decoupled monorepo architecture with OpenAPI validation and Alembic migrations.",
+        "Mobile-First design aimed at PWA."
+      ],
+      "architecture_details": "Next.js 14 App Router + Zustand; FastAPI + SQLAlchemy 2.0 Async + PostGIS + Docker Compose.",
+      "architecture_nodes": [
+        {
+          "title": "NEXT.JS 14",
+          "sub": "PWA + Leaflet"
+        },
+        {
+          "title": "FASTAPI ASYNC",
+          "sub": "JWT& OpenAPI"
+        },
+        {
+          "title": "POSTGIS DB",
+          "sub": "Spatial Index"
+        }
+      ],
+      "tech_stack": [
+        "FastAPI",
+        "Next.js 14",
+        "TypeScript",
+        "PostgreSQL + PostGIS",
+        "SQLAlchemy Async",
+        "Leaflet.js",
+        "Docker"
+      ],
+      "primary_language": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "pct": 55.0
+        },
+        {
+          "name": "Python",
+          "pct": 40.0
+        },
+        {
+          "name": "Dockerfile",
+          "pct": 5.0
+        }
+      ],
+      "metrics": "Geolocation PostGIS • Monorepo • PWA Mobile-First • Private",
+      "is_private": true,
+      "visibility": "private",
+      "access_note": "Private and confidential repository (local project pending publication). Technical demonstration available upon request.",
+      "links": {
+        "contact": "mailto:eduardcriolloyule2004@gmail.com?subject=Technical%20Demo%20Request%20-%20VeraMarket"
+      },
+      "pushed_at": "2026-08-01T00:00:00Z",
+      "date": "2025 - 2026",
+      "featured": false,
+      "source": "manual",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='VeraMarket — Marketplace Universitario Geolocalizado'><defs><linearGradient id='g-proj-sw-veramarket' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#0a101d'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-proj-sw-veramarket)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#38bdf8' font-family='monospace' font-size='9.5' font-weight='bold'>VERAMARKET-UAO</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#451a03' stroke='#f59e0b' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='8.5' font-weight='bold'>PRIVATE</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#38bdf8' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>NEXT.JS 14</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>PWA + Leaflet</text><line x1='138' y1='76' x2='148' y2='76' stroke='#38bdf8' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#38bdf8'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#818cf8' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>FASTAPI ASYNC</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>JWT &amp; OpenAPI</text><line x1='268' y1='76' x2='278' y2='76' stroke='#818cf8' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#818cf8'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>POSTGIS DB</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Spatial Index</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='206.8' height='5' fill='#3178C6'/><rect x='228.8' y='122' width='150.4' height='5' fill='#3572A5'/><rect x='379.2' y='122' width='18.8' height='5' fill='#2496ed'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>TypeScript 55% • Python 40% • Dockerfile 5%</text><text x='398' y='140' text-anchor='end' fill='#38bdf8' font-family='monospace' font-size='8'>ACTIVE • 2025 - 2026</text></svg>"
+    },
+    {
       "id": "gh-app-visor-local-comics",
       "repo_name": "app-visor-local-comics",
       "category": "software",
@@ -897,8 +969,8 @@
       "category": "software",
       "sub_category": "Cybersecurity & Web Analytics",
       "domain_tags": [
-        "fullstack",
-        "systems"
+        "systems",
+        "fullstack"
       ],
       "origin": "uao",
       "status": "archived",
@@ -961,8 +1033,8 @@
       "category": "software",
       "sub_category": "PWA Serverless & Social Impact",
       "domain_tags": [
-        "backend",
-        "fullstack"
+        "fullstack",
+        "backend"
       ],
       "origin": "uao",
       "status": "archived",
@@ -1041,8 +1113,8 @@
       "category": "software",
       "sub_category": "Data Structures & Algorithms",
       "domain_tags": [
-        "fullstack",
-        "systems"
+        "systems",
+        "fullstack"
       ],
       "origin": "uao",
       "status": "archived",
@@ -1099,8 +1171,8 @@
       "category": "software",
       "sub_category": "Data Structures & Algorithms",
       "domain_tags": [
-        "fullstack",
-        "systems"
+        "systems",
+        "fullstack"
       ],
       "origin": "uao",
       "status": "archived",
@@ -1157,8 +1229,8 @@
       "category": "software",
       "sub_category": "Linear Data Structures & Memory",
       "domain_tags": [
-        "fullstack",
-        "systems"
+        "systems",
+        "fullstack"
       ],
       "origin": "uao",
       "status": "archived",
@@ -1278,8 +1350,8 @@
       "category": "software",
       "sub_category": "Cybersecurity & Virtualized Infrastructure",
       "domain_tags": [
-        "devops",
-        "systems"
+        "systems",
+        "devops"
       ],
       "origin": "uao",
       "status": "archived",
@@ -1411,8 +1483,8 @@
       "category": "software",
       "sub_category": "Graph Algorithms & Advanced Structures",
       "domain_tags": [
-        "fullstack",
-        "systems"
+        "systems",
+        "fullstack"
       ],
       "origin": "uao",
       "status": "archived",
@@ -1548,8 +1620,8 @@
       "category": "software",
       "sub_category": "Data Structures & Algorithms",
       "domain_tags": [
-        "fullstack",
-        "systems"
+        "systems",
+        "fullstack"
       ],
       "origin": "uao",
       "status": "archived",

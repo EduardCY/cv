@@ -808,8 +808,8 @@ window.CV_DATA = {
       "category": "software",
       "sub_category": "Android Nativo, Health Connect & PWA",
       "domain_tags": [
-        "fullstack",
-        "mobile"
+        "mobile",
+        "fullstack"
       ],
       "origin": "personal",
       "status": "active",
@@ -1268,8 +1268,8 @@ window.CV_DATA = {
       "category": "software",
       "sub_category": "Herramientas Creativas & Procesamiento de Imágenes",
       "domain_tags": [
-        "backend",
-        "creative"
+        "creative",
+        "backend"
       ],
       "origin": "personal",
       "status": "active",
@@ -1322,9 +1322,9 @@ window.CV_DATA = {
       "category": "software",
       "sub_category": "Visualización 3D & Herramientas de Sistema",
       "domain_tags": [
-        "creative",
         "fullstack",
-        "systems"
+        "systems",
+        "creative"
       ],
       "origin": "personal",
       "status": "active",
@@ -1401,8 +1401,8 @@ window.CV_DATA = {
       "category": "software",
       "sub_category": "SaaS Web, E-commerce & Serverless",
       "domain_tags": [
-        "backend",
-        "fullstack"
+        "fullstack",
+        "backend"
       ],
       "origin": "pro",
       "status": "active",
@@ -1476,8 +1476,8 @@ window.CV_DATA = {
       "category": "software",
       "sub_category": "Arquitectura Frontend & Automatización SSOT",
       "domain_tags": [
-        "devops",
-        "fullstack"
+        "fullstack",
+        "devops"
       ],
       "origin": "personal",
       "status": "active",
@@ -1625,6 +1625,78 @@ window.CV_DATA = {
       "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='VeraMarket — Marketplace Universitario Geolocalizado'><defs><linearGradient id='g-proj-sw-veramarket' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#0a101d'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-proj-sw-veramarket)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#38bdf8' font-family='monospace' font-size='9.5' font-weight='bold'>VERAMARKET-UAO</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#451a03' stroke='#f59e0b' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='8.5' font-weight='bold'>PRIVATE</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#38bdf8' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>NEXT.JS 14</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>PWA + Leaflet</text><line x1='138' y1='76' x2='148' y2='76' stroke='#38bdf8' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#38bdf8'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#818cf8' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>FASTAPI ASYNC</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>JWT &amp; OpenAPI</text><line x1='268' y1='76' x2='278' y2='76' stroke='#818cf8' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#818cf8'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>POSTGIS DB</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Spatial Index</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='206.8' height='5' fill='#3178C6'/><rect x='228.8' y='122' width='150.4' height='5' fill='#3572A5'/><rect x='379.2' y='122' width='18.8' height='5' fill='#2496ed'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>TypeScript 55% • Python 40% • Dockerfile 5%</text><text x='398' y='140' text-anchor='end' fill='#38bdf8' font-family='monospace' font-size='8'>ACTIVE • 2025 - 2026</text></svg>"
     },
     {
+      "id": "proj-sw-veramarket",
+      "repo_name": "veramarket-uao",
+      "category": "software",
+      "sub_category": "Full Stack, Geolocalización & Microservicios",
+      "domain_tags": [
+        "fullstack",
+        "backend"
+      ],
+      "origin": "uao",
+      "status": "active",
+      "title": "VeraMarket — Marketplace Universitario Geolocalizado",
+      "tagline": "Marketplace universitario con mapa interactivo del campus, negociación directa y backend asíncrono",
+      "summary_executive": "Plataforma de comercio electrónico geolocalizado diseñada para la comunidad UAO. Integra navegación espacial en tiempo real con Leaflet/OpenStreetMap, frontend reactivo en Next.js 14 y API asíncrona en FastAPI con PostgreSQL + PostGIS.",
+      "description": "Arquitectura monorepo moderna con separación entre frontend (Next.js 14 App Router, TypeScript, Tailwind CSS, Zustand, PWA) y backend (FastAPI, Pydantic v2, SQLAlchemy 2.0 async, PostgreSQL 15 + PostGIS, JWT y bcrypt).",
+      "highlights": [
+        "Indexación geoespacial PostGIS para puntos de entrega y comercio dentro del campus.",
+        "Arquitectura monorepo desacoplada con validación OpenAPI y migraciones Alembic.",
+        "Diseño Mobile-First orientado a PWA."
+      ],
+      "architecture_details": "Next.js 14 App Router + Zustand; FastAPI + SQLAlchemy 2.0 Async + PostGIS + Docker Compose.",
+      "architecture_nodes": [
+        {
+          "title": "NEXT.JS 14",
+          "sub": "PWA + Leaflet"
+        },
+        {
+          "title": "FASTAPI ASYNC",
+          "sub": "JWT & OpenAPI"
+        },
+        {
+          "title": "POSTGIS DB",
+          "sub": "Spatial Index"
+        }
+      ],
+      "tech_stack": [
+        "FastAPI",
+        "Next.js 14",
+        "TypeScript",
+        "PostgreSQL + PostGIS",
+        "SQLAlchemy Async",
+        "Leaflet.js",
+        "Docker"
+      ],
+      "primary_language": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "pct": 55.0
+        },
+        {
+          "name": "Python",
+          "pct": 40.0
+        },
+        {
+          "name": "Dockerfile",
+          "pct": 5.0
+        }
+      ],
+      "metrics": "Geolocalización PostGIS • Monorepo • PWA Mobile-First • Privado",
+      "is_private": true,
+      "visibility": "private",
+      "access_note": "Repositorio privado y confidencial (proyecto local aún no publicado). Demostración técnica disponible bajo solicitud.",
+      "links": {
+        "contact": "mailto:eduardcriolloyule2004@gmail.com?subject=Solicitud%20de%20Demostraci%C3%B3n%20T%C3%A9cnica%20-%20VeraMarket"
+      },
+      "pushed_at": "2026-08-01T00:00:00Z",
+      "date": "2025 - 2026",
+      "featured": false,
+      "source": "manual",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='VeraMarket — Marketplace Universitario Geolocalizado'><defs><linearGradient id='g-proj-sw-veramarket' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#0a101d'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-proj-sw-veramarket)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#38bdf8' font-family='monospace' font-size='9.5' font-weight='bold'>VERAMARKET-UAO</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#451a03' stroke='#f59e0b' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='8.5' font-weight='bold'>PRIVATE</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#38bdf8' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>NEXT.JS 14</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>PWA + Leaflet</text><line x1='138' y1='76' x2='148' y2='76' stroke='#38bdf8' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#38bdf8'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#818cf8' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>FASTAPI ASYNC</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>JWT &amp; OpenAPI</text><line x1='268' y1='76' x2='278' y2='76' stroke='#818cf8' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#818cf8'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>POSTGIS DB</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Spatial Index</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='206.8' height='5' fill='#3178C6'/><rect x='228.8' y='122' width='150.4' height='5' fill='#3572A5'/><rect x='379.2' y='122' width='18.8' height='5' fill='#2496ed'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>TypeScript 55% • Python 40% • Dockerfile 5%</text><text x='398' y='140' text-anchor='end' fill='#38bdf8' font-family='monospace' font-size='8'>ACTIVE • 2025 - 2026</text></svg>"
+    },
+    {
       "id": "gh-app-visor-local-comics",
       "repo_name": "app-visor-local-comics",
       "category": "software",
@@ -1688,8 +1760,8 @@ window.CV_DATA = {
       "category": "software",
       "sub_category": "Ciberseguridad & Análisis Web",
       "domain_tags": [
-        "fullstack",
-        "systems"
+        "systems",
+        "fullstack"
       ],
       "origin": "uao",
       "status": "archived",
@@ -1752,8 +1824,8 @@ window.CV_DATA = {
       "category": "software",
       "sub_category": "PWA Serverless & Impacto Social",
       "domain_tags": [
-        "backend",
-        "fullstack"
+        "fullstack",
+        "backend"
       ],
       "origin": "uao",
       "status": "archived",
@@ -1832,8 +1904,8 @@ window.CV_DATA = {
       "category": "software",
       "sub_category": "Estructuras de Datos & Algoritmos",
       "domain_tags": [
-        "fullstack",
-        "systems"
+        "systems",
+        "fullstack"
       ],
       "origin": "uao",
       "status": "archived",
@@ -1890,8 +1962,8 @@ window.CV_DATA = {
       "category": "software",
       "sub_category": "Estructuras de Datos & Algoritmos",
       "domain_tags": [
-        "fullstack",
-        "systems"
+        "systems",
+        "fullstack"
       ],
       "origin": "uao",
       "status": "archived",
@@ -1948,8 +2020,8 @@ window.CV_DATA = {
       "category": "software",
       "sub_category": "Estructuras de Datos Lineales & Memoria",
       "domain_tags": [
-        "fullstack",
-        "systems"
+        "systems",
+        "fullstack"
       ],
       "origin": "uao",
       "status": "archived",
@@ -2069,8 +2141,8 @@ window.CV_DATA = {
       "category": "software",
       "sub_category": "Ciberseguridad & Infraestructura Virtualizada",
       "domain_tags": [
-        "devops",
-        "systems"
+        "systems",
+        "devops"
       ],
       "origin": "uao",
       "status": "archived",
@@ -2202,8 +2274,8 @@ window.CV_DATA = {
       "category": "software",
       "sub_category": "Algoritmos de Grafos & Estructuras Avanzadas",
       "domain_tags": [
-        "fullstack",
-        "systems"
+        "systems",
+        "fullstack"
       ],
       "origin": "uao",
       "status": "archived",
@@ -2339,8 +2411,8 @@ window.CV_DATA = {
       "category": "software",
       "sub_category": "Estructuras de Datos & Algoritmos",
       "domain_tags": [
-        "fullstack",
-        "systems"
+        "systems",
+        "fullstack"
       ],
       "origin": "uao",
       "status": "archived",
@@ -2648,48 +2720,48 @@ window.CV_DATA = {
   ],
   "analytics": {
     "stats": {
-      "total": 26,
+      "total": 27,
       "public_count": 15,
-      "private_count": 11,
-      "active_count": 9,
+      "private_count": 12,
+      "active_count": 10,
       "archived_count": 17,
-      "public_pct": 57.7,
-      "private_pct": 42.3,
+      "public_pct": 55.6,
+      "private_pct": 44.4,
       "top_languages": [
         {
           "name": "HTML",
           "count": 7,
-          "pct": 26.9,
+          "pct": 25.9,
           "color": "#e34c26"
         },
         {
           "name": "JavaScript",
           "count": 7,
-          "pct": 26.9,
+          "pct": 25.9,
           "color": "#eab308"
         },
         {
           "name": "Python",
           "count": 4,
-          "pct": 15.4,
+          "pct": 14.8,
           "color": "#3572A5"
         },
         {
           "name": "TypeScript",
-          "count": 3,
-          "pct": 11.5,
+          "count": 4,
+          "pct": 14.8,
           "color": "#3178C6"
         },
         {
           "name": "Kotlin",
           "count": 1,
-          "pct": 3.8,
+          "pct": 3.7,
           "color": "#A97BFF"
         },
         {
           "name": "Jupyter Notebook",
           "count": 1,
-          "pct": 3.8,
+          "pct": 3.7,
           "color": "#DA5B0B"
         }
       ],
@@ -2698,8 +2770,8 @@ window.CV_DATA = {
           "key": "backend",
           "label_es": "Backend & APIs",
           "label_en": "Backend & APIs",
-          "count": 8,
-          "pct": 30.8,
+          "count": 9,
+          "pct": 33.3,
           "color": "#38bdf8"
         },
         {
@@ -2707,7 +2779,7 @@ window.CV_DATA = {
           "label_es": "Sistemas, Redes & EDA",
           "label_en": "Systems, Net & DSA",
           "count": 8,
-          "pct": 30.8,
+          "pct": 29.6,
           "color": "#f59e0b"
         },
         {
@@ -2715,7 +2787,7 @@ window.CV_DATA = {
           "label_es": "Cloud & DevOps",
           "label_en": "Cloud & DevOps",
           "count": 5,
-          "pct": 19.2,
+          "pct": 18.5,
           "color": "#60a5fa"
         },
         {
@@ -2723,7 +2795,7 @@ window.CV_DATA = {
           "label_es": "IA, ML & Edge AI",
           "label_en": "AI, ML & Edge AI",
           "count": 3,
-          "pct": 11.5,
+          "pct": 11.1,
           "color": "#22d3ee"
         },
         {
@@ -2731,7 +2803,7 @@ window.CV_DATA = {
           "label_es": "Android & Salud",
           "label_en": "Android & Health",
           "count": 1,
-          "pct": 3.8,
+          "pct": 3.7,
           "color": "#34d399"
         },
         {
@@ -2739,21 +2811,21 @@ window.CV_DATA = {
           "label_es": "Full Stack & SaaS",
           "label_en": "Full Stack & SaaS",
           "count": 1,
-          "pct": 3.8,
+          "pct": 3.7,
           "color": "#60a5fa"
         }
       ]
     },
-    "svg_light": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 206' class='analytics-global-svg' role='img' aria-label='PANORAMA TÉCNICO // REPOSITORIOS PÚBLICOS Y PRIVADOS'><rect width='760' height='206' rx='10' fill='#f8fafc' stroke='#e2e8f0' stroke-width='1.5'/><text x='20' y='25' fill='#64748b' font-family='monospace' font-size='9.5' font-weight='bold'>PANORAMA TÉCNICO // REPOSITORIOS PÚBLICOS Y PRIVADOS</text><line x1='20' y1='33' x2='740' y2='33' stroke='#e2e8f0' stroke-width='1'/><line x1='236' y1='42' x2='236' y2='190' stroke='#e2e8f0' stroke-width='1'/><line x1='490' y1='42' x2='490' y2='190' stroke='#e2e8f0' stroke-width='1'/><rect x='20' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='43' y='64' text-anchor='middle' fill='#3b82f6' font-family='monospace' font-size='15' font-weight='bold'>26</text><text x='43' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Total</text><rect x='72' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='95' y='64' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='15' font-weight='bold'>15</text><text x='95' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Públicos</text><rect x='124' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='147' y='64' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='15' font-weight='bold'>11</text><text x='147' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Privados</text><rect x='176' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='199' y='64' text-anchor='middle' fill='#06b6d4' font-family='monospace' font-size='15' font-weight='bold'>9</text><text x='199' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Activos</text><text x='20' y='112' fill='#0f172a' font-family='sans-serif' font-size='9.5' font-weight='bold'>Visibilidad de Repositorios</text><rect x='20' y='122' width='202' height='12' rx='6' fill='#e2e8f0'/><rect x='20' y='122' width='113.1' height='12' rx='4' fill='#10b981'/><rect x='133.1' y='122' width='82.9' height='12' rx='4' fill='#f59e0b'/><circle cx='25' cy='151' r='4' fill='#10b981'/><text x='33' y='154' fill='#64748b' font-family='sans-serif' font-size='9'>Públicos: 15 (57.7%)</text><circle cx='126' cy='151' r='4' fill='#f59e0b'/><text x='134' y='154' fill='#64748b' font-family='sans-serif' font-size='9'>Privados: 11 (42.3%)</text><text x='20' y='178' fill='#64748b' font-family='monospace' font-size='8'>● Activos: 9 | Archivados: 17</text><text x='250' y='49' fill='#0f172a' font-family='sans-serif' font-size='9.5' font-weight='bold'>Distribución por Lenguaje Principal</text><text x='250' y='67' fill='#0f172a' font-family='sans-serif' font-size='9'>HTML</text><rect x='336' y='59' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='59' width='120.0' height='10' rx='5' fill='#e34c26'/><text x='462' y='67' fill='#64748b' font-family='monospace' font-size='8.5'>7</text><text x='250' y='90' fill='#0f172a' font-family='sans-serif' font-size='9'>JavaScript</text><rect x='336' y='82' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='82' width='120.0' height='10' rx='5' fill='#eab308'/><text x='462' y='90' fill='#64748b' font-family='monospace' font-size='8.5'>7</text><text x='250' y='113' fill='#0f172a' font-family='sans-serif' font-size='9'>Python</text><rect x='336' y='105' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='105' width='68.6' height='10' rx='5' fill='#3572A5'/><text x='462' y='113' fill='#64748b' font-family='monospace' font-size='8.5'>4</text><text x='250' y='136' fill='#0f172a' font-family='sans-serif' font-size='9'>TypeScript</text><rect x='336' y='128' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='128' width='51.4' height='10' rx='5' fill='#3178C6'/><text x='462' y='136' fill='#64748b' font-family='monospace' font-size='8.5'>3</text><text x='250' y='159' fill='#0f172a' font-family='sans-serif' font-size='9'>Kotlin</text><rect x='336' y='151' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='151' width='17.1' height='10' rx='5' fill='#A97BFF'/><text x='462' y='159' fill='#64748b' font-family='monospace' font-size='8.5'>1</text><text x='250' y='182' fill='#0f172a' font-family='sans-serif' font-size='9'>Jupyter Noteb…</text><rect x='336' y='174' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='174' width='17.1' height='10' rx='5' fill='#DA5B0B'/><text x='462' y='182' fill='#64748b' font-family='monospace' font-size='8.5'>1</text><text x='505' y='49' fill='#0f172a' font-family='sans-serif' font-size='9.5' font-weight='bold'>Áreas de Ingeniería</text><text x='505' y='67' fill='#0f172a' font-family='sans-serif' font-size='9'>Backend &amp; APIs</text><rect x='614' y='59' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='59' width='95.0' height='10' rx='5' fill='#38bdf8'/><text x='715' y='67' fill='#64748b' font-family='monospace' font-size='8.5'>8</text><text x='505' y='90' fill='#0f172a' font-family='sans-serif' font-size='9'>Sistemas, Redes &amp;…</text><rect x='614' y='82' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='82' width='95.0' height='10' rx='5' fill='#f59e0b'/><text x='715' y='90' fill='#64748b' font-family='monospace' font-size='8.5'>8</text><text x='505' y='113' fill='#0f172a' font-family='sans-serif' font-size='9'>Cloud &amp; DevOps</text><rect x='614' y='105' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='105' width='59.4' height='10' rx='5' fill='#60a5fa'/><text x='715' y='113' fill='#64748b' font-family='monospace' font-size='8.5'>5</text><text x='505' y='136' fill='#0f172a' font-family='sans-serif' font-size='9'>IA, ML &amp; Edge AI</text><rect x='614' y='128' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='128' width='35.6' height='10' rx='5' fill='#22d3ee'/><text x='715' y='136' fill='#64748b' font-family='monospace' font-size='8.5'>3</text><text x='505' y='159' fill='#0f172a' font-family='sans-serif' font-size='9'>Android &amp; Salud</text><rect x='614' y='151' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='151' width='11.9' height='10' rx='5' fill='#34d399'/><text x='715' y='159' fill='#64748b' font-family='monospace' font-size='8.5'>1</text><text x='505' y='182' fill='#0f172a' font-family='sans-serif' font-size='9'>Full Stack &amp; SaaS</text><rect x='614' y='174' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='174' width='11.9' height='10' rx='5' fill='#60a5fa'/><text x='715' y='182' fill='#64748b' font-family='monospace' font-size='8.5'>1</text></svg>",
-    "svg_dark": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 206' class='analytics-global-svg' role='img' aria-label='PANORAMA TÉCNICO // REPOSITORIOS PÚBLICOS Y PRIVADOS'><rect width='760' height='206' rx='10' fill='#0d1321' stroke='#28354f' stroke-width='1.5'/><text x='20' y='25' fill='#94a3b8' font-family='monospace' font-size='9.5' font-weight='bold'>PANORAMA TÉCNICO // REPOSITORIOS PÚBLICOS Y PRIVADOS</text><line x1='20' y1='33' x2='740' y2='33' stroke='#28354f' stroke-width='1'/><line x1='236' y1='42' x2='236' y2='190' stroke='#28354f' stroke-width='1'/><line x1='490' y1='42' x2='490' y2='190' stroke='#28354f' stroke-width='1'/><rect x='20' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='43' y='64' text-anchor='middle' fill='#3b82f6' font-family='monospace' font-size='15' font-weight='bold'>26</text><text x='43' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Total</text><rect x='72' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='95' y='64' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='15' font-weight='bold'>15</text><text x='95' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Públicos</text><rect x='124' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='147' y='64' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='15' font-weight='bold'>11</text><text x='147' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Privados</text><rect x='176' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='199' y='64' text-anchor='middle' fill='#06b6d4' font-family='monospace' font-size='15' font-weight='bold'>9</text><text x='199' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Activos</text><text x='20' y='112' fill='#f1f5f9' font-family='sans-serif' font-size='9.5' font-weight='bold'>Visibilidad de Repositorios</text><rect x='20' y='122' width='202' height='12' rx='6' fill='#1e293b'/><rect x='20' y='122' width='113.1' height='12' rx='4' fill='#10b981'/><rect x='133.1' y='122' width='82.9' height='12' rx='4' fill='#f59e0b'/><circle cx='25' cy='151' r='4' fill='#10b981'/><text x='33' y='154' fill='#94a3b8' font-family='sans-serif' font-size='9'>Públicos: 15 (57.7%)</text><circle cx='126' cy='151' r='4' fill='#f59e0b'/><text x='134' y='154' fill='#94a3b8' font-family='sans-serif' font-size='9'>Privados: 11 (42.3%)</text><text x='20' y='178' fill='#94a3b8' font-family='monospace' font-size='8'>● Activos: 9 | Archivados: 17</text><text x='250' y='49' fill='#f1f5f9' font-family='sans-serif' font-size='9.5' font-weight='bold'>Distribución por Lenguaje Principal</text><text x='250' y='67' fill='#f1f5f9' font-family='sans-serif' font-size='9'>HTML</text><rect x='336' y='59' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='59' width='120.0' height='10' rx='5' fill='#e34c26'/><text x='462' y='67' fill='#94a3b8' font-family='monospace' font-size='8.5'>7</text><text x='250' y='90' fill='#f1f5f9' font-family='sans-serif' font-size='9'>JavaScript</text><rect x='336' y='82' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='82' width='120.0' height='10' rx='5' fill='#eab308'/><text x='462' y='90' fill='#94a3b8' font-family='monospace' font-size='8.5'>7</text><text x='250' y='113' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Python</text><rect x='336' y='105' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='105' width='68.6' height='10' rx='5' fill='#3572A5'/><text x='462' y='113' fill='#94a3b8' font-family='monospace' font-size='8.5'>4</text><text x='250' y='136' fill='#f1f5f9' font-family='sans-serif' font-size='9'>TypeScript</text><rect x='336' y='128' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='128' width='51.4' height='10' rx='5' fill='#3178C6'/><text x='462' y='136' fill='#94a3b8' font-family='monospace' font-size='8.5'>3</text><text x='250' y='159' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Kotlin</text><rect x='336' y='151' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='151' width='17.1' height='10' rx='5' fill='#A97BFF'/><text x='462' y='159' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text><text x='250' y='182' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Jupyter Noteb…</text><rect x='336' y='174' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='174' width='17.1' height='10' rx='5' fill='#DA5B0B'/><text x='462' y='182' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text><text x='505' y='49' fill='#f1f5f9' font-family='sans-serif' font-size='9.5' font-weight='bold'>Áreas de Ingeniería</text><text x='505' y='67' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Backend &amp; APIs</text><rect x='614' y='59' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='59' width='95.0' height='10' rx='5' fill='#38bdf8'/><text x='715' y='67' fill='#94a3b8' font-family='monospace' font-size='8.5'>8</text><text x='505' y='90' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Sistemas, Redes &amp;…</text><rect x='614' y='82' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='82' width='95.0' height='10' rx='5' fill='#f59e0b'/><text x='715' y='90' fill='#94a3b8' font-family='monospace' font-size='8.5'>8</text><text x='505' y='113' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Cloud &amp; DevOps</text><rect x='614' y='105' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='105' width='59.4' height='10' rx='5' fill='#60a5fa'/><text x='715' y='113' fill='#94a3b8' font-family='monospace' font-size='8.5'>5</text><text x='505' y='136' fill='#f1f5f9' font-family='sans-serif' font-size='9'>IA, ML &amp; Edge AI</text><rect x='614' y='128' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='128' width='35.6' height='10' rx='5' fill='#22d3ee'/><text x='715' y='136' fill='#94a3b8' font-family='monospace' font-size='8.5'>3</text><text x='505' y='159' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Android &amp; Salud</text><rect x='614' y='151' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='151' width='11.9' height='10' rx='5' fill='#34d399'/><text x='715' y='159' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text><text x='505' y='182' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Full Stack &amp; SaaS</text><rect x='614' y='174' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='174' width='11.9' height='10' rx='5' fill='#60a5fa'/><text x='715' y='182' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text></svg>"
+    "svg_light": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 206' class='analytics-global-svg' role='img' aria-label='PANORAMA TÉCNICO // REPOSITORIOS PÚBLICOS Y PRIVADOS'><rect width='760' height='206' rx='10' fill='#f8fafc' stroke='#e2e8f0' stroke-width='1.5'/><text x='20' y='25' fill='#64748b' font-family='monospace' font-size='9.5' font-weight='bold'>PANORAMA TÉCNICO // REPOSITORIOS PÚBLICOS Y PRIVADOS</text><line x1='20' y1='33' x2='740' y2='33' stroke='#e2e8f0' stroke-width='1'/><line x1='236' y1='42' x2='236' y2='190' stroke='#e2e8f0' stroke-width='1'/><line x1='490' y1='42' x2='490' y2='190' stroke='#e2e8f0' stroke-width='1'/><rect x='20' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='43' y='64' text-anchor='middle' fill='#3b82f6' font-family='monospace' font-size='15' font-weight='bold'>27</text><text x='43' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Total</text><rect x='72' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='95' y='64' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='15' font-weight='bold'>15</text><text x='95' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Públicos</text><rect x='124' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='147' y='64' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='15' font-weight='bold'>12</text><text x='147' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Privados</text><rect x='176' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='199' y='64' text-anchor='middle' fill='#06b6d4' font-family='monospace' font-size='15' font-weight='bold'>10</text><text x='199' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Activos</text><text x='20' y='112' fill='#0f172a' font-family='sans-serif' font-size='9.5' font-weight='bold'>Visibilidad de Repositorios</text><rect x='20' y='122' width='202' height='12' rx='6' fill='#e2e8f0'/><rect x='20' y='122' width='108.9' height='12' rx='4' fill='#10b981'/><rect x='128.9' y='122' width='87.1' height='12' rx='4' fill='#f59e0b'/><circle cx='25' cy='151' r='4' fill='#10b981'/><text x='33' y='154' fill='#64748b' font-family='sans-serif' font-size='9'>Públicos: 15 (55.6%)</text><circle cx='126' cy='151' r='4' fill='#f59e0b'/><text x='134' y='154' fill='#64748b' font-family='sans-serif' font-size='9'>Privados: 12 (44.4%)</text><text x='20' y='178' fill='#64748b' font-family='monospace' font-size='8'>● Activos: 10 | Archivados: 17</text><text x='250' y='49' fill='#0f172a' font-family='sans-serif' font-size='9.5' font-weight='bold'>Distribución por Lenguaje Principal</text><text x='250' y='67' fill='#0f172a' font-family='sans-serif' font-size='9'>HTML</text><rect x='336' y='59' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='59' width='120.0' height='10' rx='5' fill='#e34c26'/><text x='462' y='67' fill='#64748b' font-family='monospace' font-size='8.5'>7</text><text x='250' y='90' fill='#0f172a' font-family='sans-serif' font-size='9'>JavaScript</text><rect x='336' y='82' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='82' width='120.0' height='10' rx='5' fill='#eab308'/><text x='462' y='90' fill='#64748b' font-family='monospace' font-size='8.5'>7</text><text x='250' y='113' fill='#0f172a' font-family='sans-serif' font-size='9'>Python</text><rect x='336' y='105' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='105' width='68.6' height='10' rx='5' fill='#3572A5'/><text x='462' y='113' fill='#64748b' font-family='monospace' font-size='8.5'>4</text><text x='250' y='136' fill='#0f172a' font-family='sans-serif' font-size='9'>TypeScript</text><rect x='336' y='128' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='128' width='68.6' height='10' rx='5' fill='#3178C6'/><text x='462' y='136' fill='#64748b' font-family='monospace' font-size='8.5'>4</text><text x='250' y='159' fill='#0f172a' font-family='sans-serif' font-size='9'>Kotlin</text><rect x='336' y='151' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='151' width='17.1' height='10' rx='5' fill='#A97BFF'/><text x='462' y='159' fill='#64748b' font-family='monospace' font-size='8.5'>1</text><text x='250' y='182' fill='#0f172a' font-family='sans-serif' font-size='9'>Jupyter Noteb…</text><rect x='336' y='174' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='174' width='17.1' height='10' rx='5' fill='#DA5B0B'/><text x='462' y='182' fill='#64748b' font-family='monospace' font-size='8.5'>1</text><text x='505' y='49' fill='#0f172a' font-family='sans-serif' font-size='9.5' font-weight='bold'>Áreas de Ingeniería</text><text x='505' y='67' fill='#0f172a' font-family='sans-serif' font-size='9'>Backend &amp; APIs</text><rect x='614' y='59' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='59' width='95.0' height='10' rx='5' fill='#38bdf8'/><text x='715' y='67' fill='#64748b' font-family='monospace' font-size='8.5'>9</text><text x='505' y='90' fill='#0f172a' font-family='sans-serif' font-size='9'>Sistemas, Redes &amp;…</text><rect x='614' y='82' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='82' width='84.4' height='10' rx='5' fill='#f59e0b'/><text x='715' y='90' fill='#64748b' font-family='monospace' font-size='8.5'>8</text><text x='505' y='113' fill='#0f172a' font-family='sans-serif' font-size='9'>Cloud &amp; DevOps</text><rect x='614' y='105' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='105' width='52.8' height='10' rx='5' fill='#60a5fa'/><text x='715' y='113' fill='#64748b' font-family='monospace' font-size='8.5'>5</text><text x='505' y='136' fill='#0f172a' font-family='sans-serif' font-size='9'>IA, ML &amp; Edge AI</text><rect x='614' y='128' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='128' width='31.7' height='10' rx='5' fill='#22d3ee'/><text x='715' y='136' fill='#64748b' font-family='monospace' font-size='8.5'>3</text><text x='505' y='159' fill='#0f172a' font-family='sans-serif' font-size='9'>Android &amp; Salud</text><rect x='614' y='151' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='151' width='10.6' height='10' rx='5' fill='#34d399'/><text x='715' y='159' fill='#64748b' font-family='monospace' font-size='8.5'>1</text><text x='505' y='182' fill='#0f172a' font-family='sans-serif' font-size='9'>Full Stack &amp; SaaS</text><rect x='614' y='174' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='174' width='10.6' height='10' rx='5' fill='#60a5fa'/><text x='715' y='182' fill='#64748b' font-family='monospace' font-size='8.5'>1</text></svg>",
+    "svg_dark": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 206' class='analytics-global-svg' role='img' aria-label='PANORAMA TÉCNICO // REPOSITORIOS PÚBLICOS Y PRIVADOS'><rect width='760' height='206' rx='10' fill='#0d1321' stroke='#28354f' stroke-width='1.5'/><text x='20' y='25' fill='#94a3b8' font-family='monospace' font-size='9.5' font-weight='bold'>PANORAMA TÉCNICO // REPOSITORIOS PÚBLICOS Y PRIVADOS</text><line x1='20' y1='33' x2='740' y2='33' stroke='#28354f' stroke-width='1'/><line x1='236' y1='42' x2='236' y2='190' stroke='#28354f' stroke-width='1'/><line x1='490' y1='42' x2='490' y2='190' stroke='#28354f' stroke-width='1'/><rect x='20' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='43' y='64' text-anchor='middle' fill='#3b82f6' font-family='monospace' font-size='15' font-weight='bold'>27</text><text x='43' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Total</text><rect x='72' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='95' y='64' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='15' font-weight='bold'>15</text><text x='95' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Públicos</text><rect x='124' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='147' y='64' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='15' font-weight='bold'>12</text><text x='147' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Privados</text><rect x='176' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='199' y='64' text-anchor='middle' fill='#06b6d4' font-family='monospace' font-size='15' font-weight='bold'>10</text><text x='199' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Activos</text><text x='20' y='112' fill='#f1f5f9' font-family='sans-serif' font-size='9.5' font-weight='bold'>Visibilidad de Repositorios</text><rect x='20' y='122' width='202' height='12' rx='6' fill='#1e293b'/><rect x='20' y='122' width='108.9' height='12' rx='4' fill='#10b981'/><rect x='128.9' y='122' width='87.1' height='12' rx='4' fill='#f59e0b'/><circle cx='25' cy='151' r='4' fill='#10b981'/><text x='33' y='154' fill='#94a3b8' font-family='sans-serif' font-size='9'>Públicos: 15 (55.6%)</text><circle cx='126' cy='151' r='4' fill='#f59e0b'/><text x='134' y='154' fill='#94a3b8' font-family='sans-serif' font-size='9'>Privados: 12 (44.4%)</text><text x='20' y='178' fill='#94a3b8' font-family='monospace' font-size='8'>● Activos: 10 | Archivados: 17</text><text x='250' y='49' fill='#f1f5f9' font-family='sans-serif' font-size='9.5' font-weight='bold'>Distribución por Lenguaje Principal</text><text x='250' y='67' fill='#f1f5f9' font-family='sans-serif' font-size='9'>HTML</text><rect x='336' y='59' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='59' width='120.0' height='10' rx='5' fill='#e34c26'/><text x='462' y='67' fill='#94a3b8' font-family='monospace' font-size='8.5'>7</text><text x='250' y='90' fill='#f1f5f9' font-family='sans-serif' font-size='9'>JavaScript</text><rect x='336' y='82' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='82' width='120.0' height='10' rx='5' fill='#eab308'/><text x='462' y='90' fill='#94a3b8' font-family='monospace' font-size='8.5'>7</text><text x='250' y='113' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Python</text><rect x='336' y='105' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='105' width='68.6' height='10' rx='5' fill='#3572A5'/><text x='462' y='113' fill='#94a3b8' font-family='monospace' font-size='8.5'>4</text><text x='250' y='136' fill='#f1f5f9' font-family='sans-serif' font-size='9'>TypeScript</text><rect x='336' y='128' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='128' width='68.6' height='10' rx='5' fill='#3178C6'/><text x='462' y='136' fill='#94a3b8' font-family='monospace' font-size='8.5'>4</text><text x='250' y='159' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Kotlin</text><rect x='336' y='151' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='151' width='17.1' height='10' rx='5' fill='#A97BFF'/><text x='462' y='159' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text><text x='250' y='182' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Jupyter Noteb…</text><rect x='336' y='174' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='174' width='17.1' height='10' rx='5' fill='#DA5B0B'/><text x='462' y='182' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text><text x='505' y='49' fill='#f1f5f9' font-family='sans-serif' font-size='9.5' font-weight='bold'>Áreas de Ingeniería</text><text x='505' y='67' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Backend &amp; APIs</text><rect x='614' y='59' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='59' width='95.0' height='10' rx='5' fill='#38bdf8'/><text x='715' y='67' fill='#94a3b8' font-family='monospace' font-size='8.5'>9</text><text x='505' y='90' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Sistemas, Redes &amp;…</text><rect x='614' y='82' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='82' width='84.4' height='10' rx='5' fill='#f59e0b'/><text x='715' y='90' fill='#94a3b8' font-family='monospace' font-size='8.5'>8</text><text x='505' y='113' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Cloud &amp; DevOps</text><rect x='614' y='105' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='105' width='52.8' height='10' rx='5' fill='#60a5fa'/><text x='715' y='113' fill='#94a3b8' font-family='monospace' font-size='8.5'>5</text><text x='505' y='136' fill='#f1f5f9' font-family='sans-serif' font-size='9'>IA, ML &amp; Edge AI</text><rect x='614' y='128' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='128' width='31.7' height='10' rx='5' fill='#22d3ee'/><text x='715' y='136' fill='#94a3b8' font-family='monospace' font-size='8.5'>3</text><text x='505' y='159' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Android &amp; Salud</text><rect x='614' y='151' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='151' width='10.6' height='10' rx='5' fill='#34d399'/><text x='715' y='159' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text><text x='505' y='182' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Full Stack &amp; SaaS</text><rect x='614' y='174' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='174' width='10.6' height='10' rx='5' fill='#60a5fa'/><text x='715' y='182' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text></svg>"
   },
   "meta": {
-    "generated_at": "2026-12-27T06:51:01Z",
+    "generated_at": "2026-12-27T07:20:03Z",
     "projects_summary": {
-      "total_software": 26,
+      "total_software": 27,
       "public": 15,
-      "private": 11,
-      "active": 9,
+      "private": 12,
+      "active": 10,
       "archived": 17
     },
     "certifications_count": 18,
@@ -3563,8 +3635,8 @@ window.CV_DATA = {
         "category": "software",
         "sub_category": "Android Nativo, Health Connect & PWA",
         "domain_tags": [
-          "fullstack",
-          "mobile"
+          "mobile",
+          "fullstack"
         ],
         "origin": "personal",
         "status": "active",
@@ -4023,8 +4095,8 @@ window.CV_DATA = {
         "category": "software",
         "sub_category": "Herramientas Creativas & Procesamiento de Imágenes",
         "domain_tags": [
-          "backend",
-          "creative"
+          "creative",
+          "backend"
         ],
         "origin": "personal",
         "status": "active",
@@ -4077,9 +4149,9 @@ window.CV_DATA = {
         "category": "software",
         "sub_category": "Visualización 3D & Herramientas de Sistema",
         "domain_tags": [
-          "creative",
           "fullstack",
-          "systems"
+          "systems",
+          "creative"
         ],
         "origin": "personal",
         "status": "active",
@@ -4156,8 +4228,8 @@ window.CV_DATA = {
         "category": "software",
         "sub_category": "SaaS Web, E-commerce & Serverless",
         "domain_tags": [
-          "backend",
-          "fullstack"
+          "fullstack",
+          "backend"
         ],
         "origin": "pro",
         "status": "active",
@@ -4231,8 +4303,8 @@ window.CV_DATA = {
         "category": "software",
         "sub_category": "Arquitectura Frontend & Automatización SSOT",
         "domain_tags": [
-          "devops",
-          "fullstack"
+          "fullstack",
+          "devops"
         ],
         "origin": "personal",
         "status": "active",
@@ -4380,6 +4452,78 @@ window.CV_DATA = {
         "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='VeraMarket — Marketplace Universitario Geolocalizado'><defs><linearGradient id='g-proj-sw-veramarket' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#0a101d'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-proj-sw-veramarket)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#38bdf8' font-family='monospace' font-size='9.5' font-weight='bold'>VERAMARKET-UAO</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#451a03' stroke='#f59e0b' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='8.5' font-weight='bold'>PRIVATE</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#38bdf8' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>NEXT.JS 14</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>PWA + Leaflet</text><line x1='138' y1='76' x2='148' y2='76' stroke='#38bdf8' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#38bdf8'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#818cf8' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>FASTAPI ASYNC</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>JWT &amp; OpenAPI</text><line x1='268' y1='76' x2='278' y2='76' stroke='#818cf8' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#818cf8'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>POSTGIS DB</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Spatial Index</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='206.8' height='5' fill='#3178C6'/><rect x='228.8' y='122' width='150.4' height='5' fill='#3572A5'/><rect x='379.2' y='122' width='18.8' height='5' fill='#2496ed'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>TypeScript 55% • Python 40% • Dockerfile 5%</text><text x='398' y='140' text-anchor='end' fill='#38bdf8' font-family='monospace' font-size='8'>ACTIVE • 2025 - 2026</text></svg>"
       },
       {
+        "id": "proj-sw-veramarket",
+        "repo_name": "veramarket-uao",
+        "category": "software",
+        "sub_category": "Full Stack, Geolocalización & Microservicios",
+        "domain_tags": [
+          "fullstack",
+          "backend"
+        ],
+        "origin": "uao",
+        "status": "active",
+        "title": "VeraMarket — Marketplace Universitario Geolocalizado",
+        "tagline": "Marketplace universitario con mapa interactivo del campus, negociación directa y backend asíncrono",
+        "summary_executive": "Plataforma de comercio electrónico geolocalizado diseñada para la comunidad UAO. Integra navegación espacial en tiempo real con Leaflet/OpenStreetMap, frontend reactivo en Next.js 14 y API asíncrona en FastAPI con PostgreSQL + PostGIS.",
+        "description": "Arquitectura monorepo moderna con separación entre frontend (Next.js 14 App Router, TypeScript, Tailwind CSS, Zustand, PWA) y backend (FastAPI, Pydantic v2, SQLAlchemy 2.0 async, PostgreSQL 15 + PostGIS, JWT y bcrypt).",
+        "highlights": [
+          "Indexación geoespacial PostGIS para puntos de entrega y comercio dentro del campus.",
+          "Arquitectura monorepo desacoplada con validación OpenAPI y migraciones Alembic.",
+          "Diseño Mobile-First orientado a PWA."
+        ],
+        "architecture_details": "Next.js 14 App Router + Zustand; FastAPI + SQLAlchemy 2.0 Async + PostGIS + Docker Compose.",
+        "architecture_nodes": [
+          {
+            "title": "NEXT.JS 14",
+            "sub": "PWA + Leaflet"
+          },
+          {
+            "title": "FASTAPI ASYNC",
+            "sub": "JWT & OpenAPI"
+          },
+          {
+            "title": "POSTGIS DB",
+            "sub": "Spatial Index"
+          }
+        ],
+        "tech_stack": [
+          "FastAPI",
+          "Next.js 14",
+          "TypeScript",
+          "PostgreSQL + PostGIS",
+          "SQLAlchemy Async",
+          "Leaflet.js",
+          "Docker"
+        ],
+        "primary_language": "TypeScript",
+        "languages": [
+          {
+            "name": "TypeScript",
+            "pct": 55.0
+          },
+          {
+            "name": "Python",
+            "pct": 40.0
+          },
+          {
+            "name": "Dockerfile",
+            "pct": 5.0
+          }
+        ],
+        "metrics": "Geolocalización PostGIS • Monorepo • PWA Mobile-First • Privado",
+        "is_private": true,
+        "visibility": "private",
+        "access_note": "Repositorio privado y confidencial (proyecto local aún no publicado). Demostración técnica disponible bajo solicitud.",
+        "links": {
+          "contact": "mailto:eduardcriolloyule2004@gmail.com?subject=Solicitud%20de%20Demostraci%C3%B3n%20T%C3%A9cnica%20-%20VeraMarket"
+        },
+        "pushed_at": "2026-08-01T00:00:00Z",
+        "date": "2025 - 2026",
+        "featured": false,
+        "source": "manual",
+        "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='VeraMarket — Marketplace Universitario Geolocalizado'><defs><linearGradient id='g-proj-sw-veramarket' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#0a101d'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-proj-sw-veramarket)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#38bdf8' font-family='monospace' font-size='9.5' font-weight='bold'>VERAMARKET-UAO</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#451a03' stroke='#f59e0b' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='8.5' font-weight='bold'>PRIVATE</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#38bdf8' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>NEXT.JS 14</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>PWA + Leaflet</text><line x1='138' y1='76' x2='148' y2='76' stroke='#38bdf8' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#38bdf8'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#818cf8' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>FASTAPI ASYNC</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>JWT &amp; OpenAPI</text><line x1='268' y1='76' x2='278' y2='76' stroke='#818cf8' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#818cf8'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>POSTGIS DB</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Spatial Index</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='206.8' height='5' fill='#3178C6'/><rect x='228.8' y='122' width='150.4' height='5' fill='#3572A5'/><rect x='379.2' y='122' width='18.8' height='5' fill='#2496ed'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>TypeScript 55% • Python 40% • Dockerfile 5%</text><text x='398' y='140' text-anchor='end' fill='#38bdf8' font-family='monospace' font-size='8'>ACTIVE • 2025 - 2026</text></svg>"
+      },
+      {
         "id": "gh-app-visor-local-comics",
         "repo_name": "app-visor-local-comics",
         "category": "software",
@@ -4443,8 +4587,8 @@ window.CV_DATA = {
         "category": "software",
         "sub_category": "Ciberseguridad & Análisis Web",
         "domain_tags": [
-          "fullstack",
-          "systems"
+          "systems",
+          "fullstack"
         ],
         "origin": "uao",
         "status": "archived",
@@ -4507,8 +4651,8 @@ window.CV_DATA = {
         "category": "software",
         "sub_category": "PWA Serverless & Impacto Social",
         "domain_tags": [
-          "backend",
-          "fullstack"
+          "fullstack",
+          "backend"
         ],
         "origin": "uao",
         "status": "archived",
@@ -4587,8 +4731,8 @@ window.CV_DATA = {
         "category": "software",
         "sub_category": "Estructuras de Datos & Algoritmos",
         "domain_tags": [
-          "fullstack",
-          "systems"
+          "systems",
+          "fullstack"
         ],
         "origin": "uao",
         "status": "archived",
@@ -4645,8 +4789,8 @@ window.CV_DATA = {
         "category": "software",
         "sub_category": "Estructuras de Datos & Algoritmos",
         "domain_tags": [
-          "fullstack",
-          "systems"
+          "systems",
+          "fullstack"
         ],
         "origin": "uao",
         "status": "archived",
@@ -4703,8 +4847,8 @@ window.CV_DATA = {
         "category": "software",
         "sub_category": "Estructuras de Datos Lineales & Memoria",
         "domain_tags": [
-          "fullstack",
-          "systems"
+          "systems",
+          "fullstack"
         ],
         "origin": "uao",
         "status": "archived",
@@ -4824,8 +4968,8 @@ window.CV_DATA = {
         "category": "software",
         "sub_category": "Ciberseguridad & Infraestructura Virtualizada",
         "domain_tags": [
-          "devops",
-          "systems"
+          "systems",
+          "devops"
         ],
         "origin": "uao",
         "status": "archived",
@@ -4957,8 +5101,8 @@ window.CV_DATA = {
         "category": "software",
         "sub_category": "Algoritmos de Grafos & Estructuras Avanzadas",
         "domain_tags": [
-          "fullstack",
-          "systems"
+          "systems",
+          "fullstack"
         ],
         "origin": "uao",
         "status": "archived",
@@ -5094,8 +5238,8 @@ window.CV_DATA = {
         "category": "software",
         "sub_category": "Estructuras de Datos & Algoritmos",
         "domain_tags": [
-          "fullstack",
-          "systems"
+          "systems",
+          "fullstack"
         ],
         "origin": "uao",
         "status": "archived",
@@ -5403,48 +5547,48 @@ window.CV_DATA = {
     ],
     "analytics": {
       "stats": {
-        "total": 26,
+        "total": 27,
         "public_count": 15,
-        "private_count": 11,
-        "active_count": 9,
+        "private_count": 12,
+        "active_count": 10,
         "archived_count": 17,
-        "public_pct": 57.7,
-        "private_pct": 42.3,
+        "public_pct": 55.6,
+        "private_pct": 44.4,
         "top_languages": [
           {
             "name": "HTML",
             "count": 7,
-            "pct": 26.9,
+            "pct": 25.9,
             "color": "#e34c26"
           },
           {
             "name": "JavaScript",
             "count": 7,
-            "pct": 26.9,
+            "pct": 25.9,
             "color": "#eab308"
           },
           {
             "name": "Python",
             "count": 4,
-            "pct": 15.4,
+            "pct": 14.8,
             "color": "#3572A5"
           },
           {
             "name": "TypeScript",
-            "count": 3,
-            "pct": 11.5,
+            "count": 4,
+            "pct": 14.8,
             "color": "#3178C6"
           },
           {
             "name": "Kotlin",
             "count": 1,
-            "pct": 3.8,
+            "pct": 3.7,
             "color": "#A97BFF"
           },
           {
             "name": "Jupyter Notebook",
             "count": 1,
-            "pct": 3.8,
+            "pct": 3.7,
             "color": "#DA5B0B"
           }
         ],
@@ -5453,8 +5597,8 @@ window.CV_DATA = {
             "key": "backend",
             "label_es": "Backend & APIs",
             "label_en": "Backend & APIs",
-            "count": 8,
-            "pct": 30.8,
+            "count": 9,
+            "pct": 33.3,
             "color": "#38bdf8"
           },
           {
@@ -5462,7 +5606,7 @@ window.CV_DATA = {
             "label_es": "Sistemas, Redes & EDA",
             "label_en": "Systems, Net & DSA",
             "count": 8,
-            "pct": 30.8,
+            "pct": 29.6,
             "color": "#f59e0b"
           },
           {
@@ -5470,7 +5614,7 @@ window.CV_DATA = {
             "label_es": "Cloud & DevOps",
             "label_en": "Cloud & DevOps",
             "count": 5,
-            "pct": 19.2,
+            "pct": 18.5,
             "color": "#60a5fa"
           },
           {
@@ -5478,7 +5622,7 @@ window.CV_DATA = {
             "label_es": "IA, ML & Edge AI",
             "label_en": "AI, ML & Edge AI",
             "count": 3,
-            "pct": 11.5,
+            "pct": 11.1,
             "color": "#22d3ee"
           },
           {
@@ -5486,7 +5630,7 @@ window.CV_DATA = {
             "label_es": "Android & Salud",
             "label_en": "Android & Health",
             "count": 1,
-            "pct": 3.8,
+            "pct": 3.7,
             "color": "#34d399"
           },
           {
@@ -5494,21 +5638,21 @@ window.CV_DATA = {
             "label_es": "Full Stack & SaaS",
             "label_en": "Full Stack & SaaS",
             "count": 1,
-            "pct": 3.8,
+            "pct": 3.7,
             "color": "#60a5fa"
           }
         ]
       },
-      "svg_light": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 206' class='analytics-global-svg' role='img' aria-label='PANORAMA TÉCNICO // REPOSITORIOS PÚBLICOS Y PRIVADOS'><rect width='760' height='206' rx='10' fill='#f8fafc' stroke='#e2e8f0' stroke-width='1.5'/><text x='20' y='25' fill='#64748b' font-family='monospace' font-size='9.5' font-weight='bold'>PANORAMA TÉCNICO // REPOSITORIOS PÚBLICOS Y PRIVADOS</text><line x1='20' y1='33' x2='740' y2='33' stroke='#e2e8f0' stroke-width='1'/><line x1='236' y1='42' x2='236' y2='190' stroke='#e2e8f0' stroke-width='1'/><line x1='490' y1='42' x2='490' y2='190' stroke='#e2e8f0' stroke-width='1'/><rect x='20' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='43' y='64' text-anchor='middle' fill='#3b82f6' font-family='monospace' font-size='15' font-weight='bold'>26</text><text x='43' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Total</text><rect x='72' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='95' y='64' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='15' font-weight='bold'>15</text><text x='95' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Públicos</text><rect x='124' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='147' y='64' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='15' font-weight='bold'>11</text><text x='147' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Privados</text><rect x='176' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='199' y='64' text-anchor='middle' fill='#06b6d4' font-family='monospace' font-size='15' font-weight='bold'>9</text><text x='199' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Activos</text><text x='20' y='112' fill='#0f172a' font-family='sans-serif' font-size='9.5' font-weight='bold'>Visibilidad de Repositorios</text><rect x='20' y='122' width='202' height='12' rx='6' fill='#e2e8f0'/><rect x='20' y='122' width='113.1' height='12' rx='4' fill='#10b981'/><rect x='133.1' y='122' width='82.9' height='12' rx='4' fill='#f59e0b'/><circle cx='25' cy='151' r='4' fill='#10b981'/><text x='33' y='154' fill='#64748b' font-family='sans-serif' font-size='9'>Públicos: 15 (57.7%)</text><circle cx='126' cy='151' r='4' fill='#f59e0b'/><text x='134' y='154' fill='#64748b' font-family='sans-serif' font-size='9'>Privados: 11 (42.3%)</text><text x='20' y='178' fill='#64748b' font-family='monospace' font-size='8'>● Activos: 9 | Archivados: 17</text><text x='250' y='49' fill='#0f172a' font-family='sans-serif' font-size='9.5' font-weight='bold'>Distribución por Lenguaje Principal</text><text x='250' y='67' fill='#0f172a' font-family='sans-serif' font-size='9'>HTML</text><rect x='336' y='59' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='59' width='120.0' height='10' rx='5' fill='#e34c26'/><text x='462' y='67' fill='#64748b' font-family='monospace' font-size='8.5'>7</text><text x='250' y='90' fill='#0f172a' font-family='sans-serif' font-size='9'>JavaScript</text><rect x='336' y='82' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='82' width='120.0' height='10' rx='5' fill='#eab308'/><text x='462' y='90' fill='#64748b' font-family='monospace' font-size='8.5'>7</text><text x='250' y='113' fill='#0f172a' font-family='sans-serif' font-size='9'>Python</text><rect x='336' y='105' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='105' width='68.6' height='10' rx='5' fill='#3572A5'/><text x='462' y='113' fill='#64748b' font-family='monospace' font-size='8.5'>4</text><text x='250' y='136' fill='#0f172a' font-family='sans-serif' font-size='9'>TypeScript</text><rect x='336' y='128' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='128' width='51.4' height='10' rx='5' fill='#3178C6'/><text x='462' y='136' fill='#64748b' font-family='monospace' font-size='8.5'>3</text><text x='250' y='159' fill='#0f172a' font-family='sans-serif' font-size='9'>Kotlin</text><rect x='336' y='151' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='151' width='17.1' height='10' rx='5' fill='#A97BFF'/><text x='462' y='159' fill='#64748b' font-family='monospace' font-size='8.5'>1</text><text x='250' y='182' fill='#0f172a' font-family='sans-serif' font-size='9'>Jupyter Noteb…</text><rect x='336' y='174' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='174' width='17.1' height='10' rx='5' fill='#DA5B0B'/><text x='462' y='182' fill='#64748b' font-family='monospace' font-size='8.5'>1</text><text x='505' y='49' fill='#0f172a' font-family='sans-serif' font-size='9.5' font-weight='bold'>Áreas de Ingeniería</text><text x='505' y='67' fill='#0f172a' font-family='sans-serif' font-size='9'>Backend &amp; APIs</text><rect x='614' y='59' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='59' width='95.0' height='10' rx='5' fill='#38bdf8'/><text x='715' y='67' fill='#64748b' font-family='monospace' font-size='8.5'>8</text><text x='505' y='90' fill='#0f172a' font-family='sans-serif' font-size='9'>Sistemas, Redes &amp;…</text><rect x='614' y='82' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='82' width='95.0' height='10' rx='5' fill='#f59e0b'/><text x='715' y='90' fill='#64748b' font-family='monospace' font-size='8.5'>8</text><text x='505' y='113' fill='#0f172a' font-family='sans-serif' font-size='9'>Cloud &amp; DevOps</text><rect x='614' y='105' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='105' width='59.4' height='10' rx='5' fill='#60a5fa'/><text x='715' y='113' fill='#64748b' font-family='monospace' font-size='8.5'>5</text><text x='505' y='136' fill='#0f172a' font-family='sans-serif' font-size='9'>IA, ML &amp; Edge AI</text><rect x='614' y='128' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='128' width='35.6' height='10' rx='5' fill='#22d3ee'/><text x='715' y='136' fill='#64748b' font-family='monospace' font-size='8.5'>3</text><text x='505' y='159' fill='#0f172a' font-family='sans-serif' font-size='9'>Android &amp; Salud</text><rect x='614' y='151' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='151' width='11.9' height='10' rx='5' fill='#34d399'/><text x='715' y='159' fill='#64748b' font-family='monospace' font-size='8.5'>1</text><text x='505' y='182' fill='#0f172a' font-family='sans-serif' font-size='9'>Full Stack &amp; SaaS</text><rect x='614' y='174' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='174' width='11.9' height='10' rx='5' fill='#60a5fa'/><text x='715' y='182' fill='#64748b' font-family='monospace' font-size='8.5'>1</text></svg>",
-      "svg_dark": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 206' class='analytics-global-svg' role='img' aria-label='PANORAMA TÉCNICO // REPOSITORIOS PÚBLICOS Y PRIVADOS'><rect width='760' height='206' rx='10' fill='#0d1321' stroke='#28354f' stroke-width='1.5'/><text x='20' y='25' fill='#94a3b8' font-family='monospace' font-size='9.5' font-weight='bold'>PANORAMA TÉCNICO // REPOSITORIOS PÚBLICOS Y PRIVADOS</text><line x1='20' y1='33' x2='740' y2='33' stroke='#28354f' stroke-width='1'/><line x1='236' y1='42' x2='236' y2='190' stroke='#28354f' stroke-width='1'/><line x1='490' y1='42' x2='490' y2='190' stroke='#28354f' stroke-width='1'/><rect x='20' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='43' y='64' text-anchor='middle' fill='#3b82f6' font-family='monospace' font-size='15' font-weight='bold'>26</text><text x='43' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Total</text><rect x='72' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='95' y='64' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='15' font-weight='bold'>15</text><text x='95' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Públicos</text><rect x='124' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='147' y='64' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='15' font-weight='bold'>11</text><text x='147' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Privados</text><rect x='176' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='199' y='64' text-anchor='middle' fill='#06b6d4' font-family='monospace' font-size='15' font-weight='bold'>9</text><text x='199' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Activos</text><text x='20' y='112' fill='#f1f5f9' font-family='sans-serif' font-size='9.5' font-weight='bold'>Visibilidad de Repositorios</text><rect x='20' y='122' width='202' height='12' rx='6' fill='#1e293b'/><rect x='20' y='122' width='113.1' height='12' rx='4' fill='#10b981'/><rect x='133.1' y='122' width='82.9' height='12' rx='4' fill='#f59e0b'/><circle cx='25' cy='151' r='4' fill='#10b981'/><text x='33' y='154' fill='#94a3b8' font-family='sans-serif' font-size='9'>Públicos: 15 (57.7%)</text><circle cx='126' cy='151' r='4' fill='#f59e0b'/><text x='134' y='154' fill='#94a3b8' font-family='sans-serif' font-size='9'>Privados: 11 (42.3%)</text><text x='20' y='178' fill='#94a3b8' font-family='monospace' font-size='8'>● Activos: 9 | Archivados: 17</text><text x='250' y='49' fill='#f1f5f9' font-family='sans-serif' font-size='9.5' font-weight='bold'>Distribución por Lenguaje Principal</text><text x='250' y='67' fill='#f1f5f9' font-family='sans-serif' font-size='9'>HTML</text><rect x='336' y='59' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='59' width='120.0' height='10' rx='5' fill='#e34c26'/><text x='462' y='67' fill='#94a3b8' font-family='monospace' font-size='8.5'>7</text><text x='250' y='90' fill='#f1f5f9' font-family='sans-serif' font-size='9'>JavaScript</text><rect x='336' y='82' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='82' width='120.0' height='10' rx='5' fill='#eab308'/><text x='462' y='90' fill='#94a3b8' font-family='monospace' font-size='8.5'>7</text><text x='250' y='113' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Python</text><rect x='336' y='105' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='105' width='68.6' height='10' rx='5' fill='#3572A5'/><text x='462' y='113' fill='#94a3b8' font-family='monospace' font-size='8.5'>4</text><text x='250' y='136' fill='#f1f5f9' font-family='sans-serif' font-size='9'>TypeScript</text><rect x='336' y='128' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='128' width='51.4' height='10' rx='5' fill='#3178C6'/><text x='462' y='136' fill='#94a3b8' font-family='monospace' font-size='8.5'>3</text><text x='250' y='159' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Kotlin</text><rect x='336' y='151' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='151' width='17.1' height='10' rx='5' fill='#A97BFF'/><text x='462' y='159' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text><text x='250' y='182' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Jupyter Noteb…</text><rect x='336' y='174' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='174' width='17.1' height='10' rx='5' fill='#DA5B0B'/><text x='462' y='182' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text><text x='505' y='49' fill='#f1f5f9' font-family='sans-serif' font-size='9.5' font-weight='bold'>Áreas de Ingeniería</text><text x='505' y='67' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Backend &amp; APIs</text><rect x='614' y='59' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='59' width='95.0' height='10' rx='5' fill='#38bdf8'/><text x='715' y='67' fill='#94a3b8' font-family='monospace' font-size='8.5'>8</text><text x='505' y='90' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Sistemas, Redes &amp;…</text><rect x='614' y='82' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='82' width='95.0' height='10' rx='5' fill='#f59e0b'/><text x='715' y='90' fill='#94a3b8' font-family='monospace' font-size='8.5'>8</text><text x='505' y='113' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Cloud &amp; DevOps</text><rect x='614' y='105' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='105' width='59.4' height='10' rx='5' fill='#60a5fa'/><text x='715' y='113' fill='#94a3b8' font-family='monospace' font-size='8.5'>5</text><text x='505' y='136' fill='#f1f5f9' font-family='sans-serif' font-size='9'>IA, ML &amp; Edge AI</text><rect x='614' y='128' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='128' width='35.6' height='10' rx='5' fill='#22d3ee'/><text x='715' y='136' fill='#94a3b8' font-family='monospace' font-size='8.5'>3</text><text x='505' y='159' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Android &amp; Salud</text><rect x='614' y='151' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='151' width='11.9' height='10' rx='5' fill='#34d399'/><text x='715' y='159' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text><text x='505' y='182' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Full Stack &amp; SaaS</text><rect x='614' y='174' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='174' width='11.9' height='10' rx='5' fill='#60a5fa'/><text x='715' y='182' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text></svg>"
+      "svg_light": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 206' class='analytics-global-svg' role='img' aria-label='PANORAMA TÉCNICO // REPOSITORIOS PÚBLICOS Y PRIVADOS'><rect width='760' height='206' rx='10' fill='#f8fafc' stroke='#e2e8f0' stroke-width='1.5'/><text x='20' y='25' fill='#64748b' font-family='monospace' font-size='9.5' font-weight='bold'>PANORAMA TÉCNICO // REPOSITORIOS PÚBLICOS Y PRIVADOS</text><line x1='20' y1='33' x2='740' y2='33' stroke='#e2e8f0' stroke-width='1'/><line x1='236' y1='42' x2='236' y2='190' stroke='#e2e8f0' stroke-width='1'/><line x1='490' y1='42' x2='490' y2='190' stroke='#e2e8f0' stroke-width='1'/><rect x='20' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='43' y='64' text-anchor='middle' fill='#3b82f6' font-family='monospace' font-size='15' font-weight='bold'>27</text><text x='43' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Total</text><rect x='72' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='95' y='64' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='15' font-weight='bold'>15</text><text x='95' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Públicos</text><rect x='124' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='147' y='64' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='15' font-weight='bold'>12</text><text x='147' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Privados</text><rect x='176' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='199' y='64' text-anchor='middle' fill='#06b6d4' font-family='monospace' font-size='15' font-weight='bold'>10</text><text x='199' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Activos</text><text x='20' y='112' fill='#0f172a' font-family='sans-serif' font-size='9.5' font-weight='bold'>Visibilidad de Repositorios</text><rect x='20' y='122' width='202' height='12' rx='6' fill='#e2e8f0'/><rect x='20' y='122' width='108.9' height='12' rx='4' fill='#10b981'/><rect x='128.9' y='122' width='87.1' height='12' rx='4' fill='#f59e0b'/><circle cx='25' cy='151' r='4' fill='#10b981'/><text x='33' y='154' fill='#64748b' font-family='sans-serif' font-size='9'>Públicos: 15 (55.6%)</text><circle cx='126' cy='151' r='4' fill='#f59e0b'/><text x='134' y='154' fill='#64748b' font-family='sans-serif' font-size='9'>Privados: 12 (44.4%)</text><text x='20' y='178' fill='#64748b' font-family='monospace' font-size='8'>● Activos: 10 | Archivados: 17</text><text x='250' y='49' fill='#0f172a' font-family='sans-serif' font-size='9.5' font-weight='bold'>Distribución por Lenguaje Principal</text><text x='250' y='67' fill='#0f172a' font-family='sans-serif' font-size='9'>HTML</text><rect x='336' y='59' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='59' width='120.0' height='10' rx='5' fill='#e34c26'/><text x='462' y='67' fill='#64748b' font-family='monospace' font-size='8.5'>7</text><text x='250' y='90' fill='#0f172a' font-family='sans-serif' font-size='9'>JavaScript</text><rect x='336' y='82' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='82' width='120.0' height='10' rx='5' fill='#eab308'/><text x='462' y='90' fill='#64748b' font-family='monospace' font-size='8.5'>7</text><text x='250' y='113' fill='#0f172a' font-family='sans-serif' font-size='9'>Python</text><rect x='336' y='105' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='105' width='68.6' height='10' rx='5' fill='#3572A5'/><text x='462' y='113' fill='#64748b' font-family='monospace' font-size='8.5'>4</text><text x='250' y='136' fill='#0f172a' font-family='sans-serif' font-size='9'>TypeScript</text><rect x='336' y='128' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='128' width='68.6' height='10' rx='5' fill='#3178C6'/><text x='462' y='136' fill='#64748b' font-family='monospace' font-size='8.5'>4</text><text x='250' y='159' fill='#0f172a' font-family='sans-serif' font-size='9'>Kotlin</text><rect x='336' y='151' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='151' width='17.1' height='10' rx='5' fill='#A97BFF'/><text x='462' y='159' fill='#64748b' font-family='monospace' font-size='8.5'>1</text><text x='250' y='182' fill='#0f172a' font-family='sans-serif' font-size='9'>Jupyter Noteb…</text><rect x='336' y='174' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='174' width='17.1' height='10' rx='5' fill='#DA5B0B'/><text x='462' y='182' fill='#64748b' font-family='monospace' font-size='8.5'>1</text><text x='505' y='49' fill='#0f172a' font-family='sans-serif' font-size='9.5' font-weight='bold'>Áreas de Ingeniería</text><text x='505' y='67' fill='#0f172a' font-family='sans-serif' font-size='9'>Backend &amp; APIs</text><rect x='614' y='59' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='59' width='95.0' height='10' rx='5' fill='#38bdf8'/><text x='715' y='67' fill='#64748b' font-family='monospace' font-size='8.5'>9</text><text x='505' y='90' fill='#0f172a' font-family='sans-serif' font-size='9'>Sistemas, Redes &amp;…</text><rect x='614' y='82' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='82' width='84.4' height='10' rx='5' fill='#f59e0b'/><text x='715' y='90' fill='#64748b' font-family='monospace' font-size='8.5'>8</text><text x='505' y='113' fill='#0f172a' font-family='sans-serif' font-size='9'>Cloud &amp; DevOps</text><rect x='614' y='105' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='105' width='52.8' height='10' rx='5' fill='#60a5fa'/><text x='715' y='113' fill='#64748b' font-family='monospace' font-size='8.5'>5</text><text x='505' y='136' fill='#0f172a' font-family='sans-serif' font-size='9'>IA, ML &amp; Edge AI</text><rect x='614' y='128' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='128' width='31.7' height='10' rx='5' fill='#22d3ee'/><text x='715' y='136' fill='#64748b' font-family='monospace' font-size='8.5'>3</text><text x='505' y='159' fill='#0f172a' font-family='sans-serif' font-size='9'>Android &amp; Salud</text><rect x='614' y='151' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='151' width='10.6' height='10' rx='5' fill='#34d399'/><text x='715' y='159' fill='#64748b' font-family='monospace' font-size='8.5'>1</text><text x='505' y='182' fill='#0f172a' font-family='sans-serif' font-size='9'>Full Stack &amp; SaaS</text><rect x='614' y='174' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='174' width='10.6' height='10' rx='5' fill='#60a5fa'/><text x='715' y='182' fill='#64748b' font-family='monospace' font-size='8.5'>1</text></svg>",
+      "svg_dark": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 206' class='analytics-global-svg' role='img' aria-label='PANORAMA TÉCNICO // REPOSITORIOS PÚBLICOS Y PRIVADOS'><rect width='760' height='206' rx='10' fill='#0d1321' stroke='#28354f' stroke-width='1.5'/><text x='20' y='25' fill='#94a3b8' font-family='monospace' font-size='9.5' font-weight='bold'>PANORAMA TÉCNICO // REPOSITORIOS PÚBLICOS Y PRIVADOS</text><line x1='20' y1='33' x2='740' y2='33' stroke='#28354f' stroke-width='1'/><line x1='236' y1='42' x2='236' y2='190' stroke='#28354f' stroke-width='1'/><line x1='490' y1='42' x2='490' y2='190' stroke='#28354f' stroke-width='1'/><rect x='20' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='43' y='64' text-anchor='middle' fill='#3b82f6' font-family='monospace' font-size='15' font-weight='bold'>27</text><text x='43' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Total</text><rect x='72' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='95' y='64' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='15' font-weight='bold'>15</text><text x='95' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Públicos</text><rect x='124' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='147' y='64' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='15' font-weight='bold'>12</text><text x='147' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Privados</text><rect x='176' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='199' y='64' text-anchor='middle' fill='#06b6d4' font-family='monospace' font-size='15' font-weight='bold'>10</text><text x='199' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Activos</text><text x='20' y='112' fill='#f1f5f9' font-family='sans-serif' font-size='9.5' font-weight='bold'>Visibilidad de Repositorios</text><rect x='20' y='122' width='202' height='12' rx='6' fill='#1e293b'/><rect x='20' y='122' width='108.9' height='12' rx='4' fill='#10b981'/><rect x='128.9' y='122' width='87.1' height='12' rx='4' fill='#f59e0b'/><circle cx='25' cy='151' r='4' fill='#10b981'/><text x='33' y='154' fill='#94a3b8' font-family='sans-serif' font-size='9'>Públicos: 15 (55.6%)</text><circle cx='126' cy='151' r='4' fill='#f59e0b'/><text x='134' y='154' fill='#94a3b8' font-family='sans-serif' font-size='9'>Privados: 12 (44.4%)</text><text x='20' y='178' fill='#94a3b8' font-family='monospace' font-size='8'>● Activos: 10 | Archivados: 17</text><text x='250' y='49' fill='#f1f5f9' font-family='sans-serif' font-size='9.5' font-weight='bold'>Distribución por Lenguaje Principal</text><text x='250' y='67' fill='#f1f5f9' font-family='sans-serif' font-size='9'>HTML</text><rect x='336' y='59' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='59' width='120.0' height='10' rx='5' fill='#e34c26'/><text x='462' y='67' fill='#94a3b8' font-family='monospace' font-size='8.5'>7</text><text x='250' y='90' fill='#f1f5f9' font-family='sans-serif' font-size='9'>JavaScript</text><rect x='336' y='82' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='82' width='120.0' height='10' rx='5' fill='#eab308'/><text x='462' y='90' fill='#94a3b8' font-family='monospace' font-size='8.5'>7</text><text x='250' y='113' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Python</text><rect x='336' y='105' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='105' width='68.6' height='10' rx='5' fill='#3572A5'/><text x='462' y='113' fill='#94a3b8' font-family='monospace' font-size='8.5'>4</text><text x='250' y='136' fill='#f1f5f9' font-family='sans-serif' font-size='9'>TypeScript</text><rect x='336' y='128' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='128' width='68.6' height='10' rx='5' fill='#3178C6'/><text x='462' y='136' fill='#94a3b8' font-family='monospace' font-size='8.5'>4</text><text x='250' y='159' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Kotlin</text><rect x='336' y='151' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='151' width='17.1' height='10' rx='5' fill='#A97BFF'/><text x='462' y='159' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text><text x='250' y='182' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Jupyter Noteb…</text><rect x='336' y='174' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='174' width='17.1' height='10' rx='5' fill='#DA5B0B'/><text x='462' y='182' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text><text x='505' y='49' fill='#f1f5f9' font-family='sans-serif' font-size='9.5' font-weight='bold'>Áreas de Ingeniería</text><text x='505' y='67' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Backend &amp; APIs</text><rect x='614' y='59' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='59' width='95.0' height='10' rx='5' fill='#38bdf8'/><text x='715' y='67' fill='#94a3b8' font-family='monospace' font-size='8.5'>9</text><text x='505' y='90' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Sistemas, Redes &amp;…</text><rect x='614' y='82' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='82' width='84.4' height='10' rx='5' fill='#f59e0b'/><text x='715' y='90' fill='#94a3b8' font-family='monospace' font-size='8.5'>8</text><text x='505' y='113' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Cloud &amp; DevOps</text><rect x='614' y='105' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='105' width='52.8' height='10' rx='5' fill='#60a5fa'/><text x='715' y='113' fill='#94a3b8' font-family='monospace' font-size='8.5'>5</text><text x='505' y='136' fill='#f1f5f9' font-family='sans-serif' font-size='9'>IA, ML &amp; Edge AI</text><rect x='614' y='128' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='128' width='31.7' height='10' rx='5' fill='#22d3ee'/><text x='715' y='136' fill='#94a3b8' font-family='monospace' font-size='8.5'>3</text><text x='505' y='159' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Android &amp; Salud</text><rect x='614' y='151' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='151' width='10.6' height='10' rx='5' fill='#34d399'/><text x='715' y='159' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text><text x='505' y='182' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Full Stack &amp; SaaS</text><rect x='614' y='174' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='174' width='10.6' height='10' rx='5' fill='#60a5fa'/><text x='715' y='182' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text></svg>"
     },
     "meta": {
-      "generated_at": "2026-12-27T06:51:01Z",
+      "generated_at": "2026-12-27T07:20:03Z",
       "projects_summary": {
-        "total_software": 26,
+        "total_software": 27,
         "public": 15,
-        "private": 11,
-        "active": 9,
+        "private": 12,
+        "active": 10,
         "archived": 17
       },
       "certifications_count": 18,
@@ -6319,8 +6463,8 @@ window.CV_DATA = {
         "category": "software",
         "sub_category": "Native Android, Health Connect& PWA",
         "domain_tags": [
-          "fullstack",
-          "mobile"
+          "mobile",
+          "fullstack"
         ],
         "origin": "personal",
         "status": "active",
@@ -6779,8 +6923,8 @@ window.CV_DATA = {
         "category": "software",
         "sub_category": "Creative Tools & Image Processing",
         "domain_tags": [
-          "backend",
-          "creative"
+          "creative",
+          "backend"
         ],
         "origin": "personal",
         "status": "active",
@@ -6833,9 +6977,9 @@ window.CV_DATA = {
         "category": "software",
         "sub_category": "3D Visualization & System Tools",
         "domain_tags": [
-          "creative",
           "fullstack",
-          "systems"
+          "systems",
+          "creative"
         ],
         "origin": "personal",
         "status": "active",
@@ -6912,8 +7056,8 @@ window.CV_DATA = {
         "category": "software",
         "sub_category": "SaaS Web, E-commerce & Serverless",
         "domain_tags": [
-          "backend",
-          "fullstack"
+          "fullstack",
+          "backend"
         ],
         "origin": "pro",
         "status": "active",
@@ -6987,8 +7131,8 @@ window.CV_DATA = {
         "category": "software",
         "sub_category": "Frontend Architecture & SSOT Automation",
         "domain_tags": [
-          "devops",
-          "fullstack"
+          "fullstack",
+          "devops"
         ],
         "origin": "personal",
         "status": "active",
@@ -7136,6 +7280,78 @@ window.CV_DATA = {
         "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='VeraMarket — Marketplace Universitario Geolocalizado'><defs><linearGradient id='g-proj-sw-veramarket' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#0a101d'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-proj-sw-veramarket)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#38bdf8' font-family='monospace' font-size='9.5' font-weight='bold'>VERAMARKET-UAO</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#451a03' stroke='#f59e0b' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='8.5' font-weight='bold'>PRIVATE</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#38bdf8' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>NEXT.JS 14</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>PWA + Leaflet</text><line x1='138' y1='76' x2='148' y2='76' stroke='#38bdf8' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#38bdf8'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#818cf8' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>FASTAPI ASYNC</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>JWT &amp; OpenAPI</text><line x1='268' y1='76' x2='278' y2='76' stroke='#818cf8' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#818cf8'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>POSTGIS DB</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Spatial Index</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='206.8' height='5' fill='#3178C6'/><rect x='228.8' y='122' width='150.4' height='5' fill='#3572A5'/><rect x='379.2' y='122' width='18.8' height='5' fill='#2496ed'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>TypeScript 55% • Python 40% • Dockerfile 5%</text><text x='398' y='140' text-anchor='end' fill='#38bdf8' font-family='monospace' font-size='8'>ACTIVE • 2025 - 2026</text></svg>"
       },
       {
+        "id": "proj-sw-veramarket",
+        "repo_name": "veramarket-uao",
+        "category": "software",
+        "sub_category": "Full Stack, Geolocation & Microservices",
+        "domain_tags": [
+          "fullstack",
+          "backend"
+        ],
+        "origin": "uao",
+        "status": "active",
+        "title": "VeraMarket— Geolocated University Marketplace",
+        "tagline": "University marketplace with interactive campus map, direct negotiation and asynchronous backend",
+        "summary_executive": "Geolocated e-commerce platform designed for the UAO community. Integrates real-time spatial navigation with Leaflet/OpenStreetMap, reactive frontend in Next.js 14 and asynchronous API in FastAPI with PostgreSQL + PostGIS.",
+        "description": "Modern monorepo architecture with separation between frontend (Next.js 14 App Router, TypeScript, Tailwind CSS, Zustand, PWA) and backend (FastAPI, Pydantic v2, SQLAlchemy 2.0 async, PostgreSQL 15 + PostGIS, JWT and bcrypt).",
+        "highlights": [
+          "PostGIS geospatial indexing for on-campus delivery and commerce points.",
+          "Decoupled monorepo architecture with OpenAPI validation and Alembic migrations.",
+          "Mobile-First design aimed at PWA."
+        ],
+        "architecture_details": "Next.js 14 App Router + Zustand; FastAPI + SQLAlchemy 2.0 Async + PostGIS + Docker Compose.",
+        "architecture_nodes": [
+          {
+            "title": "NEXT.JS 14",
+            "sub": "PWA + Leaflet"
+          },
+          {
+            "title": "FASTAPI ASYNC",
+            "sub": "JWT& OpenAPI"
+          },
+          {
+            "title": "POSTGIS DB",
+            "sub": "Spatial Index"
+          }
+        ],
+        "tech_stack": [
+          "FastAPI",
+          "Next.js 14",
+          "TypeScript",
+          "PostgreSQL + PostGIS",
+          "SQLAlchemy Async",
+          "Leaflet.js",
+          "Docker"
+        ],
+        "primary_language": "TypeScript",
+        "languages": [
+          {
+            "name": "TypeScript",
+            "pct": 55.0
+          },
+          {
+            "name": "Python",
+            "pct": 40.0
+          },
+          {
+            "name": "Dockerfile",
+            "pct": 5.0
+          }
+        ],
+        "metrics": "Geolocation PostGIS • Monorepo • PWA Mobile-First • Private",
+        "is_private": true,
+        "visibility": "private",
+        "access_note": "Private and confidential repository (local project pending publication). Technical demonstration available upon request.",
+        "links": {
+          "contact": "mailto:eduardcriolloyule2004@gmail.com?subject=Technical%20Demo%20Request%20-%20VeraMarket"
+        },
+        "pushed_at": "2026-08-01T00:00:00Z",
+        "date": "2025 - 2026",
+        "featured": false,
+        "source": "manual",
+        "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='VeraMarket — Marketplace Universitario Geolocalizado'><defs><linearGradient id='g-proj-sw-veramarket' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#0a101d'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-proj-sw-veramarket)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#38bdf8' font-family='monospace' font-size='9.5' font-weight='bold'>VERAMARKET-UAO</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#451a03' stroke='#f59e0b' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='8.5' font-weight='bold'>PRIVATE</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#38bdf8' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>NEXT.JS 14</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>PWA + Leaflet</text><line x1='138' y1='76' x2='148' y2='76' stroke='#38bdf8' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#38bdf8'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#818cf8' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>FASTAPI ASYNC</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>JWT &amp; OpenAPI</text><line x1='268' y1='76' x2='278' y2='76' stroke='#818cf8' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#818cf8'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>POSTGIS DB</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Spatial Index</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='206.8' height='5' fill='#3178C6'/><rect x='228.8' y='122' width='150.4' height='5' fill='#3572A5'/><rect x='379.2' y='122' width='18.8' height='5' fill='#2496ed'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>TypeScript 55% • Python 40% • Dockerfile 5%</text><text x='398' y='140' text-anchor='end' fill='#38bdf8' font-family='monospace' font-size='8'>ACTIVE • 2025 - 2026</text></svg>"
+      },
+      {
         "id": "gh-app-visor-local-comics",
         "repo_name": "app-visor-local-comics",
         "category": "software",
@@ -7199,8 +7415,8 @@ window.CV_DATA = {
         "category": "software",
         "sub_category": "Cybersecurity & Web Analytics",
         "domain_tags": [
-          "fullstack",
-          "systems"
+          "systems",
+          "fullstack"
         ],
         "origin": "uao",
         "status": "archived",
@@ -7263,8 +7479,8 @@ window.CV_DATA = {
         "category": "software",
         "sub_category": "PWA Serverless & Social Impact",
         "domain_tags": [
-          "backend",
-          "fullstack"
+          "fullstack",
+          "backend"
         ],
         "origin": "uao",
         "status": "archived",
@@ -7343,8 +7559,8 @@ window.CV_DATA = {
         "category": "software",
         "sub_category": "Data Structures & Algorithms",
         "domain_tags": [
-          "fullstack",
-          "systems"
+          "systems",
+          "fullstack"
         ],
         "origin": "uao",
         "status": "archived",
@@ -7401,8 +7617,8 @@ window.CV_DATA = {
         "category": "software",
         "sub_category": "Data Structures & Algorithms",
         "domain_tags": [
-          "fullstack",
-          "systems"
+          "systems",
+          "fullstack"
         ],
         "origin": "uao",
         "status": "archived",
@@ -7459,8 +7675,8 @@ window.CV_DATA = {
         "category": "software",
         "sub_category": "Linear Data Structures & Memory",
         "domain_tags": [
-          "fullstack",
-          "systems"
+          "systems",
+          "fullstack"
         ],
         "origin": "uao",
         "status": "archived",
@@ -7580,8 +7796,8 @@ window.CV_DATA = {
         "category": "software",
         "sub_category": "Cybersecurity & Virtualized Infrastructure",
         "domain_tags": [
-          "devops",
-          "systems"
+          "systems",
+          "devops"
         ],
         "origin": "uao",
         "status": "archived",
@@ -7713,8 +7929,8 @@ window.CV_DATA = {
         "category": "software",
         "sub_category": "Graph Algorithms & Advanced Structures",
         "domain_tags": [
-          "fullstack",
-          "systems"
+          "systems",
+          "fullstack"
         ],
         "origin": "uao",
         "status": "archived",
@@ -7850,8 +8066,8 @@ window.CV_DATA = {
         "category": "software",
         "sub_category": "Data Structures & Algorithms",
         "domain_tags": [
-          "fullstack",
-          "systems"
+          "systems",
+          "fullstack"
         ],
         "origin": "uao",
         "status": "archived",
@@ -8159,48 +8375,48 @@ window.CV_DATA = {
     ],
     "analytics": {
       "stats": {
-        "total": 26,
+        "total": 27,
         "public_count": 15,
-        "private_count": 11,
-        "active_count": 9,
+        "private_count": 12,
+        "active_count": 10,
         "archived_count": 17,
-        "public_pct": 57.7,
-        "private_pct": 42.3,
+        "public_pct": 55.6,
+        "private_pct": 44.4,
         "top_languages": [
           {
             "name": "HTML",
             "count": 7,
-            "pct": 26.9,
+            "pct": 25.9,
             "color": "#e34c26"
           },
           {
             "name": "JavaScript",
             "count": 7,
-            "pct": 26.9,
+            "pct": 25.9,
             "color": "#eab308"
           },
           {
             "name": "Python",
             "count": 4,
-            "pct": 15.4,
+            "pct": 14.8,
             "color": "#3572A5"
           },
           {
             "name": "TypeScript",
-            "count": 3,
-            "pct": 11.5,
+            "count": 4,
+            "pct": 14.8,
             "color": "#3178C6"
           },
           {
             "name": "Kotlin",
             "count": 1,
-            "pct": 3.8,
+            "pct": 3.7,
             "color": "#A97BFF"
           },
           {
             "name": "Jupyter Notebook",
             "count": 1,
-            "pct": 3.8,
+            "pct": 3.7,
             "color": "#DA5B0B"
           }
         ],
@@ -8209,8 +8425,8 @@ window.CV_DATA = {
             "key": "backend",
             "label_es": "Backend & APIs",
             "label_en": "Backend & APIs",
-            "count": 8,
-            "pct": 30.8,
+            "count": 9,
+            "pct": 33.3,
             "color": "#38bdf8"
           },
           {
@@ -8218,7 +8434,7 @@ window.CV_DATA = {
             "label_es": "Sistemas, Redes & EDA",
             "label_en": "Systems, Net & DSA",
             "count": 8,
-            "pct": 30.8,
+            "pct": 29.6,
             "color": "#f59e0b"
           },
           {
@@ -8226,7 +8442,7 @@ window.CV_DATA = {
             "label_es": "Cloud & DevOps",
             "label_en": "Cloud & DevOps",
             "count": 5,
-            "pct": 19.2,
+            "pct": 18.5,
             "color": "#60a5fa"
           },
           {
@@ -8234,7 +8450,7 @@ window.CV_DATA = {
             "label_es": "IA, ML & Edge AI",
             "label_en": "AI, ML & Edge AI",
             "count": 3,
-            "pct": 11.5,
+            "pct": 11.1,
             "color": "#22d3ee"
           },
           {
@@ -8242,7 +8458,7 @@ window.CV_DATA = {
             "label_es": "Android & Salud",
             "label_en": "Android & Health",
             "count": 1,
-            "pct": 3.8,
+            "pct": 3.7,
             "color": "#34d399"
           },
           {
@@ -8250,21 +8466,21 @@ window.CV_DATA = {
             "label_es": "Full Stack & SaaS",
             "label_en": "Full Stack & SaaS",
             "count": 1,
-            "pct": 3.8,
+            "pct": 3.7,
             "color": "#60a5fa"
           }
         ]
       },
-      "svg_light": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 206' class='analytics-global-svg' role='img' aria-label='PORTFOLIO TELEMETRY // PUBLIC &amp; PRIVATE REPOSITORIES'><rect width='760' height='206' rx='10' fill='#f8fafc' stroke='#e2e8f0' stroke-width='1.5'/><text x='20' y='25' fill='#64748b' font-family='monospace' font-size='9.5' font-weight='bold'>PORTFOLIO TELEMETRY // PUBLIC &amp; PRIVATE REPOSITORIES</text><line x1='20' y1='33' x2='740' y2='33' stroke='#e2e8f0' stroke-width='1'/><line x1='236' y1='42' x2='236' y2='190' stroke='#e2e8f0' stroke-width='1'/><line x1='490' y1='42' x2='490' y2='190' stroke='#e2e8f0' stroke-width='1'/><rect x='20' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='43' y='64' text-anchor='middle' fill='#3b82f6' font-family='monospace' font-size='15' font-weight='bold'>26</text><text x='43' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Total</text><rect x='72' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='95' y='64' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='15' font-weight='bold'>15</text><text x='95' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Public</text><rect x='124' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='147' y='64' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='15' font-weight='bold'>11</text><text x='147' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Private</text><rect x='176' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='199' y='64' text-anchor='middle' fill='#06b6d4' font-family='monospace' font-size='15' font-weight='bold'>9</text><text x='199' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Active</text><text x='20' y='112' fill='#0f172a' font-family='sans-serif' font-size='9.5' font-weight='bold'>Repository Visibility</text><rect x='20' y='122' width='202' height='12' rx='6' fill='#e2e8f0'/><rect x='20' y='122' width='113.1' height='12' rx='4' fill='#10b981'/><rect x='133.1' y='122' width='82.9' height='12' rx='4' fill='#f59e0b'/><circle cx='25' cy='151' r='4' fill='#10b981'/><text x='33' y='154' fill='#64748b' font-family='sans-serif' font-size='9'>Public: 15 (57.7%)</text><circle cx='126' cy='151' r='4' fill='#f59e0b'/><text x='134' y='154' fill='#64748b' font-family='sans-serif' font-size='9'>Private: 11 (42.3%)</text><text x='20' y='178' fill='#64748b' font-family='monospace' font-size='8'>● Active: 9 | Archived: 17</text><text x='250' y='49' fill='#0f172a' font-family='sans-serif' font-size='9.5' font-weight='bold'>Primary Stack Distribution</text><text x='250' y='67' fill='#0f172a' font-family='sans-serif' font-size='9'>HTML</text><rect x='336' y='59' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='59' width='120.0' height='10' rx='5' fill='#e34c26'/><text x='462' y='67' fill='#64748b' font-family='monospace' font-size='8.5'>7</text><text x='250' y='90' fill='#0f172a' font-family='sans-serif' font-size='9'>JavaScript</text><rect x='336' y='82' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='82' width='120.0' height='10' rx='5' fill='#eab308'/><text x='462' y='90' fill='#64748b' font-family='monospace' font-size='8.5'>7</text><text x='250' y='113' fill='#0f172a' font-family='sans-serif' font-size='9'>Python</text><rect x='336' y='105' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='105' width='68.6' height='10' rx='5' fill='#3572A5'/><text x='462' y='113' fill='#64748b' font-family='monospace' font-size='8.5'>4</text><text x='250' y='136' fill='#0f172a' font-family='sans-serif' font-size='9'>TypeScript</text><rect x='336' y='128' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='128' width='51.4' height='10' rx='5' fill='#3178C6'/><text x='462' y='136' fill='#64748b' font-family='monospace' font-size='8.5'>3</text><text x='250' y='159' fill='#0f172a' font-family='sans-serif' font-size='9'>Kotlin</text><rect x='336' y='151' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='151' width='17.1' height='10' rx='5' fill='#A97BFF'/><text x='462' y='159' fill='#64748b' font-family='monospace' font-size='8.5'>1</text><text x='250' y='182' fill='#0f172a' font-family='sans-serif' font-size='9'>Jupyter Noteb…</text><rect x='336' y='174' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='174' width='17.1' height='10' rx='5' fill='#DA5B0B'/><text x='462' y='182' fill='#64748b' font-family='monospace' font-size='8.5'>1</text><text x='505' y='49' fill='#0f172a' font-family='sans-serif' font-size='9.5' font-weight='bold'>Engineering Domains</text><text x='505' y='67' fill='#0f172a' font-family='sans-serif' font-size='9'>Backend &amp; APIs</text><rect x='614' y='59' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='59' width='95.0' height='10' rx='5' fill='#38bdf8'/><text x='715' y='67' fill='#64748b' font-family='monospace' font-size='8.5'>8</text><text x='505' y='90' fill='#0f172a' font-family='sans-serif' font-size='9'>Systems, Net &amp; DSA</text><rect x='614' y='82' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='82' width='95.0' height='10' rx='5' fill='#f59e0b'/><text x='715' y='90' fill='#64748b' font-family='monospace' font-size='8.5'>8</text><text x='505' y='113' fill='#0f172a' font-family='sans-serif' font-size='9'>Cloud &amp; DevOps</text><rect x='614' y='105' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='105' width='59.4' height='10' rx='5' fill='#60a5fa'/><text x='715' y='113' fill='#64748b' font-family='monospace' font-size='8.5'>5</text><text x='505' y='136' fill='#0f172a' font-family='sans-serif' font-size='9'>AI, ML &amp; Edge AI</text><rect x='614' y='128' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='128' width='35.6' height='10' rx='5' fill='#22d3ee'/><text x='715' y='136' fill='#64748b' font-family='monospace' font-size='8.5'>3</text><text x='505' y='159' fill='#0f172a' font-family='sans-serif' font-size='9'>Android &amp; Health</text><rect x='614' y='151' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='151' width='11.9' height='10' rx='5' fill='#34d399'/><text x='715' y='159' fill='#64748b' font-family='monospace' font-size='8.5'>1</text><text x='505' y='182' fill='#0f172a' font-family='sans-serif' font-size='9'>Full Stack &amp; SaaS</text><rect x='614' y='174' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='174' width='11.9' height='10' rx='5' fill='#60a5fa'/><text x='715' y='182' fill='#64748b' font-family='monospace' font-size='8.5'>1</text></svg>",
-      "svg_dark": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 206' class='analytics-global-svg' role='img' aria-label='PORTFOLIO TELEMETRY // PUBLIC &amp; PRIVATE REPOSITORIES'><rect width='760' height='206' rx='10' fill='#0d1321' stroke='#28354f' stroke-width='1.5'/><text x='20' y='25' fill='#94a3b8' font-family='monospace' font-size='9.5' font-weight='bold'>PORTFOLIO TELEMETRY // PUBLIC &amp; PRIVATE REPOSITORIES</text><line x1='20' y1='33' x2='740' y2='33' stroke='#28354f' stroke-width='1'/><line x1='236' y1='42' x2='236' y2='190' stroke='#28354f' stroke-width='1'/><line x1='490' y1='42' x2='490' y2='190' stroke='#28354f' stroke-width='1'/><rect x='20' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='43' y='64' text-anchor='middle' fill='#3b82f6' font-family='monospace' font-size='15' font-weight='bold'>26</text><text x='43' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Total</text><rect x='72' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='95' y='64' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='15' font-weight='bold'>15</text><text x='95' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Public</text><rect x='124' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='147' y='64' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='15' font-weight='bold'>11</text><text x='147' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Private</text><rect x='176' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='199' y='64' text-anchor='middle' fill='#06b6d4' font-family='monospace' font-size='15' font-weight='bold'>9</text><text x='199' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Active</text><text x='20' y='112' fill='#f1f5f9' font-family='sans-serif' font-size='9.5' font-weight='bold'>Repository Visibility</text><rect x='20' y='122' width='202' height='12' rx='6' fill='#1e293b'/><rect x='20' y='122' width='113.1' height='12' rx='4' fill='#10b981'/><rect x='133.1' y='122' width='82.9' height='12' rx='4' fill='#f59e0b'/><circle cx='25' cy='151' r='4' fill='#10b981'/><text x='33' y='154' fill='#94a3b8' font-family='sans-serif' font-size='9'>Public: 15 (57.7%)</text><circle cx='126' cy='151' r='4' fill='#f59e0b'/><text x='134' y='154' fill='#94a3b8' font-family='sans-serif' font-size='9'>Private: 11 (42.3%)</text><text x='20' y='178' fill='#94a3b8' font-family='monospace' font-size='8'>● Active: 9 | Archived: 17</text><text x='250' y='49' fill='#f1f5f9' font-family='sans-serif' font-size='9.5' font-weight='bold'>Primary Stack Distribution</text><text x='250' y='67' fill='#f1f5f9' font-family='sans-serif' font-size='9'>HTML</text><rect x='336' y='59' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='59' width='120.0' height='10' rx='5' fill='#e34c26'/><text x='462' y='67' fill='#94a3b8' font-family='monospace' font-size='8.5'>7</text><text x='250' y='90' fill='#f1f5f9' font-family='sans-serif' font-size='9'>JavaScript</text><rect x='336' y='82' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='82' width='120.0' height='10' rx='5' fill='#eab308'/><text x='462' y='90' fill='#94a3b8' font-family='monospace' font-size='8.5'>7</text><text x='250' y='113' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Python</text><rect x='336' y='105' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='105' width='68.6' height='10' rx='5' fill='#3572A5'/><text x='462' y='113' fill='#94a3b8' font-family='monospace' font-size='8.5'>4</text><text x='250' y='136' fill='#f1f5f9' font-family='sans-serif' font-size='9'>TypeScript</text><rect x='336' y='128' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='128' width='51.4' height='10' rx='5' fill='#3178C6'/><text x='462' y='136' fill='#94a3b8' font-family='monospace' font-size='8.5'>3</text><text x='250' y='159' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Kotlin</text><rect x='336' y='151' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='151' width='17.1' height='10' rx='5' fill='#A97BFF'/><text x='462' y='159' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text><text x='250' y='182' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Jupyter Noteb…</text><rect x='336' y='174' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='174' width='17.1' height='10' rx='5' fill='#DA5B0B'/><text x='462' y='182' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text><text x='505' y='49' fill='#f1f5f9' font-family='sans-serif' font-size='9.5' font-weight='bold'>Engineering Domains</text><text x='505' y='67' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Backend &amp; APIs</text><rect x='614' y='59' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='59' width='95.0' height='10' rx='5' fill='#38bdf8'/><text x='715' y='67' fill='#94a3b8' font-family='monospace' font-size='8.5'>8</text><text x='505' y='90' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Systems, Net &amp; DSA</text><rect x='614' y='82' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='82' width='95.0' height='10' rx='5' fill='#f59e0b'/><text x='715' y='90' fill='#94a3b8' font-family='monospace' font-size='8.5'>8</text><text x='505' y='113' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Cloud &amp; DevOps</text><rect x='614' y='105' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='105' width='59.4' height='10' rx='5' fill='#60a5fa'/><text x='715' y='113' fill='#94a3b8' font-family='monospace' font-size='8.5'>5</text><text x='505' y='136' fill='#f1f5f9' font-family='sans-serif' font-size='9'>AI, ML &amp; Edge AI</text><rect x='614' y='128' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='128' width='35.6' height='10' rx='5' fill='#22d3ee'/><text x='715' y='136' fill='#94a3b8' font-family='monospace' font-size='8.5'>3</text><text x='505' y='159' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Android &amp; Health</text><rect x='614' y='151' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='151' width='11.9' height='10' rx='5' fill='#34d399'/><text x='715' y='159' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text><text x='505' y='182' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Full Stack &amp; SaaS</text><rect x='614' y='174' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='174' width='11.9' height='10' rx='5' fill='#60a5fa'/><text x='715' y='182' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text></svg>"
+      "svg_light": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 206' class='analytics-global-svg' role='img' aria-label='PORTFOLIO TELEMETRY // PUBLIC &amp; PRIVATE REPOSITORIES'><rect width='760' height='206' rx='10' fill='#f8fafc' stroke='#e2e8f0' stroke-width='1.5'/><text x='20' y='25' fill='#64748b' font-family='monospace' font-size='9.5' font-weight='bold'>PORTFOLIO TELEMETRY // PUBLIC &amp; PRIVATE REPOSITORIES</text><line x1='20' y1='33' x2='740' y2='33' stroke='#e2e8f0' stroke-width='1'/><line x1='236' y1='42' x2='236' y2='190' stroke='#e2e8f0' stroke-width='1'/><line x1='490' y1='42' x2='490' y2='190' stroke='#e2e8f0' stroke-width='1'/><rect x='20' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='43' y='64' text-anchor='middle' fill='#3b82f6' font-family='monospace' font-size='15' font-weight='bold'>27</text><text x='43' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Total</text><rect x='72' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='95' y='64' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='15' font-weight='bold'>15</text><text x='95' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Public</text><rect x='124' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='147' y='64' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='15' font-weight='bold'>12</text><text x='147' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Private</text><rect x='176' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='199' y='64' text-anchor='middle' fill='#06b6d4' font-family='monospace' font-size='15' font-weight='bold'>10</text><text x='199' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Active</text><text x='20' y='112' fill='#0f172a' font-family='sans-serif' font-size='9.5' font-weight='bold'>Repository Visibility</text><rect x='20' y='122' width='202' height='12' rx='6' fill='#e2e8f0'/><rect x='20' y='122' width='108.9' height='12' rx='4' fill='#10b981'/><rect x='128.9' y='122' width='87.1' height='12' rx='4' fill='#f59e0b'/><circle cx='25' cy='151' r='4' fill='#10b981'/><text x='33' y='154' fill='#64748b' font-family='sans-serif' font-size='9'>Public: 15 (55.6%)</text><circle cx='126' cy='151' r='4' fill='#f59e0b'/><text x='134' y='154' fill='#64748b' font-family='sans-serif' font-size='9'>Private: 12 (44.4%)</text><text x='20' y='178' fill='#64748b' font-family='monospace' font-size='8'>● Active: 10 | Archived: 17</text><text x='250' y='49' fill='#0f172a' font-family='sans-serif' font-size='9.5' font-weight='bold'>Primary Stack Distribution</text><text x='250' y='67' fill='#0f172a' font-family='sans-serif' font-size='9'>HTML</text><rect x='336' y='59' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='59' width='120.0' height='10' rx='5' fill='#e34c26'/><text x='462' y='67' fill='#64748b' font-family='monospace' font-size='8.5'>7</text><text x='250' y='90' fill='#0f172a' font-family='sans-serif' font-size='9'>JavaScript</text><rect x='336' y='82' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='82' width='120.0' height='10' rx='5' fill='#eab308'/><text x='462' y='90' fill='#64748b' font-family='monospace' font-size='8.5'>7</text><text x='250' y='113' fill='#0f172a' font-family='sans-serif' font-size='9'>Python</text><rect x='336' y='105' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='105' width='68.6' height='10' rx='5' fill='#3572A5'/><text x='462' y='113' fill='#64748b' font-family='monospace' font-size='8.5'>4</text><text x='250' y='136' fill='#0f172a' font-family='sans-serif' font-size='9'>TypeScript</text><rect x='336' y='128' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='128' width='68.6' height='10' rx='5' fill='#3178C6'/><text x='462' y='136' fill='#64748b' font-family='monospace' font-size='8.5'>4</text><text x='250' y='159' fill='#0f172a' font-family='sans-serif' font-size='9'>Kotlin</text><rect x='336' y='151' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='151' width='17.1' height='10' rx='5' fill='#A97BFF'/><text x='462' y='159' fill='#64748b' font-family='monospace' font-size='8.5'>1</text><text x='250' y='182' fill='#0f172a' font-family='sans-serif' font-size='9'>Jupyter Noteb…</text><rect x='336' y='174' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='174' width='17.1' height='10' rx='5' fill='#DA5B0B'/><text x='462' y='182' fill='#64748b' font-family='monospace' font-size='8.5'>1</text><text x='505' y='49' fill='#0f172a' font-family='sans-serif' font-size='9.5' font-weight='bold'>Engineering Domains</text><text x='505' y='67' fill='#0f172a' font-family='sans-serif' font-size='9'>Backend &amp; APIs</text><rect x='614' y='59' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='59' width='95.0' height='10' rx='5' fill='#38bdf8'/><text x='715' y='67' fill='#64748b' font-family='monospace' font-size='8.5'>9</text><text x='505' y='90' fill='#0f172a' font-family='sans-serif' font-size='9'>Systems, Net &amp; DSA</text><rect x='614' y='82' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='82' width='84.4' height='10' rx='5' fill='#f59e0b'/><text x='715' y='90' fill='#64748b' font-family='monospace' font-size='8.5'>8</text><text x='505' y='113' fill='#0f172a' font-family='sans-serif' font-size='9'>Cloud &amp; DevOps</text><rect x='614' y='105' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='105' width='52.8' height='10' rx='5' fill='#60a5fa'/><text x='715' y='113' fill='#64748b' font-family='monospace' font-size='8.5'>5</text><text x='505' y='136' fill='#0f172a' font-family='sans-serif' font-size='9'>AI, ML &amp; Edge AI</text><rect x='614' y='128' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='128' width='31.7' height='10' rx='5' fill='#22d3ee'/><text x='715' y='136' fill='#64748b' font-family='monospace' font-size='8.5'>3</text><text x='505' y='159' fill='#0f172a' font-family='sans-serif' font-size='9'>Android &amp; Health</text><rect x='614' y='151' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='151' width='10.6' height='10' rx='5' fill='#34d399'/><text x='715' y='159' fill='#64748b' font-family='monospace' font-size='8.5'>1</text><text x='505' y='182' fill='#0f172a' font-family='sans-serif' font-size='9'>Full Stack &amp; SaaS</text><rect x='614' y='174' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='174' width='10.6' height='10' rx='5' fill='#60a5fa'/><text x='715' y='182' fill='#64748b' font-family='monospace' font-size='8.5'>1</text></svg>",
+      "svg_dark": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 206' class='analytics-global-svg' role='img' aria-label='PORTFOLIO TELEMETRY // PUBLIC &amp; PRIVATE REPOSITORIES'><rect width='760' height='206' rx='10' fill='#0d1321' stroke='#28354f' stroke-width='1.5'/><text x='20' y='25' fill='#94a3b8' font-family='monospace' font-size='9.5' font-weight='bold'>PORTFOLIO TELEMETRY // PUBLIC &amp; PRIVATE REPOSITORIES</text><line x1='20' y1='33' x2='740' y2='33' stroke='#28354f' stroke-width='1'/><line x1='236' y1='42' x2='236' y2='190' stroke='#28354f' stroke-width='1'/><line x1='490' y1='42' x2='490' y2='190' stroke='#28354f' stroke-width='1'/><rect x='20' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='43' y='64' text-anchor='middle' fill='#3b82f6' font-family='monospace' font-size='15' font-weight='bold'>27</text><text x='43' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Total</text><rect x='72' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='95' y='64' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='15' font-weight='bold'>15</text><text x='95' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Public</text><rect x='124' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='147' y='64' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='15' font-weight='bold'>12</text><text x='147' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Private</text><rect x='176' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='199' y='64' text-anchor='middle' fill='#06b6d4' font-family='monospace' font-size='15' font-weight='bold'>10</text><text x='199' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Active</text><text x='20' y='112' fill='#f1f5f9' font-family='sans-serif' font-size='9.5' font-weight='bold'>Repository Visibility</text><rect x='20' y='122' width='202' height='12' rx='6' fill='#1e293b'/><rect x='20' y='122' width='108.9' height='12' rx='4' fill='#10b981'/><rect x='128.9' y='122' width='87.1' height='12' rx='4' fill='#f59e0b'/><circle cx='25' cy='151' r='4' fill='#10b981'/><text x='33' y='154' fill='#94a3b8' font-family='sans-serif' font-size='9'>Public: 15 (55.6%)</text><circle cx='126' cy='151' r='4' fill='#f59e0b'/><text x='134' y='154' fill='#94a3b8' font-family='sans-serif' font-size='9'>Private: 12 (44.4%)</text><text x='20' y='178' fill='#94a3b8' font-family='monospace' font-size='8'>● Active: 10 | Archived: 17</text><text x='250' y='49' fill='#f1f5f9' font-family='sans-serif' font-size='9.5' font-weight='bold'>Primary Stack Distribution</text><text x='250' y='67' fill='#f1f5f9' font-family='sans-serif' font-size='9'>HTML</text><rect x='336' y='59' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='59' width='120.0' height='10' rx='5' fill='#e34c26'/><text x='462' y='67' fill='#94a3b8' font-family='monospace' font-size='8.5'>7</text><text x='250' y='90' fill='#f1f5f9' font-family='sans-serif' font-size='9'>JavaScript</text><rect x='336' y='82' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='82' width='120.0' height='10' rx='5' fill='#eab308'/><text x='462' y='90' fill='#94a3b8' font-family='monospace' font-size='8.5'>7</text><text x='250' y='113' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Python</text><rect x='336' y='105' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='105' width='68.6' height='10' rx='5' fill='#3572A5'/><text x='462' y='113' fill='#94a3b8' font-family='monospace' font-size='8.5'>4</text><text x='250' y='136' fill='#f1f5f9' font-family='sans-serif' font-size='9'>TypeScript</text><rect x='336' y='128' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='128' width='68.6' height='10' rx='5' fill='#3178C6'/><text x='462' y='136' fill='#94a3b8' font-family='monospace' font-size='8.5'>4</text><text x='250' y='159' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Kotlin</text><rect x='336' y='151' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='151' width='17.1' height='10' rx='5' fill='#A97BFF'/><text x='462' y='159' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text><text x='250' y='182' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Jupyter Noteb…</text><rect x='336' y='174' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='174' width='17.1' height='10' rx='5' fill='#DA5B0B'/><text x='462' y='182' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text><text x='505' y='49' fill='#f1f5f9' font-family='sans-serif' font-size='9.5' font-weight='bold'>Engineering Domains</text><text x='505' y='67' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Backend &amp; APIs</text><rect x='614' y='59' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='59' width='95.0' height='10' rx='5' fill='#38bdf8'/><text x='715' y='67' fill='#94a3b8' font-family='monospace' font-size='8.5'>9</text><text x='505' y='90' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Systems, Net &amp; DSA</text><rect x='614' y='82' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='82' width='84.4' height='10' rx='5' fill='#f59e0b'/><text x='715' y='90' fill='#94a3b8' font-family='monospace' font-size='8.5'>8</text><text x='505' y='113' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Cloud &amp; DevOps</text><rect x='614' y='105' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='105' width='52.8' height='10' rx='5' fill='#60a5fa'/><text x='715' y='113' fill='#94a3b8' font-family='monospace' font-size='8.5'>5</text><text x='505' y='136' fill='#f1f5f9' font-family='sans-serif' font-size='9'>AI, ML &amp; Edge AI</text><rect x='614' y='128' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='128' width='31.7' height='10' rx='5' fill='#22d3ee'/><text x='715' y='136' fill='#94a3b8' font-family='monospace' font-size='8.5'>3</text><text x='505' y='159' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Android &amp; Health</text><rect x='614' y='151' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='151' width='10.6' height='10' rx='5' fill='#34d399'/><text x='715' y='159' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text><text x='505' y='182' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Full Stack &amp; SaaS</text><rect x='614' y='174' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='174' width='10.6' height='10' rx='5' fill='#60a5fa'/><text x='715' y='182' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text></svg>"
     },
     "meta": {
-      "generated_at": "2026-12-27T06:51:01Z",
+      "generated_at": "2026-12-27T07:20:03Z",
       "projects_summary": {
-        "total_software": 26,
+        "total_software": 27,
         "public": 15,
-        "private": 11,
-        "active": 9,
+        "private": 12,
+        "active": 10,
         "archived": 17
       },
       "certifications_count": 18,
@@ -9077,8 +9293,8 @@ window.CV_DATA_EN = {
       "category": "software",
       "sub_category": "Native Android, Health Connect& PWA",
       "domain_tags": [
-        "fullstack",
-        "mobile"
+        "mobile",
+        "fullstack"
       ],
       "origin": "personal",
       "status": "active",
@@ -9537,8 +9753,8 @@ window.CV_DATA_EN = {
       "category": "software",
       "sub_category": "Creative Tools & Image Processing",
       "domain_tags": [
-        "backend",
-        "creative"
+        "creative",
+        "backend"
       ],
       "origin": "personal",
       "status": "active",
@@ -9591,9 +9807,9 @@ window.CV_DATA_EN = {
       "category": "software",
       "sub_category": "3D Visualization & System Tools",
       "domain_tags": [
-        "creative",
         "fullstack",
-        "systems"
+        "systems",
+        "creative"
       ],
       "origin": "personal",
       "status": "active",
@@ -9670,8 +9886,8 @@ window.CV_DATA_EN = {
       "category": "software",
       "sub_category": "SaaS Web, E-commerce & Serverless",
       "domain_tags": [
-        "backend",
-        "fullstack"
+        "fullstack",
+        "backend"
       ],
       "origin": "pro",
       "status": "active",
@@ -9745,8 +9961,8 @@ window.CV_DATA_EN = {
       "category": "software",
       "sub_category": "Frontend Architecture & SSOT Automation",
       "domain_tags": [
-        "devops",
-        "fullstack"
+        "fullstack",
+        "devops"
       ],
       "origin": "personal",
       "status": "active",
@@ -9894,6 +10110,78 @@ window.CV_DATA_EN = {
       "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='VeraMarket — Marketplace Universitario Geolocalizado'><defs><linearGradient id='g-proj-sw-veramarket' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#0a101d'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-proj-sw-veramarket)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#38bdf8' font-family='monospace' font-size='9.5' font-weight='bold'>VERAMARKET-UAO</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#451a03' stroke='#f59e0b' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='8.5' font-weight='bold'>PRIVATE</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#38bdf8' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>NEXT.JS 14</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>PWA + Leaflet</text><line x1='138' y1='76' x2='148' y2='76' stroke='#38bdf8' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#38bdf8'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#818cf8' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>FASTAPI ASYNC</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>JWT &amp; OpenAPI</text><line x1='268' y1='76' x2='278' y2='76' stroke='#818cf8' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#818cf8'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>POSTGIS DB</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Spatial Index</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='206.8' height='5' fill='#3178C6'/><rect x='228.8' y='122' width='150.4' height='5' fill='#3572A5'/><rect x='379.2' y='122' width='18.8' height='5' fill='#2496ed'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>TypeScript 55% • Python 40% • Dockerfile 5%</text><text x='398' y='140' text-anchor='end' fill='#38bdf8' font-family='monospace' font-size='8'>ACTIVE • 2025 - 2026</text></svg>"
     },
     {
+      "id": "proj-sw-veramarket",
+      "repo_name": "veramarket-uao",
+      "category": "software",
+      "sub_category": "Full Stack, Geolocation & Microservices",
+      "domain_tags": [
+        "fullstack",
+        "backend"
+      ],
+      "origin": "uao",
+      "status": "active",
+      "title": "VeraMarket— Geolocated University Marketplace",
+      "tagline": "University marketplace with interactive campus map, direct negotiation and asynchronous backend",
+      "summary_executive": "Geolocated e-commerce platform designed for the UAO community. Integrates real-time spatial navigation with Leaflet/OpenStreetMap, reactive frontend in Next.js 14 and asynchronous API in FastAPI with PostgreSQL + PostGIS.",
+      "description": "Modern monorepo architecture with separation between frontend (Next.js 14 App Router, TypeScript, Tailwind CSS, Zustand, PWA) and backend (FastAPI, Pydantic v2, SQLAlchemy 2.0 async, PostgreSQL 15 + PostGIS, JWT and bcrypt).",
+      "highlights": [
+        "PostGIS geospatial indexing for on-campus delivery and commerce points.",
+        "Decoupled monorepo architecture with OpenAPI validation and Alembic migrations.",
+        "Mobile-First design aimed at PWA."
+      ],
+      "architecture_details": "Next.js 14 App Router + Zustand; FastAPI + SQLAlchemy 2.0 Async + PostGIS + Docker Compose.",
+      "architecture_nodes": [
+        {
+          "title": "NEXT.JS 14",
+          "sub": "PWA + Leaflet"
+        },
+        {
+          "title": "FASTAPI ASYNC",
+          "sub": "JWT& OpenAPI"
+        },
+        {
+          "title": "POSTGIS DB",
+          "sub": "Spatial Index"
+        }
+      ],
+      "tech_stack": [
+        "FastAPI",
+        "Next.js 14",
+        "TypeScript",
+        "PostgreSQL + PostGIS",
+        "SQLAlchemy Async",
+        "Leaflet.js",
+        "Docker"
+      ],
+      "primary_language": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "pct": 55.0
+        },
+        {
+          "name": "Python",
+          "pct": 40.0
+        },
+        {
+          "name": "Dockerfile",
+          "pct": 5.0
+        }
+      ],
+      "metrics": "Geolocation PostGIS • Monorepo • PWA Mobile-First • Private",
+      "is_private": true,
+      "visibility": "private",
+      "access_note": "Private and confidential repository (local project pending publication). Technical demonstration available upon request.",
+      "links": {
+        "contact": "mailto:eduardcriolloyule2004@gmail.com?subject=Technical%20Demo%20Request%20-%20VeraMarket"
+      },
+      "pushed_at": "2026-08-01T00:00:00Z",
+      "date": "2025 - 2026",
+      "featured": false,
+      "source": "manual",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='VeraMarket — Marketplace Universitario Geolocalizado'><defs><linearGradient id='g-proj-sw-veramarket' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#0a101d'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-proj-sw-veramarket)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#38bdf8' font-family='monospace' font-size='9.5' font-weight='bold'>VERAMARKET-UAO</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#451a03' stroke='#f59e0b' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='8.5' font-weight='bold'>PRIVATE</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#38bdf8' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>NEXT.JS 14</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>PWA + Leaflet</text><line x1='138' y1='76' x2='148' y2='76' stroke='#38bdf8' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#38bdf8'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#818cf8' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>FASTAPI ASYNC</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>JWT &amp; OpenAPI</text><line x1='268' y1='76' x2='278' y2='76' stroke='#818cf8' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#818cf8'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>POSTGIS DB</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Spatial Index</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='206.8' height='5' fill='#3178C6'/><rect x='228.8' y='122' width='150.4' height='5' fill='#3572A5'/><rect x='379.2' y='122' width='18.8' height='5' fill='#2496ed'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>TypeScript 55% • Python 40% • Dockerfile 5%</text><text x='398' y='140' text-anchor='end' fill='#38bdf8' font-family='monospace' font-size='8'>ACTIVE • 2025 - 2026</text></svg>"
+    },
+    {
       "id": "gh-app-visor-local-comics",
       "repo_name": "app-visor-local-comics",
       "category": "software",
@@ -9957,8 +10245,8 @@ window.CV_DATA_EN = {
       "category": "software",
       "sub_category": "Cybersecurity & Web Analytics",
       "domain_tags": [
-        "fullstack",
-        "systems"
+        "systems",
+        "fullstack"
       ],
       "origin": "uao",
       "status": "archived",
@@ -10021,8 +10309,8 @@ window.CV_DATA_EN = {
       "category": "software",
       "sub_category": "PWA Serverless & Social Impact",
       "domain_tags": [
-        "backend",
-        "fullstack"
+        "fullstack",
+        "backend"
       ],
       "origin": "uao",
       "status": "archived",
@@ -10101,8 +10389,8 @@ window.CV_DATA_EN = {
       "category": "software",
       "sub_category": "Data Structures & Algorithms",
       "domain_tags": [
-        "fullstack",
-        "systems"
+        "systems",
+        "fullstack"
       ],
       "origin": "uao",
       "status": "archived",
@@ -10159,8 +10447,8 @@ window.CV_DATA_EN = {
       "category": "software",
       "sub_category": "Data Structures & Algorithms",
       "domain_tags": [
-        "fullstack",
-        "systems"
+        "systems",
+        "fullstack"
       ],
       "origin": "uao",
       "status": "archived",
@@ -10217,8 +10505,8 @@ window.CV_DATA_EN = {
       "category": "software",
       "sub_category": "Linear Data Structures & Memory",
       "domain_tags": [
-        "fullstack",
-        "systems"
+        "systems",
+        "fullstack"
       ],
       "origin": "uao",
       "status": "archived",
@@ -10338,8 +10626,8 @@ window.CV_DATA_EN = {
       "category": "software",
       "sub_category": "Cybersecurity & Virtualized Infrastructure",
       "domain_tags": [
-        "devops",
-        "systems"
+        "systems",
+        "devops"
       ],
       "origin": "uao",
       "status": "archived",
@@ -10471,8 +10759,8 @@ window.CV_DATA_EN = {
       "category": "software",
       "sub_category": "Graph Algorithms & Advanced Structures",
       "domain_tags": [
-        "fullstack",
-        "systems"
+        "systems",
+        "fullstack"
       ],
       "origin": "uao",
       "status": "archived",
@@ -10608,8 +10896,8 @@ window.CV_DATA_EN = {
       "category": "software",
       "sub_category": "Data Structures & Algorithms",
       "domain_tags": [
-        "fullstack",
-        "systems"
+        "systems",
+        "fullstack"
       ],
       "origin": "uao",
       "status": "archived",
@@ -10917,48 +11205,48 @@ window.CV_DATA_EN = {
   ],
   "analytics": {
     "stats": {
-      "total": 26,
+      "total": 27,
       "public_count": 15,
-      "private_count": 11,
-      "active_count": 9,
+      "private_count": 12,
+      "active_count": 10,
       "archived_count": 17,
-      "public_pct": 57.7,
-      "private_pct": 42.3,
+      "public_pct": 55.6,
+      "private_pct": 44.4,
       "top_languages": [
         {
           "name": "HTML",
           "count": 7,
-          "pct": 26.9,
+          "pct": 25.9,
           "color": "#e34c26"
         },
         {
           "name": "JavaScript",
           "count": 7,
-          "pct": 26.9,
+          "pct": 25.9,
           "color": "#eab308"
         },
         {
           "name": "Python",
           "count": 4,
-          "pct": 15.4,
+          "pct": 14.8,
           "color": "#3572A5"
         },
         {
           "name": "TypeScript",
-          "count": 3,
-          "pct": 11.5,
+          "count": 4,
+          "pct": 14.8,
           "color": "#3178C6"
         },
         {
           "name": "Kotlin",
           "count": 1,
-          "pct": 3.8,
+          "pct": 3.7,
           "color": "#A97BFF"
         },
         {
           "name": "Jupyter Notebook",
           "count": 1,
-          "pct": 3.8,
+          "pct": 3.7,
           "color": "#DA5B0B"
         }
       ],
@@ -10967,8 +11255,8 @@ window.CV_DATA_EN = {
           "key": "backend",
           "label_es": "Backend & APIs",
           "label_en": "Backend & APIs",
-          "count": 8,
-          "pct": 30.8,
+          "count": 9,
+          "pct": 33.3,
           "color": "#38bdf8"
         },
         {
@@ -10976,7 +11264,7 @@ window.CV_DATA_EN = {
           "label_es": "Sistemas, Redes & EDA",
           "label_en": "Systems, Net & DSA",
           "count": 8,
-          "pct": 30.8,
+          "pct": 29.6,
           "color": "#f59e0b"
         },
         {
@@ -10984,7 +11272,7 @@ window.CV_DATA_EN = {
           "label_es": "Cloud & DevOps",
           "label_en": "Cloud & DevOps",
           "count": 5,
-          "pct": 19.2,
+          "pct": 18.5,
           "color": "#60a5fa"
         },
         {
@@ -10992,7 +11280,7 @@ window.CV_DATA_EN = {
           "label_es": "IA, ML & Edge AI",
           "label_en": "AI, ML & Edge AI",
           "count": 3,
-          "pct": 11.5,
+          "pct": 11.1,
           "color": "#22d3ee"
         },
         {
@@ -11000,7 +11288,7 @@ window.CV_DATA_EN = {
           "label_es": "Android & Salud",
           "label_en": "Android & Health",
           "count": 1,
-          "pct": 3.8,
+          "pct": 3.7,
           "color": "#34d399"
         },
         {
@@ -11008,21 +11296,21 @@ window.CV_DATA_EN = {
           "label_es": "Full Stack & SaaS",
           "label_en": "Full Stack & SaaS",
           "count": 1,
-          "pct": 3.8,
+          "pct": 3.7,
           "color": "#60a5fa"
         }
       ]
     },
-    "svg_light": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 206' class='analytics-global-svg' role='img' aria-label='PORTFOLIO TELEMETRY // PUBLIC &amp; PRIVATE REPOSITORIES'><rect width='760' height='206' rx='10' fill='#f8fafc' stroke='#e2e8f0' stroke-width='1.5'/><text x='20' y='25' fill='#64748b' font-family='monospace' font-size='9.5' font-weight='bold'>PORTFOLIO TELEMETRY // PUBLIC &amp; PRIVATE REPOSITORIES</text><line x1='20' y1='33' x2='740' y2='33' stroke='#e2e8f0' stroke-width='1'/><line x1='236' y1='42' x2='236' y2='190' stroke='#e2e8f0' stroke-width='1'/><line x1='490' y1='42' x2='490' y2='190' stroke='#e2e8f0' stroke-width='1'/><rect x='20' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='43' y='64' text-anchor='middle' fill='#3b82f6' font-family='monospace' font-size='15' font-weight='bold'>26</text><text x='43' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Total</text><rect x='72' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='95' y='64' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='15' font-weight='bold'>15</text><text x='95' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Public</text><rect x='124' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='147' y='64' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='15' font-weight='bold'>11</text><text x='147' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Private</text><rect x='176' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='199' y='64' text-anchor='middle' fill='#06b6d4' font-family='monospace' font-size='15' font-weight='bold'>9</text><text x='199' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Active</text><text x='20' y='112' fill='#0f172a' font-family='sans-serif' font-size='9.5' font-weight='bold'>Repository Visibility</text><rect x='20' y='122' width='202' height='12' rx='6' fill='#e2e8f0'/><rect x='20' y='122' width='113.1' height='12' rx='4' fill='#10b981'/><rect x='133.1' y='122' width='82.9' height='12' rx='4' fill='#f59e0b'/><circle cx='25' cy='151' r='4' fill='#10b981'/><text x='33' y='154' fill='#64748b' font-family='sans-serif' font-size='9'>Public: 15 (57.7%)</text><circle cx='126' cy='151' r='4' fill='#f59e0b'/><text x='134' y='154' fill='#64748b' font-family='sans-serif' font-size='9'>Private: 11 (42.3%)</text><text x='20' y='178' fill='#64748b' font-family='monospace' font-size='8'>● Active: 9 | Archived: 17</text><text x='250' y='49' fill='#0f172a' font-family='sans-serif' font-size='9.5' font-weight='bold'>Primary Stack Distribution</text><text x='250' y='67' fill='#0f172a' font-family='sans-serif' font-size='9'>HTML</text><rect x='336' y='59' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='59' width='120.0' height='10' rx='5' fill='#e34c26'/><text x='462' y='67' fill='#64748b' font-family='monospace' font-size='8.5'>7</text><text x='250' y='90' fill='#0f172a' font-family='sans-serif' font-size='9'>JavaScript</text><rect x='336' y='82' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='82' width='120.0' height='10' rx='5' fill='#eab308'/><text x='462' y='90' fill='#64748b' font-family='monospace' font-size='8.5'>7</text><text x='250' y='113' fill='#0f172a' font-family='sans-serif' font-size='9'>Python</text><rect x='336' y='105' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='105' width='68.6' height='10' rx='5' fill='#3572A5'/><text x='462' y='113' fill='#64748b' font-family='monospace' font-size='8.5'>4</text><text x='250' y='136' fill='#0f172a' font-family='sans-serif' font-size='9'>TypeScript</text><rect x='336' y='128' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='128' width='51.4' height='10' rx='5' fill='#3178C6'/><text x='462' y='136' fill='#64748b' font-family='monospace' font-size='8.5'>3</text><text x='250' y='159' fill='#0f172a' font-family='sans-serif' font-size='9'>Kotlin</text><rect x='336' y='151' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='151' width='17.1' height='10' rx='5' fill='#A97BFF'/><text x='462' y='159' fill='#64748b' font-family='monospace' font-size='8.5'>1</text><text x='250' y='182' fill='#0f172a' font-family='sans-serif' font-size='9'>Jupyter Noteb…</text><rect x='336' y='174' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='174' width='17.1' height='10' rx='5' fill='#DA5B0B'/><text x='462' y='182' fill='#64748b' font-family='monospace' font-size='8.5'>1</text><text x='505' y='49' fill='#0f172a' font-family='sans-serif' font-size='9.5' font-weight='bold'>Engineering Domains</text><text x='505' y='67' fill='#0f172a' font-family='sans-serif' font-size='9'>Backend &amp; APIs</text><rect x='614' y='59' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='59' width='95.0' height='10' rx='5' fill='#38bdf8'/><text x='715' y='67' fill='#64748b' font-family='monospace' font-size='8.5'>8</text><text x='505' y='90' fill='#0f172a' font-family='sans-serif' font-size='9'>Systems, Net &amp; DSA</text><rect x='614' y='82' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='82' width='95.0' height='10' rx='5' fill='#f59e0b'/><text x='715' y='90' fill='#64748b' font-family='monospace' font-size='8.5'>8</text><text x='505' y='113' fill='#0f172a' font-family='sans-serif' font-size='9'>Cloud &amp; DevOps</text><rect x='614' y='105' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='105' width='59.4' height='10' rx='5' fill='#60a5fa'/><text x='715' y='113' fill='#64748b' font-family='monospace' font-size='8.5'>5</text><text x='505' y='136' fill='#0f172a' font-family='sans-serif' font-size='9'>AI, ML &amp; Edge AI</text><rect x='614' y='128' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='128' width='35.6' height='10' rx='5' fill='#22d3ee'/><text x='715' y='136' fill='#64748b' font-family='monospace' font-size='8.5'>3</text><text x='505' y='159' fill='#0f172a' font-family='sans-serif' font-size='9'>Android &amp; Health</text><rect x='614' y='151' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='151' width='11.9' height='10' rx='5' fill='#34d399'/><text x='715' y='159' fill='#64748b' font-family='monospace' font-size='8.5'>1</text><text x='505' y='182' fill='#0f172a' font-family='sans-serif' font-size='9'>Full Stack &amp; SaaS</text><rect x='614' y='174' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='174' width='11.9' height='10' rx='5' fill='#60a5fa'/><text x='715' y='182' fill='#64748b' font-family='monospace' font-size='8.5'>1</text></svg>",
-    "svg_dark": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 206' class='analytics-global-svg' role='img' aria-label='PORTFOLIO TELEMETRY // PUBLIC &amp; PRIVATE REPOSITORIES'><rect width='760' height='206' rx='10' fill='#0d1321' stroke='#28354f' stroke-width='1.5'/><text x='20' y='25' fill='#94a3b8' font-family='monospace' font-size='9.5' font-weight='bold'>PORTFOLIO TELEMETRY // PUBLIC &amp; PRIVATE REPOSITORIES</text><line x1='20' y1='33' x2='740' y2='33' stroke='#28354f' stroke-width='1'/><line x1='236' y1='42' x2='236' y2='190' stroke='#28354f' stroke-width='1'/><line x1='490' y1='42' x2='490' y2='190' stroke='#28354f' stroke-width='1'/><rect x='20' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='43' y='64' text-anchor='middle' fill='#3b82f6' font-family='monospace' font-size='15' font-weight='bold'>26</text><text x='43' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Total</text><rect x='72' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='95' y='64' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='15' font-weight='bold'>15</text><text x='95' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Public</text><rect x='124' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='147' y='64' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='15' font-weight='bold'>11</text><text x='147' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Private</text><rect x='176' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='199' y='64' text-anchor='middle' fill='#06b6d4' font-family='monospace' font-size='15' font-weight='bold'>9</text><text x='199' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Active</text><text x='20' y='112' fill='#f1f5f9' font-family='sans-serif' font-size='9.5' font-weight='bold'>Repository Visibility</text><rect x='20' y='122' width='202' height='12' rx='6' fill='#1e293b'/><rect x='20' y='122' width='113.1' height='12' rx='4' fill='#10b981'/><rect x='133.1' y='122' width='82.9' height='12' rx='4' fill='#f59e0b'/><circle cx='25' cy='151' r='4' fill='#10b981'/><text x='33' y='154' fill='#94a3b8' font-family='sans-serif' font-size='9'>Public: 15 (57.7%)</text><circle cx='126' cy='151' r='4' fill='#f59e0b'/><text x='134' y='154' fill='#94a3b8' font-family='sans-serif' font-size='9'>Private: 11 (42.3%)</text><text x='20' y='178' fill='#94a3b8' font-family='monospace' font-size='8'>● Active: 9 | Archived: 17</text><text x='250' y='49' fill='#f1f5f9' font-family='sans-serif' font-size='9.5' font-weight='bold'>Primary Stack Distribution</text><text x='250' y='67' fill='#f1f5f9' font-family='sans-serif' font-size='9'>HTML</text><rect x='336' y='59' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='59' width='120.0' height='10' rx='5' fill='#e34c26'/><text x='462' y='67' fill='#94a3b8' font-family='monospace' font-size='8.5'>7</text><text x='250' y='90' fill='#f1f5f9' font-family='sans-serif' font-size='9'>JavaScript</text><rect x='336' y='82' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='82' width='120.0' height='10' rx='5' fill='#eab308'/><text x='462' y='90' fill='#94a3b8' font-family='monospace' font-size='8.5'>7</text><text x='250' y='113' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Python</text><rect x='336' y='105' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='105' width='68.6' height='10' rx='5' fill='#3572A5'/><text x='462' y='113' fill='#94a3b8' font-family='monospace' font-size='8.5'>4</text><text x='250' y='136' fill='#f1f5f9' font-family='sans-serif' font-size='9'>TypeScript</text><rect x='336' y='128' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='128' width='51.4' height='10' rx='5' fill='#3178C6'/><text x='462' y='136' fill='#94a3b8' font-family='monospace' font-size='8.5'>3</text><text x='250' y='159' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Kotlin</text><rect x='336' y='151' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='151' width='17.1' height='10' rx='5' fill='#A97BFF'/><text x='462' y='159' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text><text x='250' y='182' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Jupyter Noteb…</text><rect x='336' y='174' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='174' width='17.1' height='10' rx='5' fill='#DA5B0B'/><text x='462' y='182' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text><text x='505' y='49' fill='#f1f5f9' font-family='sans-serif' font-size='9.5' font-weight='bold'>Engineering Domains</text><text x='505' y='67' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Backend &amp; APIs</text><rect x='614' y='59' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='59' width='95.0' height='10' rx='5' fill='#38bdf8'/><text x='715' y='67' fill='#94a3b8' font-family='monospace' font-size='8.5'>8</text><text x='505' y='90' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Systems, Net &amp; DSA</text><rect x='614' y='82' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='82' width='95.0' height='10' rx='5' fill='#f59e0b'/><text x='715' y='90' fill='#94a3b8' font-family='monospace' font-size='8.5'>8</text><text x='505' y='113' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Cloud &amp; DevOps</text><rect x='614' y='105' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='105' width='59.4' height='10' rx='5' fill='#60a5fa'/><text x='715' y='113' fill='#94a3b8' font-family='monospace' font-size='8.5'>5</text><text x='505' y='136' fill='#f1f5f9' font-family='sans-serif' font-size='9'>AI, ML &amp; Edge AI</text><rect x='614' y='128' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='128' width='35.6' height='10' rx='5' fill='#22d3ee'/><text x='715' y='136' fill='#94a3b8' font-family='monospace' font-size='8.5'>3</text><text x='505' y='159' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Android &amp; Health</text><rect x='614' y='151' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='151' width='11.9' height='10' rx='5' fill='#34d399'/><text x='715' y='159' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text><text x='505' y='182' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Full Stack &amp; SaaS</text><rect x='614' y='174' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='174' width='11.9' height='10' rx='5' fill='#60a5fa'/><text x='715' y='182' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text></svg>"
+    "svg_light": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 206' class='analytics-global-svg' role='img' aria-label='PORTFOLIO TELEMETRY // PUBLIC &amp; PRIVATE REPOSITORIES'><rect width='760' height='206' rx='10' fill='#f8fafc' stroke='#e2e8f0' stroke-width='1.5'/><text x='20' y='25' fill='#64748b' font-family='monospace' font-size='9.5' font-weight='bold'>PORTFOLIO TELEMETRY // PUBLIC &amp; PRIVATE REPOSITORIES</text><line x1='20' y1='33' x2='740' y2='33' stroke='#e2e8f0' stroke-width='1'/><line x1='236' y1='42' x2='236' y2='190' stroke='#e2e8f0' stroke-width='1'/><line x1='490' y1='42' x2='490' y2='190' stroke='#e2e8f0' stroke-width='1'/><rect x='20' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='43' y='64' text-anchor='middle' fill='#3b82f6' font-family='monospace' font-size='15' font-weight='bold'>27</text><text x='43' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Total</text><rect x='72' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='95' y='64' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='15' font-weight='bold'>15</text><text x='95' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Public</text><rect x='124' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='147' y='64' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='15' font-weight='bold'>12</text><text x='147' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Private</text><rect x='176' y='42' width='46' height='46' rx='6' fill='#ffffff' stroke='#e2e8f0' stroke-width='1'/><text x='199' y='64' text-anchor='middle' fill='#06b6d4' font-family='monospace' font-size='15' font-weight='bold'>10</text><text x='199' y='79' text-anchor='middle' fill='#64748b' font-family='sans-serif' font-size='8'>Active</text><text x='20' y='112' fill='#0f172a' font-family='sans-serif' font-size='9.5' font-weight='bold'>Repository Visibility</text><rect x='20' y='122' width='202' height='12' rx='6' fill='#e2e8f0'/><rect x='20' y='122' width='108.9' height='12' rx='4' fill='#10b981'/><rect x='128.9' y='122' width='87.1' height='12' rx='4' fill='#f59e0b'/><circle cx='25' cy='151' r='4' fill='#10b981'/><text x='33' y='154' fill='#64748b' font-family='sans-serif' font-size='9'>Public: 15 (55.6%)</text><circle cx='126' cy='151' r='4' fill='#f59e0b'/><text x='134' y='154' fill='#64748b' font-family='sans-serif' font-size='9'>Private: 12 (44.4%)</text><text x='20' y='178' fill='#64748b' font-family='monospace' font-size='8'>● Active: 10 | Archived: 17</text><text x='250' y='49' fill='#0f172a' font-family='sans-serif' font-size='9.5' font-weight='bold'>Primary Stack Distribution</text><text x='250' y='67' fill='#0f172a' font-family='sans-serif' font-size='9'>HTML</text><rect x='336' y='59' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='59' width='120.0' height='10' rx='5' fill='#e34c26'/><text x='462' y='67' fill='#64748b' font-family='monospace' font-size='8.5'>7</text><text x='250' y='90' fill='#0f172a' font-family='sans-serif' font-size='9'>JavaScript</text><rect x='336' y='82' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='82' width='120.0' height='10' rx='5' fill='#eab308'/><text x='462' y='90' fill='#64748b' font-family='monospace' font-size='8.5'>7</text><text x='250' y='113' fill='#0f172a' font-family='sans-serif' font-size='9'>Python</text><rect x='336' y='105' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='105' width='68.6' height='10' rx='5' fill='#3572A5'/><text x='462' y='113' fill='#64748b' font-family='monospace' font-size='8.5'>4</text><text x='250' y='136' fill='#0f172a' font-family='sans-serif' font-size='9'>TypeScript</text><rect x='336' y='128' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='128' width='68.6' height='10' rx='5' fill='#3178C6'/><text x='462' y='136' fill='#64748b' font-family='monospace' font-size='8.5'>4</text><text x='250' y='159' fill='#0f172a' font-family='sans-serif' font-size='9'>Kotlin</text><rect x='336' y='151' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='151' width='17.1' height='10' rx='5' fill='#A97BFF'/><text x='462' y='159' fill='#64748b' font-family='monospace' font-size='8.5'>1</text><text x='250' y='182' fill='#0f172a' font-family='sans-serif' font-size='9'>Jupyter Noteb…</text><rect x='336' y='174' width='120' height='10' rx='5' fill='#e2e8f0'/><rect x='336' y='174' width='17.1' height='10' rx='5' fill='#DA5B0B'/><text x='462' y='182' fill='#64748b' font-family='monospace' font-size='8.5'>1</text><text x='505' y='49' fill='#0f172a' font-family='sans-serif' font-size='9.5' font-weight='bold'>Engineering Domains</text><text x='505' y='67' fill='#0f172a' font-family='sans-serif' font-size='9'>Backend &amp; APIs</text><rect x='614' y='59' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='59' width='95.0' height='10' rx='5' fill='#38bdf8'/><text x='715' y='67' fill='#64748b' font-family='monospace' font-size='8.5'>9</text><text x='505' y='90' fill='#0f172a' font-family='sans-serif' font-size='9'>Systems, Net &amp; DSA</text><rect x='614' y='82' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='82' width='84.4' height='10' rx='5' fill='#f59e0b'/><text x='715' y='90' fill='#64748b' font-family='monospace' font-size='8.5'>8</text><text x='505' y='113' fill='#0f172a' font-family='sans-serif' font-size='9'>Cloud &amp; DevOps</text><rect x='614' y='105' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='105' width='52.8' height='10' rx='5' fill='#60a5fa'/><text x='715' y='113' fill='#64748b' font-family='monospace' font-size='8.5'>5</text><text x='505' y='136' fill='#0f172a' font-family='sans-serif' font-size='9'>AI, ML &amp; Edge AI</text><rect x='614' y='128' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='128' width='31.7' height='10' rx='5' fill='#22d3ee'/><text x='715' y='136' fill='#64748b' font-family='monospace' font-size='8.5'>3</text><text x='505' y='159' fill='#0f172a' font-family='sans-serif' font-size='9'>Android &amp; Health</text><rect x='614' y='151' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='151' width='10.6' height='10' rx='5' fill='#34d399'/><text x='715' y='159' fill='#64748b' font-family='monospace' font-size='8.5'>1</text><text x='505' y='182' fill='#0f172a' font-family='sans-serif' font-size='9'>Full Stack &amp; SaaS</text><rect x='614' y='174' width='95' height='10' rx='5' fill='#e2e8f0'/><rect x='614' y='174' width='10.6' height='10' rx='5' fill='#60a5fa'/><text x='715' y='182' fill='#64748b' font-family='monospace' font-size='8.5'>1</text></svg>",
+    "svg_dark": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 206' class='analytics-global-svg' role='img' aria-label='PORTFOLIO TELEMETRY // PUBLIC &amp; PRIVATE REPOSITORIES'><rect width='760' height='206' rx='10' fill='#0d1321' stroke='#28354f' stroke-width='1.5'/><text x='20' y='25' fill='#94a3b8' font-family='monospace' font-size='9.5' font-weight='bold'>PORTFOLIO TELEMETRY // PUBLIC &amp; PRIVATE REPOSITORIES</text><line x1='20' y1='33' x2='740' y2='33' stroke='#28354f' stroke-width='1'/><line x1='236' y1='42' x2='236' y2='190' stroke='#28354f' stroke-width='1'/><line x1='490' y1='42' x2='490' y2='190' stroke='#28354f' stroke-width='1'/><rect x='20' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='43' y='64' text-anchor='middle' fill='#3b82f6' font-family='monospace' font-size='15' font-weight='bold'>27</text><text x='43' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Total</text><rect x='72' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='95' y='64' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='15' font-weight='bold'>15</text><text x='95' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Public</text><rect x='124' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='147' y='64' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='15' font-weight='bold'>12</text><text x='147' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Private</text><rect x='176' y='42' width='46' height='46' rx='6' fill='#151d30' stroke='#28354f' stroke-width='1'/><text x='199' y='64' text-anchor='middle' fill='#06b6d4' font-family='monospace' font-size='15' font-weight='bold'>10</text><text x='199' y='79' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8'>Active</text><text x='20' y='112' fill='#f1f5f9' font-family='sans-serif' font-size='9.5' font-weight='bold'>Repository Visibility</text><rect x='20' y='122' width='202' height='12' rx='6' fill='#1e293b'/><rect x='20' y='122' width='108.9' height='12' rx='4' fill='#10b981'/><rect x='128.9' y='122' width='87.1' height='12' rx='4' fill='#f59e0b'/><circle cx='25' cy='151' r='4' fill='#10b981'/><text x='33' y='154' fill='#94a3b8' font-family='sans-serif' font-size='9'>Public: 15 (55.6%)</text><circle cx='126' cy='151' r='4' fill='#f59e0b'/><text x='134' y='154' fill='#94a3b8' font-family='sans-serif' font-size='9'>Private: 12 (44.4%)</text><text x='20' y='178' fill='#94a3b8' font-family='monospace' font-size='8'>● Active: 10 | Archived: 17</text><text x='250' y='49' fill='#f1f5f9' font-family='sans-serif' font-size='9.5' font-weight='bold'>Primary Stack Distribution</text><text x='250' y='67' fill='#f1f5f9' font-family='sans-serif' font-size='9'>HTML</text><rect x='336' y='59' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='59' width='120.0' height='10' rx='5' fill='#e34c26'/><text x='462' y='67' fill='#94a3b8' font-family='monospace' font-size='8.5'>7</text><text x='250' y='90' fill='#f1f5f9' font-family='sans-serif' font-size='9'>JavaScript</text><rect x='336' y='82' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='82' width='120.0' height='10' rx='5' fill='#eab308'/><text x='462' y='90' fill='#94a3b8' font-family='monospace' font-size='8.5'>7</text><text x='250' y='113' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Python</text><rect x='336' y='105' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='105' width='68.6' height='10' rx='5' fill='#3572A5'/><text x='462' y='113' fill='#94a3b8' font-family='monospace' font-size='8.5'>4</text><text x='250' y='136' fill='#f1f5f9' font-family='sans-serif' font-size='9'>TypeScript</text><rect x='336' y='128' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='128' width='68.6' height='10' rx='5' fill='#3178C6'/><text x='462' y='136' fill='#94a3b8' font-family='monospace' font-size='8.5'>4</text><text x='250' y='159' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Kotlin</text><rect x='336' y='151' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='151' width='17.1' height='10' rx='5' fill='#A97BFF'/><text x='462' y='159' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text><text x='250' y='182' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Jupyter Noteb…</text><rect x='336' y='174' width='120' height='10' rx='5' fill='#1e293b'/><rect x='336' y='174' width='17.1' height='10' rx='5' fill='#DA5B0B'/><text x='462' y='182' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text><text x='505' y='49' fill='#f1f5f9' font-family='sans-serif' font-size='9.5' font-weight='bold'>Engineering Domains</text><text x='505' y='67' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Backend &amp; APIs</text><rect x='614' y='59' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='59' width='95.0' height='10' rx='5' fill='#38bdf8'/><text x='715' y='67' fill='#94a3b8' font-family='monospace' font-size='8.5'>9</text><text x='505' y='90' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Systems, Net &amp; DSA</text><rect x='614' y='82' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='82' width='84.4' height='10' rx='5' fill='#f59e0b'/><text x='715' y='90' fill='#94a3b8' font-family='monospace' font-size='8.5'>8</text><text x='505' y='113' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Cloud &amp; DevOps</text><rect x='614' y='105' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='105' width='52.8' height='10' rx='5' fill='#60a5fa'/><text x='715' y='113' fill='#94a3b8' font-family='monospace' font-size='8.5'>5</text><text x='505' y='136' fill='#f1f5f9' font-family='sans-serif' font-size='9'>AI, ML &amp; Edge AI</text><rect x='614' y='128' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='128' width='31.7' height='10' rx='5' fill='#22d3ee'/><text x='715' y='136' fill='#94a3b8' font-family='monospace' font-size='8.5'>3</text><text x='505' y='159' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Android &amp; Health</text><rect x='614' y='151' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='151' width='10.6' height='10' rx='5' fill='#34d399'/><text x='715' y='159' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text><text x='505' y='182' fill='#f1f5f9' font-family='sans-serif' font-size='9'>Full Stack &amp; SaaS</text><rect x='614' y='174' width='95' height='10' rx='5' fill='#1e293b'/><rect x='614' y='174' width='10.6' height='10' rx='5' fill='#60a5fa'/><text x='715' y='182' fill='#94a3b8' font-family='monospace' font-size='8.5'>1</text></svg>"
   },
   "meta": {
-    "generated_at": "2026-12-27T06:51:01Z",
+    "generated_at": "2026-12-27T07:20:03Z",
     "projects_summary": {
-      "total_software": 26,
+      "total_software": 27,
       "public": 15,
-      "private": 11,
-      "active": 9,
+      "private": 12,
+      "active": 10,
       "archived": 17
     },
     "certifications_count": 18,
