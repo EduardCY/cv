@@ -62,7 +62,7 @@
         .sys-subtitle { font-size:12px; font-weight:bold; color:#222; }
         .sys-detail { font-size:11px; color:#333; line-height:1.4; }
         .sys-well { border-top:2px solid var(--win-gray-dark); border-left:2px solid var(--win-gray-dark); border-right:2px solid #fff; border-bottom:2px solid #fff; background:#fff; padding:8px 10px; font-size:11px; line-height:1.5; margin-top:4px; }
-        .analytics-wrap { background:#0d1321; border-top:2px solid var(--win-gray-dark); border-left:2px solid var(--win-gray-dark); border-right:2px solid #fff; border-bottom:2px solid #fff; padding:4px; }
+        .analytics-wrap { background:var(--win-gray); border-top:2px solid var(--win-gray-dark); border-left:2px solid var(--win-gray-dark); border-right:2px solid #fff; border-bottom:2px solid #fff; padding:2px; }
         .analytics-wrap svg { width:100%; height:auto; display:block; }
         .metrics-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:10px; }
         .metric-item { border-top:1px solid var(--win-gray-dark); border-left:1px solid var(--win-gray-dark); border-right:1px solid #fff; border-bottom:1px solid #fff; background:var(--win-gray-light); padding:8px; display:flex; gap:8px; }
@@ -374,7 +374,7 @@
             ['linkAts', 'btnQuickAts'].forEach((id) => { document.getElementById(id).setAttribute('data-base-href', atsPath); });
 
             const wrap = document.getElementById('portalAnalyticsWrap');
-            if (wrap) wrap.innerHTML = analytics.svg_dark || '';
+            if (wrap) wrap.innerHTML = analytics.svg_win97 || analytics.svg_light || '';
 
             document.getElementById('metricsGrid').innerHTML = d.metrics
                 .map(([ico, t, desc]) => `<div class="metric-item"><span class="metric-icon">${ico}</span><div class="metric-text"><strong>${t}</strong><p>${desc}</p></div></div>`)

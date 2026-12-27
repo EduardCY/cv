@@ -373,7 +373,7 @@ function renderProfileWindow(prof) {
 function renderAnalyticsBar(analytics) {
     const wrap = document.getElementById('explorerAnalyticsWrap');
     if (!wrap) return;
-    wrap.innerHTML = analytics.svg_dark || '';
+    wrap.innerHTML = analytics.svg_win97 || analytics.svg_light || '';
 }
 
 function toggleAnalyticsBar() {

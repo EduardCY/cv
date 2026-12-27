@@ -393,6 +393,133 @@ def render_global_analytics_svg(stats: dict[str, Any], lang: str = "es", theme: 
     )
 
 
+def render_win97_analytics_svg(stats: dict[str, Any], lang: str = "es") -> str:
+    """Genera el panel analítico global en estilo auténtico Windows 97/98 (biseles 3D, 0px radius, barras segmentadas)."""
+    is_en = lang == "en"
+    title = (
+        "PROJECTS TELEMETRY MONITOR — PUBLIC & PRIVATE REPOSITORIES"
+        if is_en
+        else "MONITOR DE TELEMETRÍA — REPOSITORIOS PÚBLICOS Y PRIVADOS"
+    )
+    lbl_total = "Total"
+    lbl_pub = "Public" if is_en else "Públicos"
+    lbl_priv = "Private" if is_en else "Privados"
+    lbl_act = "Active" if is_en else "Activos"
+    lbl_arch = "Archived" if is_en else "Archivados"
+    lbl_vis_sec = "Repository Visibility" if is_en else "Visibilidad de Repositorios"
+    lbl_lang_sec = "Primary Languages" if is_en else "Lenguaje Principal"
+    lbl_disc_sec = "Engineering Domains" if is_en else "Áreas de Ingeniería"
+
+    def bevel_sunken(x: float, y: float, w: float, h: float, fill: str = "#ffffff") -> str:
+        return (
+            f"<rect x='{x}' y='{y}' width='{w}' height='{h}' fill='{fill}'/>"
+            f"<line x1='{x}' y1='{y}' x2='{x + w}' y2='{y}' stroke='#808080' stroke-width='1'/>"
+            f"<line x1='{x}' y1='{y}' x2='{x}' y2='{y + h}' stroke='#808080' stroke-width='1'/>"
+            f"<line x1='{x + 1}' y1='{y + 1}' x2='{x + w - 1}' y2='{y + 1}' stroke='#000000' stroke-width='1'/>"
+            f"<line x1='{x + 1}' y1='{y + 1}' x2='{x + 1}' y2='{y + h - 1}' stroke='#000000' stroke-width='1'/>"
+            f"<line x1='{x}' y1='{y + h}' x2='{x + w}' y2='{y + h}' stroke='#ffffff' stroke-width='1'/>"
+            f"<line x1='{x + w}' y1='{y}' x2='{x + w}' y2='{y + h}' stroke='#ffffff' stroke-width='1'/>"
+        )
+
+    def win97_segmented_bar(x: float, y: float, track_w: float, fill_w: float, color: str, h: int = 10) -> str:
+        """Barra de progreso clásica segmentada de Windows 95/97/98."""
+        parts = [bevel_sunken(x, y, track_w, h, "#ffffff")]
+        inner_x = x + 2
+        inner_w = max(0.0, min(fill_w, track_w - 4))
+        seg_w = 6
+        gap = 2
+        cur = 0.0
+        while cur + 2 <= inner_w:
+            sw = min(seg_w, inner_w - cur)
+            parts.append(f"<rect x='{inner_x + cur:.1f}' y='{y + 2}' width='{sw:.1f}' height='{h - 4}' fill='{color}'/>")
+            cur += seg_w + gap
+        return "".join(parts)
+
+    total = max(1, stats["total"])
+    pub_w = (stats["public_count"] / total) * 202
+    priv_w = (stats["private_count"] / total) * 202
+
+    # 4 contadores KPI estilo pozo hundido clásico
+    kpis = [
+        (lbl_total, stats["total"], "#000080", 14),
+        (lbl_pub, stats["public_count"], "#006400", 67),
+        (lbl_priv, stats["private_count"], "#8b4513", 120),
+        (lbl_act, stats["active_count"], "#008080", 173),
+    ]
+    kpi_svg = []
+    for label, val, col, x in kpis:
+        kpi_svg.append(
+            bevel_sunken(x, 38, 48, 44, "#ffffff")
+            + f"<text x='{x + 24}' y='60' text-anchor='middle' fill='{col}' font-family='Courier New, monospace' font-size='15' font-weight='bold'>{val}</text>"
+            + f"<text x='{x + 24}' y='75' text-anchor='middle' fill='#000000' font-family='Tahoma, Arial, sans-serif' font-size='8.5'>{esc(label)}</text>"
+        )
+
+    # Barra apilada de visibilidad con bisel hundido Win97
+    vis_svg = (
+        f"<text x='14' y='103' fill='#000080' font-family='Tahoma, Arial, sans-serif' font-size='9.5' font-weight='bold'>{esc(lbl_vis_sec)}</text>"
+        + bevel_sunken(14, 110, 207, 14, "#ffffff")
+        + f"<rect x='16' y='112' width='{max(4, pub_w):.1f}' height='10' fill='#008000'/>"
+        + f"<rect x='{16 + pub_w:.1f}' y='112' width='{max(0, priv_w):.1f}' height='10' fill='#b45309'/>"
+        + f"<rect x='14' y='133' width='8' height='8' fill='#008000' stroke='#000000' stroke-width='0.7'/>"
+        + f"<text x='26' y='140' fill='#000000' font-family='Tahoma, Arial, sans-serif' font-size='9'>{esc(lbl_pub)}: {stats['public_count']} ({stats['public_pct']}%)</text>"
+        + f"<rect x='122' y='133' width='8' height='8' fill='#b45309' stroke='#000000' stroke-width='0.7'/>"
+        + f"<text x='134' y='140' fill='#000000' font-family='Tahoma, Arial, sans-serif' font-size='9'>{esc(lbl_priv)}: {stats['private_count']} ({stats['private_pct']}%)</text>"
+        + bevel_sunken(14, 152, 207, 22, "#dfdfdf")
+        + f"<text x='22' y='166' fill='#000000' font-family='Courier New, monospace' font-size='8.5'>{esc(lbl_act)}: {stats['active_count']} | {esc(lbl_arch)}: {stats['archived_count']}</text>"
+    )
+
+    # Columna central: Lenguajes con barras segmentadas Win97
+    win97_lang_colors = ["#000080", "#008080", "#006400", "#800000", "#4b0082", "#8b4513"]
+    lang_rows = []
+    langs = stats["top_languages"]
+    max_cnt = max([l["count"] for l in langs], default=1)
+    for i, item in enumerate(langs[:6]):
+        y = 54 + i * 21
+        bw = (item["count"] / max_cnt) * 124
+        col = win97_lang_colors[i % len(win97_lang_colors)]
+        lang_rows.append(
+            f"<text x='242' y='{y + 9}' fill='#000000' font-family='Tahoma, Arial, sans-serif' font-size='9'>{esc(shorten(item['name'], 13))}</text>"
+            + win97_segmented_bar(326, y, 128, bw, col, h=11)
+            + f"<text x='460' y='{y + 9}' fill='#000080' font-family='Courier New, monospace' font-size='9' font-weight='bold'>{item['count']}</text>"
+        )
+
+    # Columna derecha: Dominios con barras segmentadas Win97
+    disc_rows = []
+    discs = stats["disciplines"]
+    max_d = max([d["count"] for d in discs], default=1)
+    for i, item in enumerate(discs[:6]):
+        y = 54 + i * 21
+        label = item["label_en"] if is_en else item["label_es"]
+        bw = (item["count"] / max_d) * 100
+        col = "#000080" if i % 2 == 0 else "#008080"
+        disc_rows.append(
+            f"<text x='496' y='{y + 9}' fill='#000000' font-family='Tahoma, Arial, sans-serif' font-size='9'>{esc(shorten(label, 18))}</text>"
+            + win97_segmented_bar(610, y, 104, bw, col, h=11)
+            + f"<text x='720' y='{y + 9}' fill='#000080' font-family='Courier New, monospace' font-size='9' font-weight='bold'>{item['count']}</text>"
+        )
+
+    return (
+        f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 190' class='analytics-global-svg win97-analytics-svg' role='img' aria-label='{esc(title)}'>"
+        "<defs><linearGradient id='win97bar' x1='0' y1='0' x2='1' y2='0'>"
+        "<stop offset='0%' stop-color='#000080'/><stop offset='100%' stop-color='#1084d0'/></linearGradient></defs>"
+        "<rect width='760' height='190' fill='#c0c0c0'/>"
+        "<rect x='1' y='1' width='758' height='188' fill='none' stroke='#808080' stroke-width='1'/>"
+        "<rect x='3' y='3' width='754' height='22' fill='url(#win97bar)'/>"
+        f"<text x='12' y='18' fill='#ffffff' font-family='Tahoma, Arial, sans-serif' font-size='10' font-weight='bold'>{esc(title)}</text>"
+        "<line x1='231' y1='34' x2='231' y2='180' stroke='#808080' stroke-width='1'/>"
+        "<line x1='232' y1='34' x2='232' y2='180' stroke='#ffffff' stroke-width='1'/>"
+        "<line x1='485' y1='34' x2='485' y2='180' stroke='#808080' stroke-width='1'/>"
+        "<line x1='486' y1='34' x2='486' y2='180' stroke='#ffffff' stroke-width='1'/>"
+        + "".join(kpi_svg)
+        + vis_svg
+        + f"<text x='242' y='45' fill='#000080' font-family='Tahoma, Arial, sans-serif' font-size='9.5' font-weight='bold'>{esc(lbl_lang_sec)}</text>"
+        + "".join(lang_rows)
+        + f"<text x='496' y='45' fill='#000080' font-family='Tahoma, Arial, sans-serif' font-size='9.5' font-weight='bold'>{esc(lbl_disc_sec)}</text>"
+        + "".join(disc_rows)
+        + "</svg>"
+    )
+
+
 def generate_graphics() -> None:
     print("=" * 68)
     print(" GENERADOR DE GRÁFICOS VECTORIALES SVG (PROYECTO + GLOBAL)")
@@ -423,11 +550,13 @@ def generate_graphics() -> None:
             "stats": stats,
             "svg_light": render_global_analytics_svg(stats, lang="es", theme="light"),
             "svg_dark": render_global_analytics_svg(stats, lang="es", theme="dark"),
+            "svg_win97": render_win97_analytics_svg(stats, lang="es"),
         },
         "en": {
             "stats": stats,
             "svg_light": render_global_analytics_svg(stats, lang="en", theme="light"),
             "svg_dark": render_global_analytics_svg(stats, lang="en", theme="dark"),
+            "svg_win97": render_win97_analytics_svg(stats, lang="en"),
         },
     }
     ANALYTICS_PATH.write_text(json.dumps(analytics_doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
