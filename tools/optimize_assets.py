@@ -77,9 +77,9 @@ def optimize_images() -> list[str]:
     OPT_DIR.mkdir(parents=True, exist_ok=True)
 
     # 1. Foto de perfil (FotoPerfil_01.JPG -> fallback data/assets/foto.png)
+    # Fuente cruda solo existe en local (ignorada en Git). En CI NO se debe caer a
+    # data/assets/foto.png: sobrescribiría la foto oficial ya optimizada con una antigua.
     profile_src = IMG_DIR / "FotoPerfil_01.JPG"
-    if not profile_src.exists():
-        profile_src = WORKSPACE_ROOT / "data" / "assets" / "foto.png"
 
     if profile_src.exists():
         src_size_kb = profile_src.stat().st_size / 1024
