@@ -1,284 +1,1762 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "_comment": "==============================================================================\n MASTER FILE: GLOBAL PROJECTS REPOSITORY (ENGLISH - SOFTWARE & CREATIVE ARTS)\n Location: /data/projects_en.json\n Purpose: Centralize detailed projects with executive summaries, technical specs,\n          and direct links to GitHub repositories and live demos.\n==============================================================================",
+  "_comment": "AUTO-GENERATED from data/projects.json by tools/translate_i18n.py.",
+  "generated_at": "2026-12-27T06:33:18Z",
+  "github_user": "EduardCY",
+  "summary": {
+    "total_software": 26,
+    "public": 15,
+    "private": 11,
+    "active": 9,
+    "archived": 17
+  },
   "projects": [
     {
-      "id": "proj-sw-001",
+      "id": "gh-app-win98-wellness-suite",
+      "repo_name": "app-win98-wellness-suite",
       "category": "software",
-      "sub_category": "Full Stack, Geolocation & Microservices",
-      "title": "VeraMarket — Geolocated University Marketplace",
-      "tagline": "Campus marketplace with interactive mapping, direct student negotiation, and async backend",
-      "summary_executive": "Geolocated e-commerce platform built for the Universidad Autónoma de Occidente (UAO) community. Integrates real-time campus spatial navigation with Leaflet and OpenStreetMap, reactive state management in Next.js 14, and a high-performance RESTful API in FastAPI with PostgreSQL and PostGIS extensions.",
-      "description": "Modern monorepo architecture with clean separation of concerns. The presentation layer is built with Next.js 14 (App Router), TypeScript, Tailwind CSS, and Zustand for lightweight state management, supporting PWA features for instant mobile usage. The asynchronous backend, built in Python 3.11 with FastAPI and Pydantic v2, handles persistence via SQLAlchemy 2.0 async on PostgreSQL 15 with PostGIS for proximity queries, alongside JWT token authentication and bcrypt hashing.",
-      "highlights": [
-        "Geospatial indexing with PostGIS for precise delivery and trading spots across campus grounds.",
-        "Decoupled monorepo architecture with strict OpenAPI contract validation and Alembic schema migrations.",
-        "Mobile-first PWA design with ultra-fast page load times and offline caching."
+      "sub_category": "Native Android, Health Connect& PWA",
+      "domain_tags": [
+        "fullstack",
+        "mobile"
       ],
-      "architecture_details": "Next.js 14 App Router with Zustand frontend; FastAPI with SQLAlchemy 2.0 Async, PostGIS, and Docker Compose backend.",
-      "tech_stack": ["FastAPI (Python 3.11+)", "Next.js 14 (App Router)", "TypeScript", "PostgreSQL 15 + PostGIS", "SQLAlchemy 2.0 (async)", "Leaflet.js / OSM", "Docker Compose", "Tailwind CSS"],
-      "metrics": "PostGIS Spatial Geolocation • Decoupled Monorepo • Mobile-First PWA • JWT/bcrypt Auth",
+      "origin": "personal",
+      "status": "active",
+      "title": "Win98 Wellness Suite — Android App & PWA Health",
+      "tagline": "LevelUp comprehensive calendar, fitness, sleep and gamification suite with Google Health Connect",
+      "summary_executive": "Multiplatform private suite (native Android + PWA) with retro Windows 98 aesthetics that unifies calendar, fitness tracking, sleep monitoring and LevelUp gamification by integrating biometric data through Google Health Connect and Firebase.",
+      "description": "Application developed in Kotlin with Jetpack Compose, Room and Firebase synchronization, along with a complementary PWA. It integrates BLE GATT and Google Health Connect sensors to consolidate heart rate, physical activity, and rest metrics into a nostalgic yet reactive interface.",
+      "highlights": [
+        "Native integration with Google Health Connect and offline-first architecture on Android (Room).",
+        "Retro-functional design inspired by Windows 98 with Jetpack Compose and independent modules.",
+        "Secure synchronization with Firebase and health data privacy-oriented approach."
+      ],
+      "architecture_details": "Kotlin + Jetpack Compose + Room + Health Connect on Android; Firebase as synchronized backend.",
+      "architecture_nodes": [
+        {
+          "title": "COMPOSE UI",
+          "sub": "Win98 Design"
+        },
+        {
+          "title": "CORE/ROOM",
+          "sub": "Health Connect"
+        },
+        {
+          "title": "FIREBASE",
+          "sub": "Auth & Sync"
+        }
+      ],
+      "tech_stack": [
+        "Kotlin",
+        "Jetpack Compose",
+        "Google Health Connect",
+        "Room",
+        "Firebase",
+        "PWA"
+      ],
+      "languages": [
+        {
+          "name": "Kotlin",
+          "pct": 89.2
+        },
+        {
+          "name": "TypeScript",
+          "pct": 8.1
+        },
+        {
+          "name": "Python",
+          "pct": 2.1
+        }
+      ],
+      "primary_language": "Kotlin",
+      "metrics": "Native Android + PWA • Health Connect • Offline-First • Private",
       "is_private": true,
       "visibility": "private",
-      "access_note": "Private and confidential repository. Technical demonstration and source code available upon professional request.",
-      "image_svg_badge": "<svg viewBox='0 0 400 160' class='project-preview-svg'><rect width='400' height='160' fill='#090d14' rx='8'/><path d='M40 120 L 120 40 L 200 90 L 280 30 L 360 100' fill='none' stroke='#10b981' stroke-width='3'/><circle cx='120' cy='40' r='5' fill='#34d399'/><circle cx='200' cy='90' r='5' fill='#34d399'/><circle cx='280' cy='30' r='5' fill='#34d399'/><text x='30' y='30' fill='#34d399' font-family='monospace' font-size='11' font-weight='bold'>[VERAMARKET // PRIVATE REPOSITORY]</text><text x='30' y='145' fill='#94a3b8' font-family='sans-serif' font-size='10'>Next.js 14 • PostGIS • Leaflet OSM • FastAPI Async • 🔒 Private</text></svg>",
+      "access_note": "Private and confidential repository. Technical demonstration and access available upon professional request.",
+      "links": {
+        "github": "https://github.com/EduardCY/app-win98-wellness-suite",
+        "contact": "mailto:eduardcriolloyule2004@gmail.com?subject=Technical%20Demo%20Request%20-%20app-win98-wellness-suite"
+      },
+      "topics": [
+        "disciplina-01-android-salud",
+        "estado-activo",
+        "origen-personal",
+        "stack-firebase",
+        "stack-health-connect",
+        "stack-jetpack-compose",
+        "stack-kotlin"
+      ],
+      "pushed_at": "2026-12-26T17:56:33Z",
+      "date": "2026",
+      "featured": true,
+      "source": "github",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='Win98 Wellness Suite — App Android &amp; PWA de Salud'><defs><linearGradient id='g-gh-app-win98-wellness-suite' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#081415'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-gh-app-win98-wellness-suite)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#34d399' font-family='monospace' font-size='9.5' font-weight='bold'>APP-WIN98-WELLNESS-SUITE</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#451a03' stroke='#f59e0b' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='8.5' font-weight='bold'>PRIVATE</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#34d399' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>COMPOSE UI</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Win98 Design</text><line x1='138' y1='76' x2='148' y2='76' stroke='#34d399' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#34d399'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#38bdf8' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>CORE / ROOM</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Health Connect</text><line x1='268' y1='76' x2='278' y2='76' stroke='#38bdf8' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#38bdf8'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>FIREBASE</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Auth &amp; Sync</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='337.4' height='5' fill='#A97BFF'/><rect x='359.4' y='122' width='30.6' height='5' fill='#3178C6'/><rect x='390.1' y='122' width='7.9' height='5' fill='#3572A5'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>Kotlin 89% • TypeScript 8% • Python 2%</text><text x='398' y='140' text-anchor='end' fill='#34d399' font-family='monospace' font-size='8'>ACTIVE • 2026</text></svg>"
+    },
+    {
+      "id": "gh-uao-proyecto-grado-lora-dtn",
+      "repo_name": "uao-proyecto-grado-lora-dtn",
+      "category": "software",
+      "sub_category": "IoT, Networks LoRa/DTN& Edge AI",
+      "domain_tags": [
+        "ai",
+        "systems"
+      ],
+      "origin": "uao",
+      "status": "active",
+      "title": "Mesh Network LoRa with Triage SLM Local & Queue DTN (Degree Work)",
+      "tagline": "Resilient offline communications system with local triage using SLM and persistent queue DTN",
+      "summary_executive": "Degree Project in Systems Engineering (UAO, license GPL-3.0). Disruption-tolerant LoRa mesh network architecture (DTN) with intelligent triage executed locally by small language models (SLM via Ollama) for prioritization of critical alerts without internet connectivity.",
+      "description": "Designed for rural or emergency scenarios without cellular coverage. It combines LoRa nodes, persistent Store-and-Forward (DTN) and local message classification with SLM at the edge, prioritizing critical traffic with low power consumption.",
+      "highlights": [
+        "Persistent queue DTN tolerant of partitions and intermittent RF link drops.",
+        "Local triage at the edge using Ollama/SLM without relying on cloud APIs.",
+        "100% FOSS approach and accessible hardware under GPL-3.0 license."
+      ],
+      "architecture_details": "Python + Ollama (SLM local) + Store-and-Forward protocol DTN over Mesh topology LoRa.",
+      "architecture_nodes": [
+        {
+          "title": "LORA MESH",
+          "sub": "RF Edge Nodes"
+        },
+        {
+          "title": "SLM TRIAGE",
+          "sub": "Ollama Local"
+        },
+        {
+          "title": "DTN QUEUE",
+          "sub": "Store & Forward"
+        }
+      ],
+      "tech_stack": [
+        "Python",
+        "LoRa Mesh",
+        "DTN Queue",
+        "Ollama (Local SLM)",
+        "Edge AI",
+        "GPL-3.0"
+      ],
+      "languages": [
+        {
+          "name": "Python",
+          "pct": 87.5
+        },
+        {
+          "name": "Shell",
+          "pct": 12.5
+        }
+      ],
+      "primary_language": "Python",
+      "metrics": "Degree Thesis UAO • Offline Mesh • Edge AI Triage • GPL-3.0",
+      "is_private": true,
+      "visibility": "private",
+      "access_note": "Private and confidential repository. Technical demonstration and access available upon professional request.",
+      "links": {
+        "github": "https://github.com/EduardCY/uao-proyecto-grado-lora-dtn",
+        "contact": "mailto:eduardcriolloyule2004@gmail.com?subject=Technical%20Demo%20Request%20-%20uao-proyecto-grado-lora-dtn"
+      },
+      "topics": [
+        "disciplina-07-lora-dtn",
+        "estado-activo",
+        "origen-uao",
+        "stack-dtn",
+        "stack-lora",
+        "stack-ollama",
+        "stack-python"
+      ],
+      "pushed_at": "2026-12-14T22:21:19Z",
+      "date": "2026",
+      "featured": true,
+      "source": "github",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='Red Mesh LoRa con Triaje SLM Local &amp; Cola DTN (Trabajo de Grado)'><defs><linearGradient id='g-gh-uao-proyecto-grado-lora-dtn' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#0b1020'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-gh-uao-proyecto-grado-lora-dtn)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#22d3ee' font-family='monospace' font-size='9.5' font-weight='bold'>UAO-PROYECTO-GRADO-LORA-DTN</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#451a03' stroke='#f59e0b' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='8.5' font-weight='bold'>PRIVATE</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#22d3ee' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>LORA MESH</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>RF Edge Nodes</text><line x1='138' y1='76' x2='148' y2='76' stroke='#22d3ee' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#22d3ee'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#a78bfa' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>SLM TRIAJE</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Ollama Local</text><line x1='268' y1='76' x2='278' y2='76' stroke='#a78bfa' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#a78bfa'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>DTN QUEUE</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Store &amp; Forward</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='329.0' height='5' fill='#3572A5'/><rect x='351.0' y='122' width='47.0' height='5' fill='#10b981'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>Python 88% • Shell 12%</text><text x='398' y='140' text-anchor='end' fill='#22d3ee' font-family='monospace' font-size='8'>ACTIVE • 2026</text></svg>"
+    },
+    {
+      "id": "gh-pro-rips-pro-2026",
+      "repo_name": "pro-rips-pro-2026",
+      "category": "software",
+      "sub_category": "Data Engineering, Health & Microservices",
+      "domain_tags": [
+        "backend",
+        "fullstack"
+      ],
+      "origin": "pro",
+      "status": "active",
+      "title": "RIPS Pro 2026 — Modular Platform Resolution 2275",
+      "tagline": "Asynchronous auditing, migration and regulatory validation platform RIPS 2275 of 2023",
+      "summary_executive": "Modern and asynchronous architecture for the massive validation, standardization and streaming generation of Individual Records for the Provision of Health Services (RIPS) in accordance with Resolution 2275 of 2023 of the Ministry of Health of Colombia.",
+      "description": "High-performance modular evolution built on FastAPI, PostgreSQL and Redis. Employs normative catalog caching (CUPS, CIE-10) in Redis, UNLOGGED COPY mass staging, atomic promotion and standardized error reporting under RFC 7807.",
+      "highlights": [
+        "Batch normative validation with JSON streaming without memory locking.",
+        "Medical catalog caching on Redis and optimized bulk loading on PostgreSQL.",
+        "Detailed traceability and standardized error responses RFC 7807."
+      ],
+      "architecture_details": "FastAPI asynchronous + PostgreSQL (UNLOGGED COPY) + Redis Cache + validation workers.",
+      "architecture_nodes": [
+        {
+          "title": "INTAKE RIPS",
+          "sub": "JSON/Batch"
+        },
+        {
+          "title": "FASTAPI CORE",
+          "sub": "Redis Catalogs"
+        },
+        {
+          "title": "POSTGRESQL",
+          "sub": "Atomic Copy"
+        }
+      ],
+      "tech_stack": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "Redis",
+        "RFC 7807",
+        "Resolution 2275"
+      ],
+      "languages": [
+        {
+          "name": "Python",
+          "pct": 100.0
+        }
+      ],
+      "primary_language": "Python",
+      "metrics": "MinSalud Res. 2275 • Async Streaming • Redis + PostgreSQL • Private",
+      "is_private": true,
+      "visibility": "private",
+      "access_note": "Private and confidential repository. Technical demonstration and access available upon professional request.",
+      "links": {
+        "github": "https://github.com/EduardCY/pro-rips-pro-2026",
+        "contact": "mailto:eduardcriolloyule2004@gmail.com?subject=Technical%20Demo%20Request%20-%20pro-rips-pro-2026"
+      },
+      "topics": [
+        "disciplina-02-saas-pro",
+        "estado-activo",
+        "origen-pro",
+        "stack-fastapi",
+        "stack-postgresql",
+        "stack-python",
+        "stack-redis"
+      ],
+      "pushed_at": "2026-12-14T22:21:12Z",
+      "date": "2026",
+      "featured": true,
+      "source": "github",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='RIPS Pro 2026 — Plataforma Modular Resolución 2275'><defs><linearGradient id='g-gh-pro-rips-pro-2026' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#0a101d'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-gh-pro-rips-pro-2026)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#38bdf8' font-family='monospace' font-size='9.5' font-weight='bold'>PRO-RIPS-PRO-2026</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#451a03' stroke='#f59e0b' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='8.5' font-weight='bold'>PRIVATE</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#38bdf8' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>INGESTA RIPS</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>JSON / Batch</text><line x1='138' y1='76' x2='148' y2='76' stroke='#38bdf8' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#38bdf8'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#818cf8' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>FASTAPI CORE</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Redis Catalogs</text><line x1='268' y1='76' x2='278' y2='76' stroke='#818cf8' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#818cf8'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>POSTGRESQL</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Atomic Copy</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='376.0' height='5' fill='#3572A5'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>Python 100%</text><text x='398' y='140' text-anchor='end' fill='#38bdf8' font-family='monospace' font-size='8'>ACTIVE • 2026</text></svg>"
+    },
+    {
+      "id": "gh-ai-jarvis-asistente",
+      "repo_name": "ai-jarvis-asistente",
+      "category": "software",
+      "sub_category": "Artificial Intelligence, Agents & Automation",
+      "domain_tags": [
+        "ai",
+        "backend"
+      ],
+      "origin": "personal",
+      "status": "active",
+      "title": "Jarvis — Local-First Virtual Assistant & AI Orchestration",
+      "tagline": "Local-first personal assistant with LLMs in Ollama, RAG and automated flows with n8n",
+      "summary_executive": "Local-first ecosystem of virtual assistance and intelligent automation. Integrate local LLMs/SLMs inference with Ollama, generation-augmented recovery (RAG), interactive bots, and task orchestration with n8n while maintaining full data sovereignty.",
+      "description": "Modular architecture in Python oriented to run on domestic hardware. Connect vector memory/RAG, MCP tools, automations in n8n, and local voice pipelines to answer queries and execute flows without sending private information to external services.",
+      "highlights": [
+        "100% local inference using Ollama prioritizing privacy and zero API cost.",
+        "Visual orchestration of flows, bots and webhooks using n8n.",
+        "Extendable design with independent modules for tools and RAG memory."
+      ],
+      "architecture_details": "Python + Ollama (LLM local) + n8n Workflows + local storage RAG.",
+      "architecture_nodes": [
+        {
+          "title": "BOTS/INPUT",
+          "sub": "Text & Commands"
+        },
+        {
+          "title": "OLLAMA LLM",
+          "sub": "Local Inference"
+        },
+        {
+          "title": "N8N/RAG",
+          "sub": "Workflows & Mem"
+        }
+      ],
+      "tech_stack": [
+        "Python",
+        "Ollama (Local LLM)",
+        "n8n",
+        "RAG",
+        "Automation",
+        "Local-First"
+      ],
+      "languages": [
+        {
+          "name": "Python",
+          "pct": 99.3
+        }
+      ],
+      "primary_language": "Python",
+      "metrics": "100% Local-First • Data Sovereignty • Orchestration n8n • Private",
+      "is_private": true,
+      "visibility": "private",
+      "access_note": "Private and confidential repository. Technical demonstration and access available upon professional request.",
+      "links": {
+        "github": "https://github.com/EduardCY/ai-jarvis-asistente",
+        "contact": "mailto:eduardcriolloyule2004@gmail.com?subject=Technical%20Demo%20Request%20-%20ai-jarvis-asistente"
+      },
+      "topics": [
+        "disciplina-03-ia-bots",
+        "estado-activo",
+        "origen-personal",
+        "stack-n8n",
+        "stack-ollama",
+        "stack-python"
+      ],
+      "pushed_at": "2026-12-14T22:21:46Z",
+      "date": "2026",
+      "featured": true,
+      "source": "github",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='Jarvis — Asistente Virtual Local-First &amp; Orquestación IA'><defs><linearGradient id='g-gh-ai-jarvis-asistente' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#0b1020'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-gh-ai-jarvis-asistente)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#22d3ee' font-family='monospace' font-size='9.5' font-weight='bold'>AI-JARVIS-ASISTENTE</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#451a03' stroke='#f59e0b' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='8.5' font-weight='bold'>PRIVATE</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#22d3ee' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>BOTS / INPUT</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Text &amp; Commands</text><line x1='138' y1='76' x2='148' y2='76' stroke='#22d3ee' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#22d3ee'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#a78bfa' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>OLLAMA LLM</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Local Inference</text><line x1='268' y1='76' x2='278' y2='76' stroke='#a78bfa' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#a78bfa'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>N8N / RAG</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Workflows &amp; Mem</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='376.0' height='5' fill='#3572A5'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>Python 99%</text><text x='398' y='140' text-anchor='end' fill='#22d3ee' font-family='monospace' font-size='8'>ACTIVE • 2026</text></svg>"
+    },
+    {
+      "id": "gh-m3-proyecto-final-databricks-ia",
+      "repo_name": "m3-proyecto-final-databricks-ia",
+      "category": "software",
+      "sub_category": "Data Science, Deep Learning & Lakehouse",
+      "domain_tags": [
+        "ai",
+        "backend"
+      ],
+      "origin": "curso",
+      "status": "archived",
+      "title": "NeuroScan AI — Brain Tumor Classifier (Databricks& IA)",
+      "tagline": "Resilient MRI Brain Tumor Classifier with Databricks and Applied AI",
+      "summary_executive": "Applied AI and Big Data final project built on Databricks. Implements a reproducible resilient preprocessing, training, and evaluation pipeline for brain tumor classification in magnetic resonance imaging (MRI).",
+      "description": "It combines reproducible notebooks in Jupyter/Databricks with data science practices applied to health, experiment management, cross-validation and visualization of classification metrics aimed at diagnostic support.",
+      "highlights": [
+        "End-to-end pipeline on Databricks Lakehouse for MRI image processing.",
+        "Rigorous evaluation of sensitivity, precision and noise resilience metrics.",
+        "Public repository documented with reproducible notebooks."
+      ],
+      "architecture_details": "Databricks + Python + Jupyter Notebooks for MRI ingestion, AI training and evaluation.",
+      "architecture_nodes": [
+        {
+          "title": "MRI DATASET",
+          "sub": "Preprocessing"
+        },
+        {
+          "title": "DATABRICKS",
+          "sub": "AI Training"
+        },
+        {
+          "title": "CLASSIFIER",
+          "sub": "Metrics & Eval"
+        }
+      ],
+      "tech_stack": [
+        "Python",
+        "Databricks",
+        "Jupyter Notebook",
+        "Machine Learning",
+        "Computer Vision",
+        "Health AI"
+      ],
+      "languages": [
+        {
+          "name": "Jupyter Notebook",
+          "pct": 51.0
+        },
+        {
+          "name": "Python",
+          "pct": 49.0
+        }
+      ],
+      "primary_language": "Jupyter Notebook",
+      "metrics": "Databricks Lakehouse • MRI Classification • Open Source",
+      "is_private": false,
+      "visibility": "public",
+      "links": {
+        "github": "https://github.com/EduardCY/m3-proyecto-final-databricks-ia",
+        "docs": "https://github.com/EduardCY/m3-proyecto-final-databricks-ia#readme"
+      },
+      "topics": [
+        "disciplina-03-ia-bots",
+        "estado-archivado",
+        "origen-curso",
+        "stack-databricks",
+        "stack-python"
+      ],
+      "pushed_at": "2026-10-22T08:00:34Z",
+      "date": "2026",
+      "featured": true,
+      "source": "github",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='NeuroScan AI — Clasificador de Tumores Cerebrales (Databricks &amp; IA)'><defs><linearGradient id='g-gh-m3-proyecto-final-databricks-ia' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#0b1020'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-gh-m3-proyecto-final-databricks-ia)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#22d3ee' font-family='monospace' font-size='9.5' font-weight='bold'>M3-PROYECTO-FINAL-DATABRICK…</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#052e16' stroke='#10b981' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='8.5' font-weight='bold'>PUBLIC</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#22d3ee' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>MRI DATASET</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Preprocessing</text><line x1='138' y1='76' x2='148' y2='76' stroke='#22d3ee' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#22d3ee'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#a78bfa' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>DATABRICKS</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>AI Training</text><line x1='268' y1='76' x2='278' y2='76' stroke='#a78bfa' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#a78bfa'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#10b981' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>CLASSIFIER</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Metrics &amp; Eval</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='191.8' height='5' fill='#DA5B0B'/><rect x='213.8' y='122' width='184.2' height='5' fill='#3572A5'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>Jupyter Notebook 51% • Python 49%</text><text x='398' y='140' text-anchor='end' fill='#22d3ee' font-family='monospace' font-size='8'>ARCHIVED • 2026</text></svg>"
+    },
+    {
+      "id": "gh-uao-devops-kubernetes-terraform-pipeline",
+      "repo_name": "UAO-DevOps-Kubernetes-Terraform-Pipeline",
+      "category": "software",
+      "sub_category": "Cloud Infrastructure, IaC& DevSecOps",
+      "domain_tags": [
+        "devops",
+        "systems"
+      ],
+      "origin": "uao",
+      "status": "archived",
+      "title": "Cloud Infrastructure, Kubernetes& DevSecOps with OWASP ZAP",
+      "tagline": "Provisioning IaC with Terraform, orchestration Kubernetes, observability and scanning DAST",
+      "summary_executive": "Comprehensive Infrastructure as Code platform (IaC) and DevSecOps. Automate Kubernetes networks and clusters with Terraform, deploy telemetry with Prometheus/Grafana and integrate dynamic vulnerability scanning with OWASP ZAP.",
+      "description": "Define declarative modules in Terraform (HCL), deploy microservices in Kubernetes with NGINX Ingress, monitor real-time operational metrics with Prometheus and Grafana, and run automated DAST audits with OWASP ZAP.",
+      "highlights": [
+        "Declarative and idempotent infrastructure provisioning with Terraform (HCL).",
+        "Kubernetes orchestration with NGINX Ingress balancing and scaling.",
+        "Observability with Prometheus/Grafana and auditing DAST with OWASP ZAP."
+      ],
+      "architecture_details": "Terraform (IaC) + Kubernetes (k8s) + Prometheus/Grafana + OWASP ZAP.",
+      "architecture_nodes": [
+        {
+          "title": "TERRAFORM",
+          "sub": "IaC/ HCL"
+        },
+        {
+          "title": "K8S CLUSTER",
+          "sub": "Ingress & Pods"
+        },
+        {
+          "title": "OBSERV. & S.E.C.",
+          "sub": "Prom/OWASP"
+        }
+      ],
+      "tech_stack": [
+        "Kubernetes (k8s)",
+        "Terraform (IaC)",
+        "Prometheus",
+        "Grafana",
+        "OWASP ZAP",
+        "Docker"
+      ],
+      "languages": [
+        {
+          "name": "HTML",
+          "pct": 76.4
+        },
+        {
+          "name": "Shell",
+          "pct": 8.8
+        },
+        {
+          "name": "JavaScript",
+          "pct": 8.6
+        },
+        {
+          "name": "CSS",
+          "pct": 2.9
+        }
+      ],
+      "primary_language": "HTML",
+      "metrics": "IaC Declarative • Telemetry • DAST OWASP • k8s",
+      "is_private": false,
+      "visibility": "public",
+      "links": {
+        "github": "https://github.com/EduardCY/UAO-DevOps-Kubernetes-Terraform-Pipeline",
+        "docs": "https://github.com/EduardCY/UAO-DevOps-Kubernetes-Terraform-Pipeline#readme"
+      },
+      "topics": [
+        "disciplina-08-academia",
+        "estado-archivado",
+        "origen-uao",
+        "stack-devops",
+        "stack-kubernetes",
+        "stack-terraform"
+      ],
+      "pushed_at": "2026-09-20T07:19:48Z",
+      "date": "2026",
+      "featured": true,
+      "source": "github",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='Infraestructura Cloud, Kubernetes &amp; DevSecOps con OWASP ZAP'><defs><linearGradient id='g-gh-uao-devops-kubernetes-terraform-pipeline' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#09111e'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-gh-uao-devops-kubernetes-terraform-pipeline)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#60a5fa' font-family='monospace' font-size='9.5' font-weight='bold'>UAO-DEVOPS-KUBERNETES-TERRA…</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#052e16' stroke='#10b981' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='8.5' font-weight='bold'>PUBLIC</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#60a5fa' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>TERRAFORM</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>IaC / HCL</text><line x1='138' y1='76' x2='148' y2='76' stroke='#60a5fa' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#60a5fa'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#10b981' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>K8S CLUSTER</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Ingress &amp; Pods</text><line x1='268' y1='76' x2='278' y2='76' stroke='#10b981' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#10b981'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#10b981' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>OBSERV. &amp; SEC</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Prom / OWASP</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='297.1' height='5' fill='#e34c26'/><rect x='319.1' y='122' width='34.2' height='5' fill='#10b981'/><rect x='353.3' y='122' width='33.4' height='5' fill='#eab308'/><rect x='386.7' y='122' width='11.3' height='5' fill='#563d7c'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>HTML 76% • Shell 9% • JavaScript 9%</text><text x='398' y='140' text-anchor='end' fill='#60a5fa' font-family='monospace' font-size='8'>ARCHIVED • 2026</text></svg>"
+    },
+    {
+      "id": "gh-art-braille-generator",
+      "repo_name": "art-braille-generator",
+      "category": "software",
+      "sub_category": "Creative Tools & Image Processing",
+      "domain_tags": [
+        "backend",
+        "creative"
+      ],
+      "origin": "personal",
+      "status": "active",
+      "title": "Art Braille Generator — Batch Image to Braille Converter",
+      "tagline": "Batch generator of high-density ASCII/Braille art from images in Python",
+      "summary_executive": "Open Source utility in Python to convert image collections into high-resolution Unicode Braille character art using matrix sampling and configurable thresholding.",
+      "description": "Batch processes entire directories by transforming pixel arrays into Braille glyphs (2x4 dots per character), useful for terminals, generative art, and stylized documentation.",
+      "highlights": [
+        "Batch processing with adjustable resolution and contrast parameters.",
+        "Deterministic mapping of 2×4 pixel matrices to Unicode Braille blocks.",
+        "Lightweight public code that is easy to integrate into CLI flows."
+      ],
+      "architecture_details": "Python CLI with image matrix processing and Unicode UTF-8 output.",
+      "tech_stack": [
+        "Python",
+        "Image Processing",
+        "Unicode Braille",
+        "CLI",
+        "Open Source"
+      ],
+      "languages": [
+        {
+          "name": "Python",
+          "pct": 100.0
+        }
+      ],
+      "primary_language": "Python",
+      "metrics": "Batch Processing • Unicode 2×4 Matrix • Open Source",
+      "is_private": false,
+      "visibility": "public",
+      "links": {
+        "github": "https://github.com/EduardCY/art-braille-generator",
+        "docs": "https://github.com/EduardCY/art-braille-generator#readme"
+      },
+      "topics": [
+        "disciplina-04-creativo",
+        "estado-activo",
+        "origen-personal",
+        "stack-python"
+      ],
+      "pushed_at": "2026-12-14T22:21:06Z",
+      "date": "2026",
+      "featured": false,
+      "source": "github",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='Art Braille Generator — Conversor Batch de Imágenes a Braille'><defs><linearGradient id='g-gh-art-braille-generator' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#140c13'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-gh-art-braille-generator)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#fb7185' font-family='monospace' font-size='9.5' font-weight='bold'>ART-BRAILLE-GENERATOR</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#052e16' stroke='#10b981' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='8.5' font-weight='bold'>PUBLIC</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#fb7185' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>FRONTEND</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Python</text><line x1='138' y1='76' x2='148' y2='76' stroke='#fb7185' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#fb7185'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>BACKEND</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Image Processing</text><line x1='268' y1='76' x2='278' y2='76' stroke='#f59e0b' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#f59e0b'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#10b981' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>STORAGE</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Unicode Braille</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='376.0' height='5' fill='#3572A5'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>Python 100%</text><text x='398' y='140' text-anchor='end' fill='#fb7185' font-family='monospace' font-size='8'>ACTIVE • 2026</text></svg>"
+    },
+    {
+      "id": "gh-app-ciudad-atlas-pc",
+      "repo_name": "app-ciudad-atlas-pc",
+      "category": "software",
+      "sub_category": "3D Visualization & System Tools",
+      "domain_tags": [
+        "creative",
+        "fullstack",
+        "systems"
+      ],
+      "origin": "personal",
+      "status": "active",
+      "title": "City Atlas PC — 3D Local Storage Visualizer",
+      "tagline": "Local Disk Usage Interactive 3D Space Explorer with Python and Three.js",
+      "summary_executive": "Interactive application that transforms the folder structure and weights of a local disk into a navigable 3D city. Combines fast indexing in Python with WebGL rendering in Three.js to diagnose space consumption intuitively.",
+      "description": "Scan local volumes in Python, serialize hierarchical metrics, and project proportional blocks into an interactive 3D urban environment with orbital navigation, filtering, and visual detection of large files.",
+      "highlights": [
+        "3D urban representation proportional to the actual size of files and directories.",
+        "Lightweight backend in Python decoupled from the WebGL scene in Three.js.",
+        "Handy tool for quick local storage audit."
+      ],
+      "architecture_details": "Python (file system scan) + Three.js/ WebGL in browser.",
+      "architecture_nodes": [
+        {
+          "title": "FS SCANNER",
+          "sub": "Python Index"
+        },
+        {
+          "title": "JSON TREE",
+          "sub": "Size Hierarchy"
+        },
+        {
+          "title": "THREE.JS 3D",
+          "sub": "City Viewport"
+        }
+      ],
+      "tech_stack": [
+        "Python",
+        "Three.js",
+        "WebGL",
+        "HTML5 / CSS3",
+        "Data Visualization"
+      ],
+      "languages": [
+        {
+          "name": "HTML",
+          "pct": 43.5
+        },
+        {
+          "name": "Python",
+          "pct": 35.0
+        },
+        {
+          "name": "JavaScript",
+          "pct": 21.4
+        }
+      ],
+      "primary_language": "HTML",
+      "metrics": "3D Render WebGL • Local Audit • Python + Three.js",
+      "is_private": true,
+      "visibility": "private",
+      "access_note": "Private and confidential repository. Technical demonstration and access available upon professional request.",
+      "links": {
+        "github": "https://github.com/EduardCY/app-ciudad-atlas-pc",
+        "contact": "mailto:eduardcriolloyule2004@gmail.com?subject=Technical%20Demo%20Request%20-%20app-ciudad-atlas-pc"
+      },
+      "topics": [
+        "disciplina-02-saas-pro",
+        "estado-activo",
+        "origen-personal",
+        "stack-python",
+        "stack-threejs"
+      ],
+      "pushed_at": "2026-12-14T22:21:52Z",
+      "date": "2026",
+      "featured": false,
+      "source": "github",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='Ciudad Atlas PC — Visualizador 3D de Almacenamiento Local'><defs><linearGradient id='g-gh-app-ciudad-atlas-pc' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#15100b'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-gh-app-ciudad-atlas-pc)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#f59e0b' font-family='monospace' font-size='9.5' font-weight='bold'>APP-CIUDAD-ATLAS-PC</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#451a03' stroke='#f59e0b' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='8.5' font-weight='bold'>PRIVATE</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>FS SCANNER</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Python Index</text><line x1='138' y1='76' x2='148' y2='76' stroke='#f59e0b' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#f59e0b'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f87171' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>JSON TREE</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Size Hierarchy</text><line x1='268' y1='76' x2='278' y2='76' stroke='#f87171' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#f87171'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>THREE.JS 3D</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>City Viewport</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='163.7' height='5' fill='#e34c26'/><rect x='185.7' y='122' width='131.7' height='5' fill='#3572A5'/><rect x='317.5' y='122' width='80.5' height='5' fill='#eab308'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>HTML 44% • Python 35% • JavaScript 21%</text><text x='398' y='140' text-anchor='end' fill='#f59e0b' font-family='monospace' font-size='8'>ACTIVE • 2026</text></svg>"
+    },
+    {
+      "id": "gh-saas-kautivos-interactive-catalogue",
+      "repo_name": "saas-kautivos-interactive-catalogue",
+      "category": "software",
+      "sub_category": "SaaS Web, E-commerce & Serverless",
+      "domain_tags": [
+        "backend",
+        "fullstack"
+      ],
+      "origin": "pro",
+      "status": "active",
+      "title": "Kautivos Jeans— SaaS Interactive Catalog",
+      "tagline": "Commercial interactive catalog with React, Tailwind CSS and Firebase",
+      "summary_executive": "Commercial SaaS web platform for interactive display of inventory and collections by Kautivos Jeans. Optimized for mobile conversion, instant filtering and agile administration on Firebase.",
+      "description": "Modern frontend developed with React and Tailwind CSS connected to Firebase for real-time catalog management, fast collection loading and smooth browsing experience on desktop and mobile.",
+      "highlights": [
+        "Responsive interface optimized for mobile navigation and quick filtering of garments.",
+        "Real-time serverless persistence and synchronization using Firebase.",
+        "Reusable modular architecture for commercial catalogs."
+      ],
+      "architecture_details": "React + Tailwind CSS in frontend; Firebase (Auth/Firestore/Hosting) on ​​serverless backend.",
+      "architecture_nodes": [
+        {
+          "title": "REACT UI",
+          "sub": "Tailwind CSS"
+        },
+        {
+          "title": "CORE CATALOG",
+          "sub": "Filters & State"
+        },
+        {
+          "title": "FIREBASE",
+          "sub": "Realtime Cloud"
+        }
+      ],
+      "tech_stack": [
+        "React",
+        "Tailwind CSS",
+        "Firebase",
+        "HTML5 / CSS3",
+        "SaaS"
+      ],
+      "languages": [
+        {
+          "name": "HTML",
+          "pct": 97.0
+        },
+        {
+          "name": "TypeScript",
+          "pct": 2.4
+        }
+      ],
+      "primary_language": "HTML",
+      "metrics": "Serverless SaaS • Mobile-First • Realtime Synchronization",
+      "is_private": true,
+      "visibility": "private",
+      "access_note": "Private and confidential repository. Technical demonstration and access available upon professional request.",
+      "links": {
+        "github": "https://github.com/EduardCY/saas-kautivos-interactive-catalogue",
+        "contact": "mailto:eduardcriolloyule2004@gmail.com?subject=Technical%20Demo%20Request%20-%20saas-kautivos-interactive-catalogue"
+      },
+      "topics": [
+        "disciplina-02-saas-pro",
+        "estado-activo",
+        "origen-pro",
+        "stack-firebase",
+        "stack-react",
+        "stack-tailwind"
+      ],
+      "pushed_at": "2026-12-14T22:21:40Z",
+      "date": "2026",
+      "featured": false,
+      "source": "github",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='Kautivos Jeans — Catálogo Interactivo SaaS'><defs><linearGradient id='g-gh-saas-kautivos-interactive-catalogue' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#0a101d'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-gh-saas-kautivos-interactive-catalogue)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#38bdf8' font-family='monospace' font-size='9.5' font-weight='bold'>SAAS-KAUTIVOS-INTERACTIVE-C…</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#451a03' stroke='#f59e0b' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='8.5' font-weight='bold'>PRIVATE</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#38bdf8' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>REACT UI</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Tailwind CSS</text><line x1='138' y1='76' x2='148' y2='76' stroke='#38bdf8' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#38bdf8'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#818cf8' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>CATALOG CORE</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Filters &amp; State</text><line x1='268' y1='76' x2='278' y2='76' stroke='#818cf8' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#818cf8'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>FIREBASE</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Realtime Cloud</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='366.9' height='5' fill='#e34c26'/><rect x='388.9' y='122' width='9.1' height='5' fill='#3178C6'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>HTML 97% • TypeScript 2%</text><text x='398' y='140' text-anchor='end' fill='#38bdf8' font-family='monospace' font-size='8'>ACTIVE • 2026</text></svg>"
+    },
+    {
+      "id": "gh-cv",
+      "repo_name": "cv",
+      "category": "software",
+      "sub_category": "Frontend Architecture & SSOT Automation",
+      "domain_tags": [
+        "devops",
+        "fullstack"
+      ],
+      "origin": "personal",
+      "status": "active",
+      "title": "Bilingual Professional Suite — CV, Portfolio Win97& Pipeline CI/CD",
+      "tagline": "Decoupled bilingual portal with GitHub API synchronization, vector SVGs and PDFs < 5 MB",
+      "summary_executive": "Single Source of Truth web and document ecosystem that automatically synchronizes public and private repositories, incrementally translates ES → EN, generates vector SVG diagrams, offers an interactive Windows 97 style desktop, and compiles 6 optimized PDFs (< 1.5 MB) via GitHub Actions.",
+      "description": "Architecture without heavy frameworks with 100% offline support (`file:///`) and GitHub Pages. Includes incremental translation engine with hash cache and protected technical glossary, automated image/certificate optimization and strict PII (Habeas Data) auditing.",
+      "highlights": [
+        "Hybrid automatic sync of public and private repos from GitHub API + overrides.",
+        "ES → EN incremental translation with hash cache and synchronized language switching in 4 views.",
+        "Automated generation of 3 PDF variants (< 5 MB) in ES/EN with Brave/Chromium + Ghostscript."
+      ],
+      "architecture_details": "Vanilla JS ES6+ + Python Pipeline + Ghostscript + GitHub Actions CI/CD + GitHub Pages.",
+      "architecture_nodes": [
+        {
+          "title": "GITHUB API",
+          "sub": "Sync & Cache"
+        },
+        {
+          "title": "SSOT PIPELINE",
+          "sub": "SVG + i18n EN"
+        },
+        {
+          "title": "WEB & 6 PDFs",
+          "sub": "< 5MB/Pages"
+        }
+      ],
+      "tech_stack": [
+        "JavaScript ES6+",
+        "Python",
+        "HTML5 / CSS3",
+        "SVG Vectorial",
+        "GitHub Actions",
+        "Ghostscript"
+      ],
+      "languages": [
+        {
+          "name": "JavaScript",
+          "pct": 40.8
+        },
+        {
+          "name": "HTML",
+          "pct": 31.3
+        },
+        {
+          "name": "Python",
+          "pct": 19.2
+        },
+        {
+          "name": "CSS",
+          "pct": 5.5
+        }
+      ],
+      "primary_language": "JavaScript",
+      "metrics": "Bilingual SSOT • PDFs < 1.5 MB • Auto-Sync CI/CD",
+      "is_private": false,
+      "visibility": "public",
+      "links": {
+        "github": "https://github.com/EduardCY/cv",
+        "demo": "https://eduardcy.github.io/cv/",
+        "docs": "https://github.com/EduardCY/cv#readme"
+      },
+      "topics": [
+        "disciplina-02-saas-pro",
+        "estado-activo",
+        "origen-personal",
+        "stack-web"
+      ],
+      "pushed_at": "2026-09-29T06:48:25Z",
+      "date": "2026",
+      "featured": false,
+      "source": "github",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='Suite Profesional Bilingüe — CV, Portafolio Win97 &amp; Pipeline CI/CD'><defs><linearGradient id='g-gh-cv' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#09111e'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-gh-cv)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#60a5fa' font-family='monospace' font-size='9.5' font-weight='bold'>CV</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#052e16' stroke='#10b981' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='8.5' font-weight='bold'>PUBLIC</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#60a5fa' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>GITHUB API</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Sync &amp; Cache</text><line x1='138' y1='76' x2='148' y2='76' stroke='#60a5fa' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#60a5fa'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#10b981' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>SSOT PIPELINE</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>SVG + i18n EN</text><line x1='268' y1='76' x2='278' y2='76' stroke='#10b981' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#10b981'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#10b981' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>WEB &amp; 6 PDFs</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>&lt; 5 MB / Pages</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='158.5' height='5' fill='#eab308'/><rect x='180.5' y='122' width='121.6' height='5' fill='#e34c26'/><rect x='302.1' y='122' width='74.6' height='5' fill='#3572A5'/><rect x='376.6' y='122' width='21.4' height='5' fill='#563d7c'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>JavaScript 41% • HTML 31% • Python 19%</text><text x='398' y='140' text-anchor='end' fill='#60a5fa' font-family='monospace' font-size='8'>ACTIVE • 2026</text></svg>"
+    },
+    {
+      "id": "proj-sw-veramarket",
+      "repo_name": "veramarket-uao",
+      "category": "software",
+      "sub_category": "Full Stack, Geolocation & Microservices",
+      "domain_tags": [
+        "fullstack",
+        "backend"
+      ],
+      "origin": "uao",
+      "status": "active",
+      "title": "VeraMarket— Geolocated University Marketplace",
+      "tagline": "University marketplace with interactive campus map, direct negotiation and asynchronous backend",
+      "summary_executive": "Geolocated e-commerce platform designed for the UAO community. Integrates real-time spatial navigation with Leaflet/OpenStreetMap, reactive frontend in Next.js 14 and asynchronous API in FastAPI with PostgreSQL + PostGIS.",
+      "description": "Modern monorepo architecture with separation between frontend (Next.js 14 App Router, TypeScript, Tailwind CSS, Zustand, PWA) and backend (FastAPI, Pydantic v2, SQLAlchemy 2.0 async, PostgreSQL 15 + PostGIS, JWT and bcrypt).",
+      "highlights": [
+        "PostGIS geospatial indexing for on-campus delivery and commerce points.",
+        "Decoupled monorepo architecture with OpenAPI validation and Alembic migrations.",
+        "Mobile-First design aimed at PWA."
+      ],
+      "architecture_details": "Next.js 14 App Router + Zustand; FastAPI + SQLAlchemy 2.0 Async + PostGIS + Docker Compose.",
+      "architecture_nodes": [
+        {
+          "title": "NEXT.JS 14",
+          "sub": "PWA + Leaflet"
+        },
+        {
+          "title": "FASTAPI ASYNC",
+          "sub": "JWT& OpenAPI"
+        },
+        {
+          "title": "POSTGIS DB",
+          "sub": "Spatial Index"
+        }
+      ],
+      "tech_stack": [
+        "FastAPI",
+        "Next.js 14",
+        "TypeScript",
+        "PostgreSQL + PostGIS",
+        "SQLAlchemy Async",
+        "Leaflet.js",
+        "Docker"
+      ],
+      "primary_language": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "pct": 55.0
+        },
+        {
+          "name": "Python",
+          "pct": 40.0
+        },
+        {
+          "name": "Dockerfile",
+          "pct": 5.0
+        }
+      ],
+      "metrics": "Geolocation PostGIS • Monorepo • PWA Mobile-First • Private",
+      "is_private": true,
+      "visibility": "private",
+      "access_note": "Private and confidential repository (local project pending publication). Technical demonstration available upon request.",
       "links": {
         "contact": "mailto:eduardcriolloyule2004@gmail.com?subject=Technical%20Demo%20Request%20-%20VeraMarket"
       },
-      "date": "2025 – 2026",
-      "featured": true
+      "pushed_at": "2026-08-01T00:00:00Z",
+      "date": "2025 - 2026",
+      "featured": false,
+      "source": "manual",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='VeraMarket — Marketplace Universitario Geolocalizado'><defs><linearGradient id='g-proj-sw-veramarket' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#0a101d'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-proj-sw-veramarket)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#38bdf8' font-family='monospace' font-size='9.5' font-weight='bold'>VERAMARKET-UAO</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#451a03' stroke='#f59e0b' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='8.5' font-weight='bold'>PRIVATE</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#38bdf8' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>NEXT.JS 14</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>PWA + Leaflet</text><line x1='138' y1='76' x2='148' y2='76' stroke='#38bdf8' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#38bdf8'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#818cf8' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>FASTAPI ASYNC</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>JWT &amp; OpenAPI</text><line x1='268' y1='76' x2='278' y2='76' stroke='#818cf8' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#818cf8'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>POSTGIS DB</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Spatial Index</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='206.8' height='5' fill='#3178C6'/><rect x='228.8' y='122' width='150.4' height='5' fill='#3572A5'/><rect x='379.2' y='122' width='18.8' height='5' fill='#2496ed'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>TypeScript 55% • Python 40% • Dockerfile 5%</text><text x='398' y='140' text-anchor='end' fill='#38bdf8' font-family='monospace' font-size='8'>ACTIVE • 2025 - 2026</text></svg>"
     },
     {
-      "id": "proj-sw-002",
+      "id": "gh-app-visor-local-comics",
+      "repo_name": "app-visor-local-comics",
       "category": "software",
-      "sub_category": "Serverless PWA & Social Impact",
-      "title": "Nexo — Food Rescue & Redistribution Platform",
-      "tagline": "Serverless Progressive Web App for real-time connection between food donors and community kitchens",
-      "summary_executive": "High-impact civic technology designed to mitigate perishable food waste in Cali, Colombia. Connects food donors (restaurants, wholesale vendors) with community kitchens and recipient foundations in real time, enforcing strict cold chain compliance and route optimization for volunteers.",
-      "description": "Architected as a serverless Progressive Web App (PWA) optimized for low-to-mid-range mobile devices. Allows donors to publish food availability in under 60 seconds with automated refrigeration classification, ensuring perishable food is only routed to kitchens with verified cold-storage capabilities. Coordinates volunteer pickups without redundant dispatches and produces audit-ready impact metrics.",
-      "highlights": [
-        "Automated cold chain verification and conditional assignment based on verified kitchen refrigeration.",
-        "Intelligent volunteer dispatch algorithm preventing duplicate logistics runs.",
-        "Instant generation of auditable social impact reports (kilograms rescued, beneficiaries served)."
+      "sub_category": "Creative Tools & Local Web",
+      "domain_tags": [
+        "creative",
+        "fullstack"
       ],
-      "architecture_details": "Serverless PWA with TypeScript, decoupled modules, reactive synchronization, and low-bandwidth footprint.",
-      "tech_stack": ["TypeScript", "Next.js / React", "Serverless PWA", "Tailwind CSS", "Node.js", "Civic Tech Architecture"],
-      "metrics": "Low Operational Overhead • High Social Efficiency • Cold Chain Enforcement • Auditable Reports",
+      "origin": "personal",
+      "status": "archived",
+      "title": "Local Comic Viewer — Web Reader Node.js",
+      "tagline": "Local comics and sequential reading web viewer served with Node.js",
+      "summary_executive": "Lightweight local web application in Node.js designed to browse, index and read local comics and graphic novel libraries from the browser without relying on the cloud.",
+      "description": "Minimalist local server that exposes collections to disk with optimized sequential loading, keyboard navigation, and comfortable full-screen reading.",
+      "highlights": [
+        "100% local execution without uploading files to third parties.",
+        "Fluid navigation aimed at reading pages in high resolution.",
+        "Clean and minimalist interface in HTML/CSS/Node.js."
+      ],
+      "architecture_details": "Local HTTP server on Node.js with lightweight HTML5 web viewer.",
+      "tech_stack": [
+        "Node.js",
+        "HTML5 / CSS3",
+        "JavaScript",
+        "Local-First"
+      ],
+      "languages": [
+        {
+          "name": "HTML",
+          "pct": 80.4
+        },
+        {
+          "name": "JavaScript",
+          "pct": 19.6
+        }
+      ],
+      "primary_language": "HTML",
+      "metrics": "Local Reading • Zero Cloud Upload • Archived",
       "is_private": true,
       "visibility": "private",
-      "access_note": "Institutional private repository (Nexo Cívico Studio). Source code and walkthrough available upon request.",
-      "image_svg_badge": "<svg viewBox='0 0 400 160' class='project-preview-svg'><rect width='400' height='160' fill='#090d14' rx='8'/><rect x='30' y='35' width='90' height='90' rx='6' fill='#1e293b' stroke='#f59e0b' stroke-width='1.5'/><rect x='155' y='35' width='90' height='90' rx='6' fill='#1e293b' stroke='#10b981' stroke-width='1.5'/><rect x='280' y='35' width='90' height='90' rx='6' fill='#1e293b' stroke='#3b82f6' stroke-width='1.5'/><path d='M120 80 L 155 80' stroke='#f59e0b' stroke-width='2'/><path d='M245 80 L 280 80' stroke='#10b981' stroke-width='2'/><text x='48' y='85' fill='#fbbf24' font-family='sans-serif' font-size='10' font-weight='bold'>DONOR</text><text x='170' y='85' fill='#34d399' font-family='sans-serif' font-size='10' font-weight='bold'>LOGISTICS</text><text x='293' y='85' fill='#38bdf8' font-family='sans-serif' font-size='10' font-weight='bold'>KITCHEN</text><text x='30' y='22' fill='#94a3b8' font-family='monospace' font-size='10'>FOOD RESCUE // 🔒 PRIVATE REPOSITORY</text></svg>",
+      "access_note": "Private and confidential repository. Technical demonstration and access available upon professional request.",
       "links": {
-        "contact": "mailto:eduardcriolloyule2004@gmail.com?subject=Technical%20Demo%20Request%20-%20Nexo%20Food%20Rescue"
+        "github": "https://github.com/EduardCY/app-visor-local-comics",
+        "contact": "mailto:eduardcriolloyule2004@gmail.com?subject=Technical%20Demo%20Request%20-%20app-visor-local-comics"
       },
+      "topics": [
+        "disciplina-04-creativo",
+        "estado-archivado",
+        "origen-personal",
+        "stack-nodejs"
+      ],
+      "pushed_at": "2026-12-14T22:21:58Z",
       "date": "2026",
-      "featured": true
+      "featured": false,
+      "source": "github",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='Visor Local de Cómics — Lector Web Node.js'><defs><linearGradient id='g-gh-app-visor-local-comics' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#140c13'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-gh-app-visor-local-comics)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#fb7185' font-family='monospace' font-size='9.5' font-weight='bold'>APP-VISOR-LOCAL-COMICS</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#451a03' stroke='#f59e0b' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='8.5' font-weight='bold'>PRIVATE</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#fb7185' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>FRONTEND</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Node.js</text><line x1='138' y1='76' x2='148' y2='76' stroke='#fb7185' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#fb7185'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>BACKEND</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>HTML5 / CSS3</text><line x1='268' y1='76' x2='278' y2='76' stroke='#f59e0b' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#f59e0b'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>STORAGE</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>JavaScript</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='302.3' height='5' fill='#e34c26'/><rect x='324.3' y='122' width='73.7' height='5' fill='#eab308'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>HTML 80% • JavaScript 20%</text><text x='398' y='140' text-anchor='end' fill='#fb7185' font-family='monospace' font-size='8'>ARCHIVED • 2026</text></svg>"
     },
     {
-      "id": "proj-sw-003",
+      "id": "gh-uao-si-proyectofinal",
+      "repo_name": "UAO_SI_ProyectoFinal",
       "category": "software",
-      "sub_category": "Enterprise Architecture & Canary Deployments",
-      "title": "SERVICIUDAD Cali — Enterprise System with Canary Deployments",
-      "tagline": "Citizen services management system with Spring Boot 3, PostgreSQL, Docker, and NGINX canary proxy",
-      "summary_executive": "Corporate information system designed for municipal citizen services in Cali. Implements a layered Spring Boot 3 backend architecture with PostgreSQL, full Docker containerization, and a weighted Canary Deployment strategy via NGINX reverse proxy for zero-downtime releases.",
-      "description": "Three-tier enterprise architecture enforcing strict Controller-Service-Repository boundaries. Employs Spring Data JPA for ACID-compliant transactional persistence on PostgreSQL. Production traffic is split via NGINX weighted routing (90% stable production v1.0, 10% canary release v2.0), enabling live monitoring and telemetry before broad rollout without service interruption.",
-      "highlights": [
-        "Weighted Canary Deployment with NGINX reverse proxy for seamless Zero-Downtime updates.",
-        "ACID-compliant transactional persistence and referential integrity via Spring Data JPA and PostgreSQL.",
-        "Container lifecycle orchestration for database, backend, and proxy services with Docker Compose."
+      "sub_category": "Cybersecurity & Web Analytics",
+      "domain_tags": [
+        "fullstack",
+        "systems"
       ],
-      "architecture_details": "Spring Boot 3 on Java 17+, Docker Compose, NGINX Reverse Proxy with weighted canary routing, PostgreSQL database.",
-      "tech_stack": ["Java 17+", "Spring Boot 3", "PostgreSQL", "Docker Compose", "NGINX (Canary Reverse Proxy)", "PowerShell", "HTML5"],
-      "metrics": "Weighted Routing: 90/10 • Zero Downtime • ACID Transactional Core • Docker Orchestration",
-      "image_svg_badge": "<svg viewBox='0 0 400 160' class='project-preview-svg'><rect width='400' height='160' fill='#090d14' rx='8'/><rect x='30' y='45' width='100' height='70' rx='6' fill='#1e293b' stroke='#3b82f6' stroke-width='1.5'/><rect x='270' y='25' width='100' height='50' rx='6' fill='#1e293b' stroke='#10b981' stroke-width='1.5'/><rect x='270' y='85' width='100' height='50' rx='6' fill='#1e293b' stroke='#eab308' stroke-width='1.5'/><path d='M130 70 L 200 70 L 200 50 L 270 50' stroke='#10b981' stroke-width='2'/><path d='M130 90 L 200 90 L 200 110 L 270 110' stroke='#eab308' stroke-width='2' stroke-dasharray='3 3'/><text x='45' y='85' fill='#38bdf8' font-family='sans-serif' font-size='10' font-weight='bold'>NGINX (PROXY)</text><text x='280' y='55' fill='#34d399' font-family='sans-serif' font-size='9' font-weight='bold'>PROD v1 (90%)</text><text x='278' y='115' fill='#fde047' font-family='sans-serif' font-size='9' font-weight='bold'>CANARY v2 (10%)</text><text x='30' y='25' fill='#94a3b8' font-family='monospace' font-size='10'>CANARY DEPLOYMENT // SPRING BOOT 3</text></svg>",
+      "origin": "uao",
+      "status": "archived",
+      "title": "Final Computer Security Project (UAO)",
+      "tagline": "Final implementation of academic computer security controls and demonstration",
+      "summary_executive": "Final integrative delivery of the Computer Security course (UAO), documenting vulnerability analysis, hardening and good defensive practices in web environments.",
+      "description": "Final integrative delivery of the Computer Security course (UAO), documenting vulnerability analysis, hardening and good defensive practices in web environments.",
+      "highlights": [
+        "Public repository in Cybersecurity with archived status.",
+        "Technical focus on Cybersecurity & Web Analysis."
+      ],
+      "architecture_details": "Main stack: Cybersecurity, HTML5 / CSS3, Hardening, Web Audit.",
+      "tech_stack": [
+        "Cybersecurity",
+        "HTML5 / CSS3",
+        "Hardening",
+        "Web Security Audit"
+      ],
+      "languages": [
+        {
+          "name": "HTML",
+          "pct": 45.7
+        },
+        {
+          "name": "Shell",
+          "pct": 33.1
+        },
+        {
+          "name": "Python",
+          "pct": 18.8
+        },
+        {
+          "name": "Makefile",
+          "pct": 1.8
+        }
+      ],
+      "primary_language": "HTML",
+      "metrics": "Public • Archived • Cybersecurity",
+      "is_private": false,
+      "visibility": "public",
       "links": {
-        "github": "https://github.com/EduardCY/UAO-Software2-ServiCiudad-CanaryDeploy",
-        "demo": "https://github.com/EduardCY/UAO-Software2-ServiCiudad-CanaryDeploy",
-        "docs": "https://github.com/EduardCY/UAO-Software2-ServiCiudad-CanaryDeploy#readme"
+        "github": "https://github.com/EduardCY/UAO_SI_ProyectoFinal",
+        "docs": "https://github.com/EduardCY/UAO_SI_ProyectoFinal#readme"
       },
+      "topics": [
+        "disciplina-08-academia",
+        "estado-archivado",
+        "origen-uao",
+        "stack-seguridad"
+      ],
+      "pushed_at": "2026-11-17T23:32:14Z",
       "date": "2026",
-      "featured": true
+      "featured": false,
+      "source": "github",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='Proyecto Final de Seguridad Informática (UAO)'><defs><linearGradient id='g-gh-uao-si-proyectofinal' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#15100b'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-gh-uao-si-proyectofinal)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#f59e0b' font-family='monospace' font-size='9.5' font-weight='bold'>UAO_SI_PROYECTOFINAL</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#052e16' stroke='#10b981' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='8.5' font-weight='bold'>PUBLIC</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>INTERFACE</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Ciberseguridad</text><line x1='138' y1='76' x2='148' y2='76' stroke='#f59e0b' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#f59e0b'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f87171' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>CORE ENGINE</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>HTML</text><line x1='268' y1='76' x2='278' y2='76' stroke='#f87171' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#f87171'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#10b981' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>RUNTIME / OS</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>HTML5 / CSS3</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='172.9' height='5' fill='#e34c26'/><rect x='194.9' y='122' width='125.2' height='5' fill='#10b981'/><rect x='320.1' y='122' width='71.1' height='5' fill='#3572A5'/><rect x='391.2' y='122' width='6.8' height='5' fill='#f59e0b'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>HTML 46% • Shell 33% • Python 19%</text><text x='398' y='140' text-anchor='end' fill='#f59e0b' font-family='monospace' font-size='8'>ARCHIVED • 2026</text></svg>"
     },
     {
-      "id": "proj-sw-004",
+      "id": "gh-nexo-rescate-alimentos",
+      "repo_name": "nexo-rescate-alimentos",
       "category": "software",
-      "sub_category": "Cloud Infrastructure, IaC & DevSecOps",
-      "title": "Cloud Infrastructure, Kubernetes & DevSecOps with OWASP ZAP",
-      "tagline": "Declarative IaC with Terraform, Kubernetes k8s orchestration, observability, and DAST security scanning",
-      "summary_executive": "End-to-end Infrastructure as Code (IaC), container orchestration, and DevSecOps platform. Automates VPC and Kubernetes cluster provisioning with Terraform, configures NGINX Ingress controllers, establishes continuous telemetry with Prometheus and Grafana, and integrates automated DAST security scanning with OWASP ZAP.",
-      "description": "Comprehensive cloud operations and security implementation. Defines reproducible Terraform (HCL) modules for VPCs, subnets, and K8s clusters. Manages decoupled workloads inside Kubernetes with Deployments, Services, ConfigMaps, and encrypted Secrets. Deploys Prometheus telemetry agents and interactive Grafana dashboards for observability, backed by an automated OWASP ZAP dynamic vulnerability scanner.",
-      "highlights": [
-        "Declarative, idempotent cloud infrastructure provisioning using Terraform (HCL).",
-        "Microservices orchestration in Kubernetes with autoscaling policies and NGINX Ingress load balancing.",
-        "Real-time cluster observability via Prometheus + Grafana and automated DAST auditing with OWASP ZAP."
+      "sub_category": "PWA Serverless & Social Impact",
+      "domain_tags": [
+        "backend",
+        "fullstack"
       ],
-      "architecture_details": "Terraform for IaC; Kubernetes for orchestration; Prometheus & Grafana for telemetry; OWASP ZAP for DAST security.",
-      "tech_stack": ["Kubernetes (k8s)", "Terraform (IaC / HCL)", "Prometheus", "Grafana", "OWASP ZAP", "NGINX Ingress", "Docker", "Shell Scripting"],
-      "metrics": "Declarative IaC • Real-Time Telemetry • OWASP DAST Security Audit • k8s Orchestration",
-      "image_svg_badge": "<svg viewBox='0 0 400 160' class='project-preview-svg'><rect width='400' height='160' fill='#090d14' rx='8'/><rect x='30' y='40' width='80' height='80' rx='6' fill='#1e293b' stroke='#7c3aed' stroke-width='1.5'/><rect x='160' y='40' width='80' height='80' rx='6' fill='#1e293b' stroke='#3b82f6' stroke-width='1.5'/><rect x='290' y='40' width='80' height='80' rx='6' fill='#1e293b' stroke='#e11d48' stroke-width='1.5'/><path d='M110 80 L 160 80' stroke='#7c3aed' stroke-width='2'/><path d='M240 80 L 290 80' stroke='#3b82f6' stroke-width='2'/><text x='40' y='85' fill='#c084fc' font-family='monospace' font-size='10' font-weight='bold'>TERRAFORM</text><text x='170' y='85' fill='#38bdf8' font-family='monospace' font-size='10' font-weight='bold'>K8S CLUSTER</text><text x='305' y='85' fill='#fda4af' font-family='monospace' font-size='10' font-weight='bold'>OWASP ZAP</text><text x='30' y='25' fill='#94a3b8' font-family='monospace' font-size='10'>DEVSECOPS PIPELINE // KUBERNETES & IAC</text></svg>",
+      "origin": "uao",
+      "status": "archived",
+      "title": "Nexo — Rescue Platform and Redis Food Distribution",
+      "tagline": "PWA serverless for real-time connection between donors and community kitchens",
+      "summary_executive": "Technological solution with social impact aimed at mitigating perishable food waste in Cali. It connects donor restaurants and merchants with community kitchens, ensuring cold chain control and route optimization for volunteers.",
+      "description": "Progressive Web App (PWA) serverless in TypeScript optimized for low and mid-range mobile devices. Categorizes refrigeration requirements, avoids duplicate transfers and generates auditable social impact reports.",
+      "highlights": [
+        "Automated cold chain validation and conditional assignment to verified refrigeration.",
+        "Coordination of volunteers and logistical routes without duplication of collection.",
+        "Instant reports of kilos rescued and beneficiaries served."
+      ],
+      "architecture_details": "PWA Serverless with TypeScript, decoupled modules and reactive synchronization.",
+      "architecture_nodes": [
+        {
+          "title": "DONOR",
+          "sub": "Cold Chain Tag"
+        },
+        {
+          "title": "LOGISTICS",
+          "sub": "Route Dispatch"
+        },
+        {
+          "title": "DINING ROOM",
+          "sub": "Impact Audit"
+        }
+      ],
+      "tech_stack": [
+        "TypeScript",
+        "Next.js / React",
+        "PWA Serverless",
+        "Tailwind CSS",
+        "Node.js"
+      ],
+      "languages": [
+        {
+          "name": "TypeScript",
+          "pct": 87.2
+        },
+        {
+          "name": "PLpgSQL",
+          "pct": 5.7
+        },
+        {
+          "name": "JavaScript",
+          "pct": 3.8
+        },
+        {
+          "name": "PowerShell",
+          "pct": 2.7
+        }
+      ],
+      "primary_language": "TypeScript",
+      "metrics": "Open Source • Social Impact • Cold Chain • Reports",
+      "is_private": false,
+      "visibility": "public",
       "links": {
-        "github": "https://github.com/EduardCY/UAO-DevOps-Kubernetes-Terraform-Pipeline",
-        "demo": "https://github.com/EduardCY/UAO-DevOps-Kubernetes-Terraform-Pipeline",
-        "docs": "https://github.com/EduardCY/UAO-DevOps-Kubernetes-Terraform-Pipeline#readme"
+        "github": "https://github.com/EduardCY/nexo-rescate-alimentos",
+        "docs": "https://github.com/EduardCY/nexo-rescate-alimentos#readme"
       },
+      "topics": [
+        "disciplina-02-saas-pro",
+        "estado-archivado",
+        "origen-uao",
+        "stack-web"
+      ],
+      "pushed_at": "2026-11-13T04:35:18Z",
       "date": "2026",
-      "featured": true
+      "featured": false,
+      "source": "github",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='Nexo — Plataforma de Rescate y Redistribución de Alimentos'><defs><linearGradient id='g-gh-nexo-rescate-alimentos' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#0a101d'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-gh-nexo-rescate-alimentos)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#38bdf8' font-family='monospace' font-size='9.5' font-weight='bold'>NEXO-RESCATE-ALIMENTOS</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#052e16' stroke='#10b981' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='8.5' font-weight='bold'>PUBLIC</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#38bdf8' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>DONOR</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Cold Chain Tag</text><line x1='138' y1='76' x2='148' y2='76' stroke='#38bdf8' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#38bdf8'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#818cf8' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>LOGISTICS</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Route Dispatch</text><line x1='268' y1='76' x2='278' y2='76' stroke='#818cf8' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#818cf8'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#10b981' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>KITCHEN</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Impact Audit</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='329.9' height='5' fill='#3178C6'/><rect x='351.9' y='122' width='21.6' height='5' fill='#38bdf8'/><rect x='373.4' y='122' width='14.4' height='5' fill='#eab308'/><rect x='387.8' y='122' width='10.2' height='5' fill='#012456'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>TypeScript 87% • PLpgSQL 6% • JavaScript 4%</text><text x='398' y='140' text-anchor='end' fill='#38bdf8' font-family='monospace' font-size='8'>ARCHIVED • 2026</text></svg>"
     },
     {
-      "id": "proj-sw-005",
+      "id": "gh-uao-eda2-biblioteca-interactiva",
+      "repo_name": "UAO-EDA2-Biblioteca-Interactiva",
       "category": "software",
-      "sub_category": "CI/CD Automation & Cloud Delivery",
-      "title": "Comprehensive CI/CD DevOps Pipeline with Open Source Tooling",
-      "tagline": "Automated continuous integration and delivery pipeline with GitHub Actions, Docker, Node.js, and Render",
-      "summary_executive": "Production-grade DevOps workflow engineered exclusively with Open Source tools and free-tier cloud infrastructure. Automates static code quality checks via linters, executes automated unit testing suites, compiles multi-stage Docker container images, and executes zero-intervention deployments to Staging and Production.",
-      "description": "Multi-stage pipeline architecture orchestrated with GitHub Actions. On code push or pull request events, the workflow executes ESLint and Prettier for code quality, runs unit tests with Jest/Vitest, compiles optimized multi-stage Docker images, pushes images to container registries, and deploys directly to cloud hosting platforms with continuous health checks.",
-      "highlights": [
-        "End-to-end automation from git commit to verified production deployment without manual intervention.",
-        "Multi-stage Dockerfile compilation producing ultra-lightweight, secure, and fast-starting container images.",
-        "Strict separation of environment variables and deployment secrets using GitHub Secrets."
+      "sub_category": "Data Structures & Algorithms",
+      "domain_tags": [
+        "fullstack",
+        "systems"
       ],
-      "architecture_details": "GitHub Actions for CI/CD orchestration; Docker for container packaging; Render.com for cloud service hosting.",
-      "tech_stack": ["GitHub Actions", "Docker / Container Registry", "Node.js", "Jest / Vitest", "ESLint / Prettier", "Render.com", "PowerShell"],
-      "metrics": "Automated CI/CD Workflow • Zero-Intervention Deploy • Strict Code Quality Gate",
-      "image_svg_badge": "<svg viewBox='0 0 400 160' class='project-preview-svg'><rect width='400' height='160' fill='#090d14' rx='8'/><circle cx='60' cy='80' r='25' fill='#1e293b' stroke='#2088ff' stroke-width='2'/><circle cx='150' cy='80' r='25' fill='#1e293b' stroke='#2496ed' stroke-width='2'/><circle cx='240' cy='80' r='25' fill='#1e293b' stroke='#10b981' stroke-width='2'/><circle cx='330' cy='80' r='25' fill='#1e293b' stroke='#8b5cf6' stroke-width='2'/><path d='M85 80 L 125 80 M 175 80 L 215 80 M 265 80 L 305 80' stroke='#94a3b8' stroke-width='2'/><text x='48' y='84' fill='#60a5fa' font-family='monospace' font-size='9' font-weight='bold'>LINT</text><text x='138' y='84' fill='#38bdf8' font-family='monospace' font-size='9' font-weight='bold'>TEST</text><text x='226' y='84' fill='#34d399' font-family='monospace' font-size='9' font-weight='bold'>BUILD</text><text x='315' y='84' fill='#a78bfa' font-family='monospace' font-size='9' font-weight='bold'>PROD</text><text x='30' y='25' fill='#94a3b8' font-family='monospace' font-size='10'>CI/CD PIPELINE // GITHUB ACTIONS & DOCKER</text></svg>",
+      "origin": "uao",
+      "status": "archived",
+      "title": "Interactive Library (EDA2)",
+      "tagline": "Interactive visualization of library operations and linear structures",
+      "summary_executive": "Interactive visualization of library operations and linear structures",
+      "description": "Interactive visualization of library operations and linear structures",
+      "highlights": [
+        "Public repository at JavaScript with archived status.",
+        "Technical focus on Data Structures & Algorithms."
+      ],
+      "architecture_details": "Main stack: JavaScript, Java.",
+      "tech_stack": [
+        "JavaScript",
+        "Java"
+      ],
+      "languages": [
+        {
+          "name": "JavaScript",
+          "pct": 78.1
+        },
+        {
+          "name": "CSS",
+          "pct": 19.7
+        },
+        {
+          "name": "HTML",
+          "pct": 2.2
+        }
+      ],
+      "primary_language": "JavaScript",
+      "metrics": "Public • Archived • JavaScript",
+      "is_private": false,
+      "visibility": "public",
       "links": {
-        "github": "https://github.com/EduardCY/UAO-DevOps-Pipeline-CI-CD",
-        "demo": "https://github.com/EduardCY/UAO-DevOps-Pipeline-CI-CD",
-        "docs": "https://github.com/EduardCY/UAO-DevOps-Pipeline-CI-CD#readme"
+        "github": "https://github.com/EduardCY/UAO-EDA2-Biblioteca-Interactiva",
+        "docs": "https://github.com/EduardCY/UAO-EDA2-Biblioteca-Interactiva#readme"
       },
+      "topics": [
+        "disciplina-08-academia",
+        "estado-archivado",
+        "origen-uao",
+        "stack-java"
+      ],
+      "pushed_at": "2026-09-20T07:19:30Z",
       "date": "2026",
-      "featured": true
+      "featured": false,
+      "source": "github",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='Biblioteca Interactiva (EDA2)'><defs><linearGradient id='g-gh-uao-eda2-biblioteca-interactiva' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#15100b'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-gh-uao-eda2-biblioteca-interactiva)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#f59e0b' font-family='monospace' font-size='9.5' font-weight='bold'>UAO-EDA2-BIBLIOTECA-INTERAC…</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#052e16' stroke='#10b981' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='8.5' font-weight='bold'>PUBLIC</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>INTERFACE</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>JavaScript</text><line x1='138' y1='76' x2='148' y2='76' stroke='#f59e0b' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#f59e0b'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f87171' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>CORE ENGINE</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>JavaScript</text><line x1='268' y1='76' x2='278' y2='76' stroke='#f87171' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#f87171'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#10b981' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>RUNTIME / OS</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Java</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='293.7' height='5' fill='#eab308'/><rect x='315.7' y='122' width='74.1' height='5' fill='#563d7c'/><rect x='389.7' y='122' width='8.3' height='5' fill='#e34c26'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>JavaScript 78% • CSS 20% • HTML 2%</text><text x='398' y='140' text-anchor='end' fill='#f59e0b' font-family='monospace' font-size='8'>ARCHIVED • 2026</text></svg>"
     },
     {
-      "id": "proj-sw-006",
+      "id": "gh-uao-eda2-evaluacion-biblioteca",
+      "repo_name": "UAO-EDA2-Evaluacion-Biblioteca",
       "category": "software",
-      "sub_category": "Advanced Data Structures & Graph Algorithms",
-      "title": "Enterprise Network Topology & Routing Optimization with Graphs",
-      "tagline": "Telecommunications network modeling platform with shortest-path algorithms (Dijkstra / Prim)",
-      "summary_executive": "Interactive analytics platform for topological modeling and traffic flow optimization across corporate network backbones. Formally models point-to-point connections between branches and datacenters as weighted graphs G=(V,E), computing lowest-latency routes and minimum spanning trees.",
-      "description": "Developed with React 19 and Vite for instant rendering performance on dense graphs. Implements Dijkstra's algorithm to compute optimal point-to-point paths factoring in bandwidth and latency, alongside Prim's and Kruskal's algorithms to design minimum-cost trunk infrastructure. Features an intuitive visual canvas with dynamic telemetry indicators.",
-      "highlights": [
-        "Efficient Dijkstra implementation using priority queues for optimal O(E log V) complexity.",
-        "Interactive Minimum Spanning Tree (MST) computation for infrastructure connectivity cost reduction.",
-        "Reactive rendering in React 19 with Tailwind CSS 4 and continuous integration pipeline via GitHub Actions."
+      "sub_category": "Data Structures & Algorithms",
+      "domain_tags": [
+        "fullstack",
+        "systems"
       ],
-      "architecture_details": "React 19 + Tailwind CSS 4 frontend; pure decoupled graph algorithms implemented in optimized modern JavaScript.",
-      "tech_stack": ["React 19", "JavaScript ES6+", "Tailwind CSS 4", "Vite", "Graph Algorithms (Dijkstra, Prim, Kruskal)", "GitHub Actions"],
-      "metrics": "Route Computation O(E log V) • Dynamic Topology Visualization • React 19 • CI Passing",
-      "image_svg_badge": "<svg viewBox='0 0 400 160' class='project-preview-svg'><rect width='400' height='160' fill='#090d14' rx='8'/><circle cx='70' cy='80' r='18' fill='#1e293b' stroke='#06b6d4' stroke-width='2'/><circle cx='200' cy='45' r='18' fill='#1e293b' stroke='#3b82f6' stroke-width='2'/><circle cx='200' cy='115' r='18' fill='#1e293b' stroke='#10b981' stroke-width='2'/><circle cx='330' cy='80' r='18' fill='#1e293b' stroke='#8b5cf6' stroke-width='2'/><path d='M88 80 L 182 45 M 88 80 L 182 115 M 218 45 L 312 80 M 218 115 L 312 80' stroke='#38bdf8' stroke-width='1.5'/><text x='58' y='84' fill='#22d3ee' font-family='monospace' font-size='10' font-weight='bold'>CALI</text><text x='188' y='49' fill='#60a5fa' font-family='monospace' font-size='10' font-weight='bold'>DC-1</text><text x='188' y='119' fill='#34d399' font-family='monospace' font-size='10' font-weight='bold'>HUB</text><text x='318' y='84' fill='#c084fc' font-family='monospace' font-size='10' font-weight='bold'>BOG</text><text x='30' y='25' fill='#94a3b8' font-family='monospace' font-size='10'>ENTERPRISE GRAPH TOPOLOGY // DIJKSTRA ROUTING</text></svg>",
+      "origin": "uao",
+      "status": "archived",
+      "title": "Evaluation of Library Structures (EDA2)",
+      "tagline": "Benchmarking and Library Management Module in JavaScript",
+      "summary_executive": "Benchmarking and Library Management Module in JavaScript",
+      "description": "Benchmarking and Library Management Module in JavaScript",
+      "highlights": [
+        "Public repository at JavaScript with archived status.",
+        "Technical focus on Data Structures & Algorithms."
+      ],
+      "architecture_details": "Main stack: JavaScript, Java.",
+      "tech_stack": [
+        "JavaScript",
+        "Java"
+      ],
+      "languages": [
+        {
+          "name": "JavaScript",
+          "pct": 78.1
+        },
+        {
+          "name": "CSS",
+          "pct": 19.7
+        },
+        {
+          "name": "HTML",
+          "pct": 2.2
+        }
+      ],
+      "primary_language": "JavaScript",
+      "metrics": "Public • Archived • JavaScript",
+      "is_private": false,
+      "visibility": "public",
       "links": {
-        "github": "https://github.com/EduardCY/UAO-EDA2-Red-Empresarial-Grafos",
-        "demo": "https://github.com/EduardCY/UAO-EDA2-Red-Empresarial-Grafos",
-        "docs": "https://github.com/EduardCY/UAO-EDA2-Red-Empresarial-Grafos#readme"
+        "github": "https://github.com/EduardCY/UAO-EDA2-Evaluacion-Biblioteca",
+        "docs": "https://github.com/EduardCY/UAO-EDA2-Evaluacion-Biblioteca#readme"
       },
+      "topics": [
+        "disciplina-08-academia",
+        "estado-archivado",
+        "origen-uao",
+        "stack-java"
+      ],
+      "pushed_at": "2026-09-20T07:19:42Z",
       "date": "2026",
-      "featured": true
+      "featured": false,
+      "source": "github",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='Evaluación de Estructuras para Biblioteca (EDA2)'><defs><linearGradient id='g-gh-uao-eda2-evaluacion-biblioteca' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#15100b'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-gh-uao-eda2-evaluacion-biblioteca)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#f59e0b' font-family='monospace' font-size='9.5' font-weight='bold'>UAO-EDA2-EVALUACION-BIBLIOT…</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#052e16' stroke='#10b981' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='8.5' font-weight='bold'>PUBLIC</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>INTERFACE</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>JavaScript</text><line x1='138' y1='76' x2='148' y2='76' stroke='#f59e0b' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#f59e0b'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f87171' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>CORE ENGINE</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>JavaScript</text><line x1='268' y1='76' x2='278' y2='76' stroke='#f87171' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#f87171'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#10b981' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>RUNTIME / OS</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Java</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='293.7' height='5' fill='#eab308'/><rect x='315.7' y='122' width='74.1' height='5' fill='#563d7c'/><rect x='389.7' y='122' width='8.3' height='5' fill='#e34c26'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>JavaScript 78% • CSS 20% • HTML 2%</text><text x='398' y='140' text-anchor='end' fill='#f59e0b' font-family='monospace' font-size='8'>ARCHIVED • 2026</text></svg>"
     },
     {
-      "id": "proj-sw-007",
+      "id": "gh-uao-eda2-gestion-bibliotecaria-edl",
+      "repo_name": "UAO-EDA2-Gestion-Bibliotecaria-EDL",
       "category": "software",
-      "sub_category": "Linear Data Structures & Memory Simulation",
-      "title": "Library Management on Linear Data Structures (LDS)",
-      "tagline": "Circulation simulation system modeled on Doubly Linked Lists, LIFO Stacks, and FIFO Queues",
-      "summary_executive": "Simulation platform for library loans, returns, and reservations founded on formal Linear Data Structures. Eliminates reliance on static arrays by utilizing doubly linked lists for bidirectional traversal, priority queues for waitlists, and transactional stacks with full Undo/Redo capability.",
-      "description": "Models document circulation lifecycle with strict attention to dynamic memory management and optimal algorithmic complexity. Catalog traversal utilizes Doubly Linked Lists enabling O(1) insertions and deletions when holding node references. High-demand reservations are queued via FIFO queues, while return operations are stacked in LIFO for reversible transactional history.",
-      "highlights": [
-        "Linear data invariants formally maintained without buffer overflow or memory corruption risks.",
-        "Native Undo/Redo operation support via high-speed transactional LIFO stack.",
-        "Interactive UI developed in React 19 with Vite packaging."
+      "sub_category": "Linear Data Structures & Memory",
+      "domain_tags": [
+        "fullstack",
+        "systems"
       ],
-      "architecture_details": "Dynamic linked nodes with prev/next pointers; independent FIFO queues and LIFO stacks with React 19 UI.",
-      "tech_stack": ["React 19", "JavaScript ES6+", "Vite", "Doubly Linked Lists", "Stacks (LIFO)", "Queues (FIFO)", "Modern CSS"],
-      "metrics": "O(1) Memory Invariants • Reversible History (Undo/Redo) • Zero Memory Leaks",
-      "image_svg_badge": "<svg viewBox='0 0 400 160' class='project-preview-svg'><rect width='400' height='160' fill='#090d14' rx='8'/><rect x='40' y='50' width='80' height='60' rx='4' fill='#1e293b' stroke='#f59e0b' stroke-width='1.5'/><rect x='160' y='50' width='80' height='60' rx='4' fill='#1e293b' stroke='#3b82f6' stroke-width='1.5'/><rect x='280' y='50' width='80' height='60' rx='4' fill='#1e293b' stroke='#10b981' stroke-width='1.5'/><path d='M120 70 L 160 70 M 160 90 L 120 90 M 240 70 L 280 70 M 280 90 L 240 90' stroke='#94a3b8' stroke-width='1.5'/><text x='58' y='85' fill='#fbbf24' font-family='monospace' font-size='10'>NODE A</text><text x='178' y='85' fill='#60a5fa' font-family='monospace' font-size='10'>NODE B</text><text x='298' y='85' fill='#34d399' font-family='monospace' font-size='10'>NODE C</text><text x='30' y='25' fill='#94a3b8' font-family='monospace' font-size='10'>LINEAR DATA STRUCTURES // DOUBLY LINKED LIST</text></svg>",
+      "origin": "uao",
+      "status": "archived",
+      "title": "Library Management on Linear Data Structures (EDL)",
+      "tagline": "Library Simulation with Double Lists, LIFO Stacks and FIFO Queues with Undo/Redo",
+      "summary_executive": "Loan, refund and reservation system based on Doubly Linked Lists, FIFO waiting queues and LIFO transactional stacks with Undo/Redo support.",
+      "description": "It models dynamic memory management avoiding static arrays, preserving bidirectional link invariants and reversible transaction history in React 19 and Vite.",
+      "highlights": [
+        "O(1) insertions/deletions in doubly linked lists with reference.",
+        "Native Undo/Redo support via LIFO transactional stack.",
+        "Interactive interface for visual inspection of nodes."
+      ],
+      "architecture_details": "Dynamic Linked Nodes + Queues/Stacks + React ive UI in React 19.",
+      "tech_stack": [
+        "React 19",
+        "JavaScript",
+        "Vite",
+        "Doubly Linked Lists",
+        "Stacks / Queues"
+      ],
+      "languages": [
+        {
+          "name": "JavaScript",
+          "pct": 55.9
+        },
+        {
+          "name": "CSS",
+          "pct": 42.9
+        }
+      ],
+      "primary_language": "JavaScript",
+      "metrics": "O(1) Operations • Undo/Redo LIFO • React 19",
+      "is_private": false,
+      "visibility": "public",
       "links": {
         "github": "https://github.com/EduardCY/UAO-EDA2-Gestion-Bibliotecaria-EDL",
-        "demo": "https://github.com/EduardCY/UAO-EDA2-Gestion-Bibliotecaria-EDL",
         "docs": "https://github.com/EduardCY/UAO-EDA2-Gestion-Bibliotecaria-EDL#readme"
       },
+      "topics": [
+        "disciplina-08-academia",
+        "estado-archivado",
+        "origen-uao",
+        "stack-java"
+      ],
+      "pushed_at": "2026-09-20T07:19:33Z",
       "date": "2026",
-      "featured": true
+      "featured": false,
+      "source": "github",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='Gestión Bibliotecaria sobre Estructuras de Datos Lineales (EDL)'><defs><linearGradient id='g-gh-uao-eda2-gestion-bibliotecaria-edl' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#15100b'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-gh-uao-eda2-gestion-bibliotecaria-edl)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#f59e0b' font-family='monospace' font-size='9.5' font-weight='bold'>UAO-EDA2-GESTION-BIBLIOTECA…</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#052e16' stroke='#10b981' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='8.5' font-weight='bold'>PUBLIC</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>INTERFACE</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>React 19</text><line x1='138' y1='76' x2='148' y2='76' stroke='#f59e0b' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#f59e0b'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f87171' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>CORE ENGINE</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>JavaScript</text><line x1='268' y1='76' x2='278' y2='76' stroke='#f87171' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#f87171'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#10b981' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>RUNTIME / OS</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>JavaScript</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='212.7' height='5' fill='#eab308'/><rect x='234.7' y='122' width='163.3' height='5' fill='#563d7c'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>JavaScript 56% • CSS 43%</text><text x='398' y='140' text-anchor='end' fill='#f59e0b' font-family='monospace' font-size='8'>ARCHIVED • 2026</text></svg>"
     },
     {
-      "id": "proj-sw-008",
+      "id": "gh-uao-sistemasoperativos-kernel-linux",
+      "repo_name": "UAO-SistemasOperativos-Kernel-Linux",
       "category": "software",
-      "sub_category": "Low-Level Operating Systems & Linux Kernel",
-      "title": "Linux Kernel Syscalls Research & Custom Kernel Compilation",
-      "tagline": "Custom system call implementation in C, sys_call_table dispatch customization, and kernel cross-compilation",
-      "summary_executive": "Operating systems research project exploring the internal architecture and context-switching mechanisms of the Linux Kernel. Implements new System Calls in C within Kernel Space (Ring 0), updates the sys_call_table dispatch map, and compiles a customized monolithic kernel.",
-      "description": "Experimental exploration of software interrupt dispatching (int 0x80 / syscall instruction) between User Space (Ring 3) and Kernel Space (Ring 0). Designed low-level C routines to capture process statistics, updated kernel headers and entry points, compiled the Linux kernel source with optimized module flags, and configured GRUB bootloader to boot the experimental kernel.",
-      "highlights": [
-        "Registration and execution of custom system calls inside the Linux kernel core.",
-        "Deep understanding of User Mode to Kernel Mode context switches (Ring 3 to Ring 0).",
-        "Successful compilation and testing of custom Linux kernel with bootloader integration."
+      "sub_category": "Linux Operating Systems & Kernel",
+      "domain_tags": [
+        "systems"
       ],
-      "architecture_details": "Low-level C programming; modification of kernel sys_call_table; GRUB bootloader management.",
-      "tech_stack": ["C (Kernel Space)", "Linux Kernel Source", "glibc", "Assembly (int 0x80 / syscall)", "GRUB", "Bash"],
-      "metrics": "Kernel Space (Ring 0) • Kernel Compilation • Custom Syscalls • Context Switching",
-      "image_svg_badge": "<svg viewBox='0 0 400 160' class='project-preview-svg'><rect width='400' height='160' fill='#090d14' rx='8'/><rect x='30' y='35' width='160' height='40' rx='4' fill='#1e293b' stroke='#3b82f6' stroke-width='1.5'/><rect x='30' y='95' width='160' height='40' rx='4' fill='#1e293b' stroke='#f59e0b' stroke-width='1.5'/><rect x='230' y='35' width='140' height='100' rx='6' fill='#1e293b' stroke='#10b981' stroke-width='1.5'/><path d='M190 55 L 230 55 M 230 115 L 190 115' stroke='#94a3b8' stroke-width='2'/><text x='45' y='60' fill='#38bdf8' font-family='monospace' font-size='10'>USER SPACE (RING 3)</text><text x='45' y='120' fill='#fbbf24' font-family='monospace' font-size='10'>KERNEL SPACE (RING 0)</text><text x='250' y='75' fill='#34d399' font-family='monospace' font-size='10' font-weight='bold'>SYS_CALL_TABLE</text><text x='255' y='95' fill='#94a3b8' font-family='monospace' font-size='9'>sys_custom_call()</text><text x='30' y='22' fill='#94a3b8' font-family='monospace' font-size='10'>LINUX KERNEL // SYSTEM CALLS & RING 0</text></svg>",
+      "origin": "uao",
+      "status": "archived",
+      "title": "Syscalls Investigation & Linux Kernel Compilation",
+      "tagline": "System calls in C (Ring 0), customizing sys_call_table and booting with GRUB",
+      "summary_executive": "Experimental project on the internal architecture of the Linux Kernel. Implements new C System Calls in kernel space (Ring 0), updates sys_call_table, and compiles the kernel with custom boot using GRUB.",
+      "description": "Studies User Space (Ring 3) to Kernel Space (Ring 0) transitions, modification of dispatch tables, modular kernel compilation, and sandbox testing.",
+      "highlights": [
+        "Registering and testing new custom system calls in C.",
+        "Practical mastery of interruptions and Ring 3 → Ring 0 context switching.",
+        "Complete compilation of the Linux Kernel source code and integration with GRUB."
+      ],
+      "architecture_details": "C (Kernel Space) + Linux Kernel Source + Assembly + GRUB.",
+      "architecture_nodes": [
+        {
+          "title": "USER SPACE",
+          "sub": "Ring 3/glibc"
+        },
+        {
+          "title": "SYS_CALL_TABLE",
+          "sub": "Trap/Dispatch"
+        },
+        {
+          "title": "KERNEL SPACE",
+          "sub": "Ring 0/C"
+        }
+      ],
+      "tech_stack": [
+        "C",
+        "Linux Kernel",
+        "Assembly",
+        "GRUB",
+        "Bash"
+      ],
+      "languages": [],
+      "primary_language": "N/A",
+      "metrics": "Kernel Ring 0 • Custom Syscalls • GRUB Boot",
+      "is_private": false,
+      "visibility": "public",
       "links": {
         "github": "https://github.com/EduardCY/UAO-SistemasOperativos-Kernel-Linux",
-        "demo": "https://github.com/EduardCY/UAO-SistemasOperativos-Kernel-Linux",
         "docs": "https://github.com/EduardCY/UAO-SistemasOperativos-Kernel-Linux#readme"
       },
+      "topics": [
+        "disciplina-08-academia",
+        "estado-archivado",
+        "origen-uao",
+        "stack-c",
+        "stack-linux"
+      ],
+      "pushed_at": "2026-09-20T07:19:57Z",
       "date": "2026",
-      "featured": true
+      "featured": false,
+      "source": "github",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='Investigación de Syscalls &amp; Compilación del Kernel Linux'><defs><linearGradient id='g-gh-uao-sistemasoperativos-kernel-linux' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#15100b'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-gh-uao-sistemasoperativos-kernel-linux)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#f59e0b' font-family='monospace' font-size='9.5' font-weight='bold'>UAO-SISTEMASOPERATIVOS-KERN…</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#052e16' stroke='#10b981' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='8.5' font-weight='bold'>PUBLIC</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>USER SPACE</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Ring 3 / glibc</text><line x1='138' y1='76' x2='148' y2='76' stroke='#f59e0b' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#f59e0b'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f87171' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>SYS_CALL_TABLE</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Trap / Dispatch</text><line x1='268' y1='76' x2='278' y2='76' stroke='#f87171' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#f87171'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#10b981' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>KERNEL SPACE</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Ring 0 / C</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='376.0' height='5' fill='#f59e0b'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>N/A 100%</text><text x='398' y='140' text-anchor='end' fill='#f59e0b' font-family='monospace' font-size='8'>ARCHIVED • 2026</text></svg>"
     },
     {
-      "id": "proj-sw-009",
+      "id": "gh-uao-seguridadinformatica-lab-vagrant",
+      "repo_name": "UAO-SeguridadInformatica-Lab-Vagrant",
       "category": "software",
-      "sub_category": "Cybersecurity, Networking & Virtualized Infrastructure",
-      "title": "Pentesting, Hardening & Secure Networks Lab with Vagrant",
-      "tagline": "Reproducible, isolated virtualized lab with Vagrant and VirtualBox for Linux security auditing and hardening",
-      "summary_executive": "Isolated, reproducible virtual laboratory built with declarative Vagrant specifications and Oracle VirtualBox. Designed for cybersecurity penetration testing, private network segmentation, and Linux server hardening using IPTables firewalls and Fail2ban brute-force protection.",
-      "description": "Client-server infrastructure defined in a parameterized Ruby `Vagrantfile`. Provisions two isolated VMs interconnected via Host-Only networking (`192.168.50.0/24`) with independent NAT gateways for outbound traffic. Applies rigorous defensive hardening policies on the target node: closing non-essential ports, packet filtering rules in IPTables, reactive alerting with Fail2ban, and packaging into portable Custom Boxes.",
-      "highlights": [
-        "Declarative multi-machine provisioning with Vagrant and complete Host-Only network isolation.",
-        "Linux hardening policies: IPTables packet filtering, SSH defense, and Fail2ban monitoring.",
-        "Exporting hardened virtual machines as portable Custom Boxes for distributed lab environments."
+      "sub_category": "Cybersecurity & Virtualized Infrastructure",
+      "domain_tags": [
+        "devops",
+        "systems"
       ],
-      "architecture_details": "Ruby Vagrantfile; VirtualBox Hypervisor; Ubuntu 22.04 LTS; IPTables and Fail2ban for defensive security.",
-      "tech_stack": ["Vagrant (IaC / Ruby)", "VirtualBox", "Ubuntu Linux", "IPTables", "Fail2ban", "Bash Scripting", "Hardening"],
-      "metrics": "100% Isolated & Reproducible Lab • Linux Hardening • Private Network Segmentation",
-      "image_svg_badge": "<svg viewBox='0 0 400 160' class='project-preview-svg'><rect width='400' height='160' fill='#090d14' rx='8'/><rect x='30' y='45' width='100' height='70' rx='6' fill='#1e293b' stroke='#1563ff' stroke-width='1.5'/><rect x='160' y='30' width='80' height='100' rx='6' fill='#1e293b' stroke='#e95420' stroke-width='1.5'/><rect x='270' y='45' width='100' height='70' rx='6' fill='#1e293b' stroke='#10b981' stroke-width='1.5'/><path d='M130 80 L 160 80 M 240 80 L 270 80' stroke='#94a3b8' stroke-width='2'/><text x='52' y='85' fill='#60a5fa' font-family='monospace' font-size='10' font-weight='bold'>VAGRANT</text><text x='170' y='75' fill='#fb923c' font-family='monospace' font-size='9' font-weight='bold'>IPTABLES</text><text x='170' y='95' fill='#fb923c' font-family='monospace' font-size='9' font-weight='bold'>FAIL2BAN</text><text x='285' y='85' fill='#34d399' font-family='monospace' font-size='10' font-weight='bold'>HARDENED</text><text x='30' y='22' fill='#94a3b8' font-family='monospace' font-size='10'>SECURITY LAB // VAGRANT & LINUX HARDENING</text></svg>",
+      "origin": "uao",
+      "status": "archived",
+      "title": "Pentesting, Hardening & Secure Networks Laboratory with Vagrant",
+      "tagline": "Isolated environment reproducible with Vagrant, VirtualBox, IPTables and Fail2ban",
+      "summary_executive": "Virtualized and reproducible client-server laboratory using Vagrant and VirtualBox for security auditing, Host-Only segmentation and hardening of Linux servers with IPTables and Fail2ban.",
+      "description": "Provision isolated virtual machines on private network (192.168.50.0/24) with defensive firewall policies, SSH brute force protection, and packaging in Custom Boxes.",
+      "highlights": [
+        "Multi-VM declarative provisioning in isolated private network.",
+        "Hardening Linux with IPTables, SSH hardening and Fail2ban.",
+        "Reproducible packaging in portable Custom Boxes."
+      ],
+      "architecture_details": "Vagrant file (Ruby) + VirtualBox + Ubuntu LTS + IPTables/ Fail2ban.",
+      "tech_stack": [
+        "Vagrant",
+        "VirtualBox",
+        "Linux",
+        "IPTables",
+        "Fail2ban",
+        "Cybersecurity"
+      ],
+      "languages": [],
+      "primary_language": "N/A",
+      "metrics": "100% Isolated • Hardening Linux • Private Network",
+      "is_private": false,
+      "visibility": "public",
       "links": {
         "github": "https://github.com/EduardCY/UAO-SeguridadInformatica-Lab-Vagrant",
-        "demo": "https://github.com/EduardCY/UAO-SeguridadInformatica-Lab-Vagrant",
         "docs": "https://github.com/EduardCY/UAO-SeguridadInformatica-Lab-Vagrant#readme"
       },
+      "topics": [
+        "disciplina-08-academia",
+        "estado-archivado",
+        "origen-uao",
+        "stack-seguridad",
+        "stack-vagrant"
+      ],
+      "pushed_at": "2026-09-20T07:19:53Z",
       "date": "2026",
-      "featured": true
+      "featured": false,
+      "source": "github",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='Laboratorio de Pentesting, Hardening &amp; Redes Seguras con Vagrant'><defs><linearGradient id='g-gh-uao-seguridadinformatica-lab-vagrant' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#09111e'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-gh-uao-seguridadinformatica-lab-vagrant)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#60a5fa' font-family='monospace' font-size='9.5' font-weight='bold'>UAO-SEGURIDADINFORMATICA-LA…</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#052e16' stroke='#10b981' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='8.5' font-weight='bold'>PUBLIC</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#60a5fa' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>IAC / CODE</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Vagrant</text><line x1='138' y1='76' x2='148' y2='76' stroke='#60a5fa' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#60a5fa'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#10b981' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>PIPELINE</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>VirtualBox</text><line x1='268' y1='76' x2='278' y2='76' stroke='#10b981' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#10b981'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#10b981' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>MONITOR / SEC</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Linux</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='376.0' height='5' fill='#60a5fa'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>N/A 100%</text><text x='398' y='140' text-anchor='end' fill='#60a5fa' font-family='monospace' font-size='8'>ARCHIVED • 2026</text></svg>"
     },
     {
-      "id": "proj-sw-010",
+      "id": "gh-uao-devops-pipeline-ci-cd",
+      "repo_name": "UAO-DevOps-Pipeline-CI-CD",
       "category": "software",
-      "sub_category": "Data Engineering, Healthcare & Async Microservices",
-      "title": "RIPS New 2025 — Healthcare Validation & Data Processing Engine",
-      "tagline": "Asynchronous engine for ingestion, regulatory validation, and bulk processing of healthcare RIPS records",
-      "summary_executive": "Data engineering pipeline for ingestion, syntactic/semantic validation, normalization, and bulk extraction of Individual Healthcare Service Records (RIPS) under the regulatory standards set by Colombia's Ministry of Health.",
-      "description": "Built in Python with FastAPI and background workers to ingest high-volume medical billing JSON batches without blocking the main event loop. Implements business validation rules for CUPS procedure codes, ICD-10 diagnoses, fee ceilings, and patient ID formats, persisting normalized records to PostgreSQL with real-time audit tracing.",
-      "highlights": [
-        "Asynchronous batch processing of large medical datasets with dedicated worker tasks and exception resilience.",
-        "Exhaustive regulatory validation against Colombian Ministry of Health RIPS standards.",
-        "Optimized relational persistence with composite indexing and analytical queries on PostgreSQL."
+      "sub_category": "CI/CD Automation & Cloud Delivery",
+      "domain_tags": [
+        "devops",
+        "fullstack"
       ],
-      "architecture_details": "FastAPI with Async Background Workers; PostgreSQL with normalized schemas and SQLAlchemy ORM.",
-      "tech_stack": ["Python 3.11+", "FastAPI", "Async Background Workers", "PostgreSQL", "SQLAlchemy", "Healthcare Data Validation"],
-      "metrics": "Async Batch Processing • Regulatory Health Compliance • 100% Data Integrity",
+      "origin": "uao",
+      "status": "archived",
+      "title": "Comprehensive DevOps Pipeline CI/CD with Free Tools",
+      "tagline": "Integration and continuous delivery with GitHub Actions, Docker, Node.js and Render",
+      "summary_executive": "CI/CD flow implemented with Open Source tools and free cloud layers. Automate linters, unit tests, multi-stage Docker images and continuous deployments in Staging and Production.",
+      "description": "Multi-stage pipeline in GitHub Actions running ESLint/Prettier, testing with Jest/Vitest, reproducible build in Docker and automated publishing with secure secret management.",
+      "highlights": [
+        "End-to-end automation from commit to verified deployment.",
+        "Multi-stage Docker files for lightweight and secure images.",
+        "Separate secrets by environment with GitHub Secrets."
+      ],
+      "architecture_details": "GitHub Actions + Docker Registry + Render.com with automated suites.",
+      "architecture_nodes": [
+        {
+          "title": "LINT & TEST",
+          "sub": "ESLint/Jest"
+        },
+        {
+          "title": "DOCKER BUILD",
+          "sub": "Multi-Stage"
+        },
+        {
+          "title": "DEPLOY",
+          "sub": "Render Cloud"
+        }
+      ],
+      "tech_stack": [
+        "GitHub Actions",
+        "Docker",
+        "Node.js",
+        "Jest / Vitest",
+        "ESLint",
+        "CI/CD"
+      ],
+      "languages": [
+        {
+          "name": "JavaScript",
+          "pct": 62.0
+        },
+        {
+          "name": "PowerShell",
+          "pct": 26.4
+        },
+        {
+          "name": "HCL",
+          "pct": 3.9
+        },
+        {
+          "name": "Dockerfile",
+          "pct": 3.4
+        }
+      ],
+      "primary_language": "JavaScript",
+      "metrics": "CI/CD Automated • Zero-Touch Deploy • Open Source",
+      "is_private": false,
+      "visibility": "public",
+      "links": {
+        "github": "https://github.com/EduardCY/UAO-DevOps-Pipeline-CI-CD",
+        "docs": "https://github.com/EduardCY/UAO-DevOps-Pipeline-CI-CD#readme"
+      },
+      "topics": [
+        "disciplina-08-academia",
+        "estado-archivado",
+        "origen-uao",
+        "stack-cicd",
+        "stack-devops"
+      ],
+      "pushed_at": "2026-09-20T07:19:45Z",
+      "date": "2026",
+      "featured": false,
+      "source": "github",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='Pipeline DevOps Integral CI/CD con Herramientas Libres'><defs><linearGradient id='g-gh-uao-devops-pipeline-ci-cd' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#09111e'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-gh-uao-devops-pipeline-ci-cd)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#60a5fa' font-family='monospace' font-size='9.5' font-weight='bold'>UAO-DEVOPS-PIPELINE-CI-CD</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#052e16' stroke='#10b981' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='8.5' font-weight='bold'>PUBLIC</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#60a5fa' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>LINT &amp; TEST</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>ESLint / Jest</text><line x1='138' y1='76' x2='148' y2='76' stroke='#60a5fa' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#60a5fa'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#10b981' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>DOCKER BUILD</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Multi-Stage</text><line x1='268' y1='76' x2='278' y2='76' stroke='#10b981' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#10b981'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#10b981' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>DEPLOY</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Render Cloud</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='243.6' height='5' fill='#eab308'/><rect x='265.6' y='122' width='103.7' height='5' fill='#012456'/><rect x='369.3' y='122' width='15.3' height='5' fill='#7b42bc'/><rect x='384.6' y='122' width='13.4' height='5' fill='#2496ed'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>JavaScript 62% • PowerShell 26% • HCL 4%</text><text x='398' y='140' text-anchor='end' fill='#60a5fa' font-family='monospace' font-size='8'>ARCHIVED • 2026</text></svg>"
+    },
+    {
+      "id": "gh-uao-eda2-red-empresarial-grafos",
+      "repo_name": "UAO-EDA2-Red-Empresarial-Grafos",
+      "category": "software",
+      "sub_category": "Graph Algorithms & Advanced Structures",
+      "domain_tags": [
+        "fullstack",
+        "systems"
+      ],
+      "origin": "uao",
+      "status": "archived",
+      "title": "Business Network through Graphs & Route Optimization",
+      "tagline": "Modeling of network topologies and minimum path optimization (Dijkstra, Prim, Kruskal)",
+      "summary_executive": "Interactive analytical tool to model corporate networks as weighted graphs G=(V,E), calculating minimum latency paths and minimum spanning trees (MST).",
+      "description": "Developed in React 19 and Vite with efficient implementations of Dijkstra (O(E log V)), Prim and Kruskal, dynamic visualization of topologies and continuous validation with GitHub Actions.",
+      "highlights": [
+        "Dijkstra with priority queue for optimal O(E log V) calculation.",
+        "Interactive calculation of MST trees (Prim/Kruskal) to reduce trunk costs.",
+        "React ive interface in React 19 + Tailwind CSS 4 with CI."
+      ],
+      "architecture_details": "React 19 + Vite + pure decoupled graph algorithms.",
+      "tech_stack": [
+        "React 19",
+        "JavaScript",
+        "Tailwind CSS",
+        "Vite",
+        "Graphs / Dijkstra",
+        "GitHub Actions"
+      ],
+      "languages": [
+        {
+          "name": "JavaScript",
+          "pct": 98.7
+        }
+      ],
+      "primary_language": "JavaScript",
+      "metrics": "Complexity O(E log V) • Dynamic Topology • MST",
+      "is_private": false,
+      "visibility": "public",
+      "links": {
+        "github": "https://github.com/EduardCY/UAO-EDA2-Red-Empresarial-Grafos",
+        "docs": "https://github.com/EduardCY/UAO-EDA2-Red-Empresarial-Grafos#readme"
+      },
+      "topics": [
+        "disciplina-08-academia",
+        "estado-archivado",
+        "origen-uao",
+        "stack-java"
+      ],
+      "pushed_at": "2026-09-20T07:19:39Z",
+      "date": "2026",
+      "featured": false,
+      "source": "github",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='Red Empresarial mediante Grafos &amp; Optimización de Rutas'><defs><linearGradient id='g-gh-uao-eda2-red-empresarial-grafos' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#15100b'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-gh-uao-eda2-red-empresarial-grafos)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#f59e0b' font-family='monospace' font-size='9.5' font-weight='bold'>UAO-EDA2-RED-EMPRESARIAL-GR…</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#052e16' stroke='#10b981' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='8.5' font-weight='bold'>PUBLIC</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>INTERFACE</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>React 19</text><line x1='138' y1='76' x2='148' y2='76' stroke='#f59e0b' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#f59e0b'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f87171' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>CORE ENGINE</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>JavaScript</text><line x1='268' y1='76' x2='278' y2='76' stroke='#f87171' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#f87171'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#10b981' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>RUNTIME / OS</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>JavaScript</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='376.0' height='5' fill='#eab308'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>JavaScript 99%</text><text x='398' y='140' text-anchor='end' fill='#f59e0b' font-family='monospace' font-size='8'>ARCHIVED • 2026</text></svg>"
+    },
+    {
+      "id": "gh-uao-software2-serviciudad-canarydeploy",
+      "repo_name": "UAO-Software2-ServiCiudad-CanaryDeploy",
+      "category": "software",
+      "sub_category": "Enterprise Architecture & DevOps",
+      "domain_tags": [
+        "backend",
+        "devops"
+      ],
+      "origin": "uao",
+      "status": "archived",
+      "title": "SERVICIUDAD Cali — Business System with Canarian Deployments",
+      "tagline": "Citizen management system with Spring Boot 3, PostgreSQL, Docker and canary proxy NGINX",
+      "summary_executive": "Corporate system for management of procedures and public services in Cali. Deploy backend in Spring Boot 3 with PostgreSQL, containerization in Docker and weighted canary deployment (90/10) via NGINX for Zero-Downtime updates.",
+      "description": "Three-tier enterprise platform (Controller-Service-Repository) with ACID transactional persistence on PostgreSQL and weighted routing on NGINX between stable production v1.0 and canary version v2.0.",
+      "highlights": [
+        "Weighted Canary Deployment Strategy (90/10) with NGINX for Zero-Downtime updates.",
+        "ACID transactional persistence through Spring Data JPA and PostgreSQL.",
+        "Comprehensive orchestration of services with Docker Compose."
+      ],
+      "architecture_details": "Spring Boot 3 (Java 17+), PostgreSQL, Docker Compose and NGINX Reverse Proxy.",
+      "architecture_nodes": [
+        {
+          "title": "NGINX PROXY",
+          "sub": "90% / 10% Split"
+        },
+        {
+          "title": "SPRING BOOT 3",
+          "sub": "REST & ACID"
+        },
+        {
+          "title": "POSTGRESQL",
+          "sub": "Docker Volume"
+        }
+      ],
+      "tech_stack": [
+        "Java 17+",
+        "Spring Boot 3",
+        "PostgreSQL",
+        "Docker Compose",
+        "NGINX Canary",
+        "DevOps"
+      ],
+      "languages": [
+        {
+          "name": "HTML",
+          "pct": 80.8
+        },
+        {
+          "name": "Java",
+          "pct": 12.9
+        },
+        {
+          "name": "JavaScript",
+          "pct": 3.3
+        },
+        {
+          "name": "PowerShell",
+          "pct": 2.4
+        }
+      ],
+      "primary_language": "HTML",
+      "metrics": "Canary 90/10 • Zero Downtime • ACID • Docker",
+      "is_private": false,
+      "visibility": "public",
+      "links": {
+        "github": "https://github.com/EduardCY/UAO-Software2-ServiCiudad-CanaryDeploy",
+        "docs": "https://github.com/EduardCY/UAO-Software2-ServiCiudad-CanaryDeploy#readme"
+      },
+      "topics": [
+        "disciplina-08-academia",
+        "estado-archivado",
+        "origen-uao",
+        "stack-devops",
+        "stack-docker"
+      ],
+      "pushed_at": "2026-09-20T07:19:50Z",
+      "date": "2026",
+      "featured": false,
+      "source": "github",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='SERVICIUDAD Cali — Sistema Empresarial con Despliegues Canarios'><defs><linearGradient id='g-gh-uao-software2-serviciudad-canarydeploy' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#09111e'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-gh-uao-software2-serviciudad-canarydeploy)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#60a5fa' font-family='monospace' font-size='9.5' font-weight='bold'>UAO-SOFTWARE2-SERVICIUDAD-C…</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#052e16' stroke='#10b981' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='8.5' font-weight='bold'>PUBLIC</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#60a5fa' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>NGINX PROXY</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>90% / 10% Split</text><line x1='138' y1='76' x2='148' y2='76' stroke='#60a5fa' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#60a5fa'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#10b981' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>SPRING BOOT 3</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>REST &amp; ACID</text><line x1='268' y1='76' x2='278' y2='76' stroke='#10b981' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#10b981'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#10b981' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>POSTGRESQL</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Docker Volume</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='305.6' height='5' fill='#e34c26'/><rect x='327.6' y='122' width='48.8' height='5' fill='#b07219'/><rect x='376.4' y='122' width='12.5' height='5' fill='#eab308'/><rect x='388.9' y='122' width='9.1' height='5' fill='#012456'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>HTML 81% • Java 13% • JavaScript 3%</text><text x='398' y='140' text-anchor='end' fill='#60a5fa' font-family='monospace' font-size='8'>ARCHIVED • 2026</text></svg>"
+    },
+    {
+      "id": "gh-uao-eda2-arboles-grafos-organizacionales",
+      "repo_name": "UAO-EDA2-Arboles-Grafos-Organizacionales",
+      "category": "software",
+      "sub_category": "Data Structures & Algorithms",
+      "domain_tags": [
+        "fullstack",
+        "systems"
+      ],
+      "origin": "uao",
+      "status": "archived",
+      "title": "Organizational Trees and Graphs (EDA2)",
+      "tagline": "Interactive modeling of hierarchies and organizational relationships with trees and graphs",
+      "summary_executive": "Interactive modeling of hierarchies and organizational relationships with trees and graphs",
+      "description": "Interactive modeling of hierarchies and organizational relationships with trees and graphs",
+      "highlights": [
+        "Public repository at JavaScript with archived status.",
+        "Technical focus on Data Structures & Algorithms."
+      ],
+      "architecture_details": "Main stack: JavaScript, Java.",
+      "tech_stack": [
+        "JavaScript",
+        "Java"
+      ],
+      "languages": [
+        {
+          "name": "JavaScript",
+          "pct": 76.6
+        },
+        {
+          "name": "CSS",
+          "pct": 21.6
+        },
+        {
+          "name": "HTML",
+          "pct": 1.8
+        }
+      ],
+      "primary_language": "JavaScript",
+      "metrics": "Public • Archived • JavaScript",
+      "is_private": false,
+      "visibility": "public",
+      "links": {
+        "github": "https://github.com/EduardCY/UAO-EDA2-Arboles-Grafos-Organizacionales",
+        "docs": "https://github.com/EduardCY/UAO-EDA2-Arboles-Grafos-Organizacionales#readme"
+      },
+      "topics": [
+        "disciplina-08-academia",
+        "estado-archivado",
+        "origen-uao",
+        "stack-java"
+      ],
+      "pushed_at": "2026-09-20T07:19:36Z",
+      "date": "2026",
+      "featured": false,
+      "source": "github",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='Árboles y Grafos Organizacionales (EDA2)'><defs><linearGradient id='g-gh-uao-eda2-arboles-grafos-organizacionales' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#15100b'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-gh-uao-eda2-arboles-grafos-organizacionales)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#f59e0b' font-family='monospace' font-size='9.5' font-weight='bold'>UAO-EDA2-ARBOLES-GRAFOS-ORG…</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#052e16' stroke='#10b981' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='8.5' font-weight='bold'>PUBLIC</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>INTERFACE</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>JavaScript</text><line x1='138' y1='76' x2='148' y2='76' stroke='#f59e0b' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#f59e0b'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f87171' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>CORE ENGINE</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>JavaScript</text><line x1='268' y1='76' x2='278' y2='76' stroke='#f87171' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#f87171'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#10b981' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>RUNTIME / OS</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Java</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='288.0' height='5' fill='#eab308'/><rect x='310.0' y='122' width='81.2' height='5' fill='#563d7c'/><rect x='391.2' y='122' width='6.8' height='5' fill='#e34c26'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>JavaScript 77% • CSS 22% • HTML 2%</text><text x='398' y='140' text-anchor='end' fill='#f59e0b' font-family='monospace' font-size='8'>ARCHIVED • 2026</text></svg>"
+    },
+    {
+      "id": "gh-00-rips-pro-2025",
+      "repo_name": "00_Rips_Pro_2025",
+      "category": "software",
+      "sub_category": "Data Engineering & Health (Historical)",
+      "domain_tags": [
+        "backend",
+        "fullstack"
+      ],
+      "origin": "pro",
+      "status": "archived",
+      "title": "RIPS Pro 2025 — Iteration TypeScript",
+      "tagline": "Previous iteration in TypeScript for validation and regulatory management RIPS in health",
+      "summary_executive": "Previous iteration in TypeScript for validation and regulatory management RIPS in health",
+      "description": "Previous iteration in TypeScript for validation and regulatory management RIPS in health",
+      "highlights": [
+        "Private repository at TypeScript with archived status.",
+        "Technical focus on Data Engineering & Health (Historical)."
+      ],
+      "architecture_details": "Main stack: TypeScript, RIPS (Health).",
+      "tech_stack": [
+        "TypeScript",
+        "RIPS (Healthcare)"
+      ],
+      "languages": [
+        {
+          "name": "TypeScript",
+          "pct": 68.4
+        },
+        {
+          "name": "Python",
+          "pct": 29.8
+        }
+      ],
+      "primary_language": "TypeScript",
+      "metrics": "Private • Archived • TypeScript",
       "is_private": true,
       "visibility": "private",
-      "access_note": "Private corporate healthcare repository. Source code and architecture documentation available upon professional request.",
-      "image_svg_badge": "<svg viewBox='0 0 400 160' class='project-preview-svg'><rect width='400' height='160' fill='#090d14' rx='8'/><rect x='35' y='40' width='80' height='80' rx='4' fill='#1e293b' stroke='#f59e0b' stroke-width='1.5'/><rect x='160' y='40' width='80' height='80' rx='4' fill='#1e293b' stroke='#38bdf8' stroke-width='1.5'/><rect x='285' y='40' width='80' height='80' rx='4' fill='#1e293b' stroke='#10b981' stroke-width='1.5'/><path d='M115 80 L 160 80' stroke='#f59e0b' stroke-width='2'/><path d='M240 80 L 285 80' stroke='#38bdf8' stroke-width='2'/><text x='52' y='85' fill='#fbbf24' font-family='monospace' font-size='10'>JSON_RIPS</text><text x='172' y='85' fill='#38bdf8' font-family='monospace' font-size='10'>VALIDATOR</text><text x='298' y='85' fill='#34d399' font-family='monospace' font-size='10'>POSTGRES</text><text x='35' y='25' fill='#94a3b8' font-family='monospace' font-size='10'>RIPS HEALTHCARE // 🔒 PRIVATE REPOSITORY</text></svg>",
+      "access_note": "Private and confidential repository. Technical demonstration and access available upon professional request.",
       "links": {
-        "contact": "mailto:eduardcriolloyule2004@gmail.com?subject=Technical%20Demo%20Request%20-%20RIPS%202025"
+        "github": "https://github.com/EduardCY/00_Rips_Pro_2025",
+        "contact": "mailto:eduardcriolloyule2004@gmail.com?subject=Technical%20Demo%20Request%20-%2000_Rips_Pro_2025"
       },
-      "date": "2025 – 2026",
-      "featured": true
+      "topics": [
+        "disciplina-02-saas-pro",
+        "estado-archivado",
+        "origen-pro",
+        "stack-rips"
+      ],
+      "pushed_at": "2025-12-15T02:48:58Z",
+      "date": "2025",
+      "featured": false,
+      "source": "github",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='RIPS Pro 2025 — Iteración TypeScript'><defs><linearGradient id='g-gh-00-rips-pro-2025' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#0a101d'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-gh-00-rips-pro-2025)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#38bdf8' font-family='monospace' font-size='9.5' font-weight='bold'>00_RIPS_PRO_2025</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#451a03' stroke='#f59e0b' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='8.5' font-weight='bold'>PRIVATE</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#38bdf8' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>FRONTEND</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>TypeScript</text><line x1='138' y1='76' x2='148' y2='76' stroke='#38bdf8' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#38bdf8'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#818cf8' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>BACKEND</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>RIPS (Salud)</text><line x1='268' y1='76' x2='278' y2='76' stroke='#818cf8' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#818cf8'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>STORAGE</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Database</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='261.9' height='5' fill='#3178C6'/><rect x='283.9' y='122' width='114.1' height='5' fill='#3572A5'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>TypeScript 68% • Python 30%</text><text x='398' y='140' text-anchor='end' fill='#38bdf8' font-family='monospace' font-size='8'>ARCHIVED • 2025</text></svg>"
     },
     {
-      "id": "proj-sw-011",
+      "id": "gh-final-rips-2025",
+      "repo_name": "FINAL_RIPS_2025",
       "category": "software",
-      "sub_category": "Frontend Architecture & Reactive Systems",
-      "title": "Decoupled Data-Driven Professional Suite",
-      "tagline": "Decoupled, reactive professional portfolio suite powered by a unified JSON Single Source of Truth",
-      "summary_executive": "Modular, enterprise-grade web suite structured to synchronize professional profiles, certifications, and project repositories in real time from a centralized JSON data core without heavyweight framework dependencies.",
-      "description": "Frontend solution built with extreme modularity, web accessibility (WCAG 2.1 AA), and peak performance in mind. Features multiple independent visual experiences (Windows 97 Desktop Portfolio, Gothic Cathedral Architecture, and Tron Grid) that reactively hydrate from the `/data/` SSOT core. Equipped with offline protocol support (`file:///`), headless PDF print stylesheets, and fluid typography.",
-      "highlights": [
-        "100% data decoupling: modifying any JSON file updates every portfolio theme and print target instantly.",
-        "Perfect Lighthouse benchmark score (100/100 in Performance, Accessibility, Best Practices, and SEO).",
-        "Responsive design with an interactive Windows 97 desktop simulator and multi-target PDF compiler."
+      "sub_category": "Data Engineering & Health (Historical)",
+      "domain_tags": [
+        "backend",
+        "fullstack"
       ],
-      "architecture_details": "Vanilla JavaScript ES6+, semantic CSS custom properties, and full modern browser compatibility.",
-      "tech_stack": ["JavaScript ES6+", "Semantic HTML5", "Modern CSS (Variables & Grid)", "Data-Driven Architecture", "Python (Bundle Builder)"],
-      "metrics": "Lighthouse: 100/100 • Zero External Dependencies • Instant Cascading Synchronization",
-      "image_svg_badge": "<svg viewBox='0 0 400 160' class='project-preview-svg'><rect width='400' height='160' fill='#090d14' rx='8'/><circle cx='80' cy='80' r='35' fill='none' stroke='#38bdf8' stroke-width='2'/><circle cx='320' cy='80' r='35' fill='none' stroke='#10b981' stroke-width='2'/><rect x='160' y='55' width='80' height='50' rx='4' fill='#1e293b' stroke='#d4af37' stroke-width='1.5'/><path d='M115 80 L 160 80' stroke='#38bdf8' stroke-width='2'/><path d='M240 80 L 285 80' stroke='#10b981' stroke-width='2'/><text x='175' y='85' fill='#f3e5ab' font-family='monospace' font-size='10' font-weight='bold'>DATA CORE</text><text x='55' y='85' fill='#38bdf8' font-family='sans-serif' font-size='9'>GOTHIC</text><text x='305' y='85' fill='#34d399' font-family='sans-serif' font-size='9'>WIN97</text><text x='35' y='25' fill='#94a3b8' font-family='monospace' font-size='10'>REACTIVE CASCADE // SINGLE TRUTH ARCHITECTURE</text></svg>",
+      "origin": "pro",
+      "status": "archived",
+      "title": "FINAL RIPS 2025 — Annual Closing Version",
+      "tagline": "Consolidated version 2025 of the health billing validation engine RIPS",
+      "summary_executive": "Consolidated version 2025 of the health billing validation engine RIPS",
+      "description": "Consolidated version 2025 of the health billing validation engine RIPS",
+      "highlights": [
+        "Private HTML repository with archived status.",
+        "Technical focus on Data Engineering & Health (Historical)."
+      ],
+      "architecture_details": "Main stack: HTML, RIPS (Health).",
+      "tech_stack": [
+        "HTML",
+        "RIPS (Healthcare)"
+      ],
+      "languages": [
+        {
+          "name": "HTML",
+          "pct": 43.8
+        },
+        {
+          "name": "TypeScript",
+          "pct": 34.7
+        },
+        {
+          "name": "Python",
+          "pct": 20.9
+        }
+      ],
+      "primary_language": "HTML",
+      "metrics": "Private • Archived • HTML",
+      "is_private": true,
+      "visibility": "private",
+      "access_note": "Private and confidential repository. Technical demonstration and access available upon professional request.",
       "links": {
-        "github": "https://github.com/EduardCY",
-        "demo": "https://github.com/EduardCY",
-        "docs": "https://github.com/EduardCY#readme"
+        "github": "https://github.com/EduardCY/FINAL_RIPS_2025",
+        "contact": "mailto:eduardcriolloyule2004@gmail.com?subject=Technical%20Demo%20Request%20-%20FINAL_RIPS_2025"
       },
-      "date": "2026",
-      "featured": true
+      "topics": [
+        "disciplina-02-saas-pro",
+        "estado-archivado",
+        "origen-pro",
+        "stack-rips"
+      ],
+      "pushed_at": "2025-11-11T22:27:40Z",
+      "date": "2025",
+      "featured": false,
+      "source": "github",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='FINAL RIPS 2025 — Versión de Cierre Anual'><defs><linearGradient id='g-gh-final-rips-2025' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#0a101d'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-gh-final-rips-2025)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#38bdf8' font-family='monospace' font-size='9.5' font-weight='bold'>FINAL_RIPS_2025</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#451a03' stroke='#f59e0b' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='8.5' font-weight='bold'>PRIVATE</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#38bdf8' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>FRONTEND</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>HTML</text><line x1='138' y1='76' x2='148' y2='76' stroke='#38bdf8' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#38bdf8'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#818cf8' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>BACKEND</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>RIPS (Salud)</text><line x1='268' y1='76' x2='278' y2='76' stroke='#818cf8' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#818cf8'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>STORAGE</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Database</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='165.7' height='5' fill='#e34c26'/><rect x='187.7' y='122' width='131.3' height='5' fill='#3178C6'/><rect x='318.9' y='122' width='79.1' height='5' fill='#3572A5'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>HTML 44% • TypeScript 35% • Python 21%</text><text x='398' y='140' text-anchor='end' fill='#38bdf8' font-family='monospace' font-size='8'>ARCHIVED • 2025</text></svg>"
+    },
+    {
+      "id": "gh-rips-new-2025",
+      "repo_name": "RIPS_new_2025",
+      "category": "software",
+      "sub_category": "Data Engineering & Health (Historical)",
+      "domain_tags": [
+        "backend"
+      ],
+      "origin": "pro",
+      "status": "archived",
+      "title": "RIPS New 2025 — Initial Prototype",
+      "tagline": "Initial architecture for ingesting and validating medical records RIPS",
+      "summary_executive": "Initial architecture for ingesting and validating medical records RIPS",
+      "description": "Initial architecture for ingesting and validating medical records RIPS",
+      "highlights": [
+        "Private repository at RIPS (Health) with archived status.",
+        "Technical focus on Data Engineering & Health (Historical)."
+      ],
+      "architecture_details": "Main stack: RIPS (Health).",
+      "tech_stack": [
+        "RIPS (Healthcare)"
+      ],
+      "languages": [],
+      "primary_language": "N/A",
+      "metrics": "Private • Archived • RIPS (Health)",
+      "is_private": true,
+      "visibility": "private",
+      "access_note": "Private and confidential repository. Technical demonstration and access available upon professional request.",
+      "links": {
+        "github": "https://github.com/EduardCY/RIPS_new_2025",
+        "contact": "mailto:eduardcriolloyule2004@gmail.com?subject=Technical%20Demo%20Request%20-%20RIPS_new_2025"
+      },
+      "topics": [
+        "disciplina-02-saas-pro",
+        "estado-archivado",
+        "origen-pro",
+        "stack-rips"
+      ],
+      "pushed_at": "2025-09-04T07:55:52Z",
+      "date": "2025",
+      "featured": false,
+      "source": "github",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='RIPS New 2025 — Prototipo Inicial'><defs><linearGradient id='g-gh-rips-new-2025' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#0a101d'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-gh-rips-new-2025)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#38bdf8' font-family='monospace' font-size='9.5' font-weight='bold'>RIPS_NEW_2025</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#451a03' stroke='#f59e0b' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#f59e0b' font-family='monospace' font-size='8.5' font-weight='bold'>PRIVATE</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#38bdf8' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>FRONTEND</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>RIPS (Salud)</text><line x1='138' y1='76' x2='148' y2='76' stroke='#38bdf8' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#38bdf8'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#818cf8' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>BACKEND</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>N/A</text><line x1='268' y1='76' x2='278' y2='76' stroke='#818cf8' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#818cf8'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#f59e0b' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>STORAGE</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Database</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22.0' y='122' width='376.0' height='5' fill='#38bdf8'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>N/A 100%</text><text x='398' y='140' text-anchor='end' fill='#38bdf8' font-family='monospace' font-size='8'>ARCHIVED • 2025</text></svg>"
     },
     {
       "id": "proj-cr-001",
@@ -294,16 +1772,23 @@
         "Visual style guide and harmonious color palettes engineered for narrative continuity."
       ],
       "architecture_details": "Two-dimensional model sheets, 3-point conical perspective studies, and digital volumetric lighting.",
-      "tech_stack": ["Clip Studio Paint", "Adobe Photoshop", "AutoCAD", "Wacom Display Pen", "Color Theory"],
+      "tech_stack": [
+        "Clip Studio Paint",
+        "Adobe Photoshop",
+        "AutoCAD",
+        "Wacom Display Pen",
+        "Color Theory"
+      ],
       "metrics": "Collection of 18 High-Resolution Artworks • Institutional Recognition",
-      "image_svg_badge": "<svg viewBox='0 0 400 160' class='project-preview-svg'><rect width='400' height='160' fill='#0e0c12' rx='8'/><path d='M30 140 L 100 40 L 160 140 L 220 50 L 300 140 L 380 70' fill='none' stroke='#e11d48' stroke-width='2'/><circle cx='100' cy='40' r='4' fill='#fda4af'/><circle cx='220' cy='50' r='4' fill='#fda4af'/><circle cx='380' cy='70' r='4' fill='#fda4af'/><text x='30' y='30' fill='#fda4af' font-family='serif' font-size='12' font-weight='bold'>AETHELGARD // CONCEPT ART & PERSPECTIVE</text><text x='30' y='145' fill='#94a3b8' font-family='sans-serif' font-size='10'>Technical Drawing Precision • Digital Illustration Series</text></svg>",
       "links": {
         "artstation": "https://artstation.com/eduardyule",
         "behance": "https://behance.net/eduardcriollo",
         "github": "https://github.com/EduardCY"
       },
-      "date": "2024 – 2025",
-      "featured": true
+      "date": "2024 - 2025",
+      "featured": true,
+      "source": "manual",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='Chronicles of Aethelgard: Concept Art &amp; Worldbuilding'><defs><linearGradient id='g-proj-cr-001' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#090f1a'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-proj-cr-001)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#60a5fa' font-family='monospace' font-size='9.5' font-weight='bold'>CHRONICLES OF AETHELGARD CO…</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#052e16' stroke='#10b981' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='8.5' font-weight='bold'>PUBLIC</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#60a5fa' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>FRONTEND</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Clip Studio Pai…</text><line x1='138' y1='76' x2='148' y2='76' stroke='#60a5fa' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#60a5fa'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#14b8a6' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>BACKEND</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Adobe Photoshop</text><line x1='268' y1='76' x2='278' y2='76' stroke='#14b8a6' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#14b8a6'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#10b981' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>STORAGE</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>AutoCAD</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22' y='122' width='376' height='5' fill='#60a5fa' opacity='0.5'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>Clip Studio Paint • Adobe Photoshop • Aut…</text><text x='398' y='140' text-anchor='end' fill='#60a5fa' font-family='monospace' font-size='8'>ACTIVE • 2024 - 2025</text></svg>"
     },
     {
       "id": "proj-cr-002",
@@ -319,16 +1804,23 @@
         "Sound design and foley synchronization delivered at 60 FPS in crisp 4K resolution."
       ],
       "architecture_details": "Sub-d modeling, inverse kinematics with mechanical constraints in Blender, and post-compositing in After Effects.",
-      "tech_stack": ["Blender 3D", "Adobe After Effects", "Adobe Premiere Pro", "Cycles Render Engine", "Audacity"],
+      "tech_stack": [
+        "Blender 3D",
+        "Adobe After Effects",
+        "Adobe Premiere Pro",
+        "Cycles Render Engine",
+        "Audacity"
+      ],
       "metrics": "60 FPS Animation • >40 Moving Mechanical Components • 4K Rendered",
-      "image_svg_badge": "<svg viewBox='0 0 400 160' class='project-preview-svg'><rect width='400' height='160' fill='#070b10' rx='8'/><rect x='40' y='40' width='80' height='80' rx='4' fill='none' stroke='#00ff66' stroke-width='1.5'/><circle cx='80' cy='80' r='25' fill='none' stroke='#00f3ff' stroke-width='1.5'/><path d='M140 80 L 370 80' stroke='#00ff66' stroke-width='1' stroke-dasharray='4 4'/><circle cx='180' cy='80' r='6' fill='#00ff66'/><circle cx='260' cy='80' r='6' fill='#00f3ff'/><circle cx='340' cy='80' r='6' fill='#00ff66'/><text x='40' y='25' fill='#00ff66' font-family='monospace' font-size='10'>BLENDER 3D // KINEMATICS RIGGING</text><text x='140' y='110' fill='#94a3b8' font-family='sans-serif' font-size='10'>60 FPS 4K Reel • Mechanical Constraints • PBR Cycles</text></svg>",
       "links": {
         "artstation": "https://artstation.com/eduardyule",
         "behance": "https://behance.net/eduardcriollo",
         "github": "https://github.com/EduardCY"
       },
       "date": "2025",
-      "featured": true
+      "featured": true,
+      "source": "manual",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='Cyber-Genesis: 3D Mech Animation Reel'><defs><linearGradient id='g-proj-cr-002' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#090f1a'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-proj-cr-002)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#60a5fa' font-family='monospace' font-size='9.5' font-weight='bold'>CYBER-GENESIS 3D MECH ANIMA…</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#052e16' stroke='#10b981' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='8.5' font-weight='bold'>PUBLIC</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#60a5fa' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>FRONTEND</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Blender 3D</text><line x1='138' y1='76' x2='148' y2='76' stroke='#60a5fa' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#60a5fa'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#14b8a6' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>BACKEND</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Adobe After Eff…</text><line x1='268' y1='76' x2='278' y2='76' stroke='#14b8a6' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#14b8a6'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#10b981' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>STORAGE</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Adobe Premiere…</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22' y='122' width='376' height='5' fill='#60a5fa' opacity='0.5'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>Blender 3D • Adobe After Effects • Adobe…</text><text x='398' y='140' text-anchor='end' fill='#60a5fa' font-family='monospace' font-size='8'>ACTIVE • 2025</text></svg>"
     },
     {
       "id": "proj-cr-003",
@@ -344,16 +1836,23 @@
         "Structuring of bilingual production-ready screenplays (Spanish / English C1)."
       ],
       "architecture_details": "Three-act narrative structure, character dossiers, and standard industry technical screenwriting format.",
-      "tech_stack": ["Scrivener", "Celtx", "Notion", "LaTeX", "Cinematic Screenwriting"],
+      "tech_stack": [
+        "Scrivener",
+        "Celtx",
+        "Notion",
+        "LaTeX",
+        "Screenwriting"
+      ],
       "metrics": "Anthology of 5 Complete Stories • First Prize in Youth Short Fiction Contest",
-      "image_svg_badge": "<svg viewBox='0 0 400 160' class='project-preview-svg'><rect width='400' height='160' fill='#100d12' rx='8'/><path d='M50 40 L 50 120 L 150 120 L 150 40 Z' fill='none' stroke='#f59e0b' stroke-width='1.5'/><line x1='65' y1='60' x2='135' y2='60' stroke='#f59e0b' stroke-width='1'/><line x1='65' y1='80' x2='135' y2='80' stroke='#f59e0b' stroke-width='1'/><line x1='65' y1='100' x2='110' y2='100' stroke='#f59e0b' stroke-width='1'/><text x='180' y='65' fill='#f3e5ab' font-family='serif' font-size='14' font-weight='bold'>LITERARY AWARDS</text><text x='180' y='85' fill='#f59e0b' font-family='sans-serif' font-size='10'>First Prize Short Story Contest</text><text x='180' y='105' fill='#94a3b8' font-family='sans-serif' font-size='10'>5 Stories • Animation Screenplays</text></svg>",
       "links": {
         "behance": "https://behance.net/eduardcriollo",
         "artstation": "https://artstation.com/eduardyule",
         "github": "https://github.com/EduardCY"
       },
-      "date": "2020 – 2024",
-      "featured": true
+      "date": "2020 - 2024",
+      "featured": true,
+      "source": "manual",
+      "image_svg_badge": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 150' class='project-preview-svg' role='img' aria-label='El Eco de los Engranajes (Cuentos de Ficción Especulativa)'><defs><linearGradient id='g-proj-cr-003' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#090f1a'/><stop offset='100%' stop-color='#0f172a'/></linearGradient></defs><rect width='420' height='150' rx='8' fill='url(#g-proj-cr-003)'/><rect x='1' y='1' width='418' height='148' rx='7' fill='none' stroke='#1e293b' stroke-width='1'/><text x='22' y='26' fill='#60a5fa' font-family='monospace' font-size='9.5' font-weight='bold'>EL ECO DE LOS ENGRANAJES CU…</text><rect x='324' y='13' width='74' height='18' rx='9' fill='#052e16' stroke='#10b981' stroke-width='1'/><text x='361' y='25' text-anchor='middle' fill='#10b981' font-family='monospace' font-size='8.5' font-weight='bold'>PUBLIC</text><line x1='22' y1='36' x2='398' y2='36' stroke='#1e293b' stroke-width='1'/><rect x='22' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#60a5fa' stroke-width='1.5'/><text x='80.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>FRONTEND</text><text x='80.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Scrivener</text><line x1='138' y1='76' x2='148' y2='76' stroke='#60a5fa' stroke-width='1.6'/><polygon points='152,76 147,72.5 147,79.5' fill='#60a5fa'/><rect x='152' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#14b8a6' stroke-width='1.5'/><text x='210.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>BACKEND</text><text x='210.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Celtx</text><line x1='268' y1='76' x2='278' y2='76' stroke='#14b8a6' stroke-width='1.6'/><polygon points='282,76 277,72.5 277,79.5' fill='#14b8a6'/><rect x='282' y='48' width='116' height='56' rx='6' fill='#111827' stroke='#10b981' stroke-width='1.5'/><text x='340.0' y='72' text-anchor='middle' fill='#f8fafc' font-family='monospace' font-size='9.5' font-weight='bold'>STORAGE</text><text x='340.0' y='89' text-anchor='middle' fill='#94a3b8' font-family='sans-serif' font-size='8.5'>Notion</text><rect x='22' y='122' width='376' height='5' rx='2.5' fill='#1e293b'/><rect x='22' y='122' width='376' height='5' fill='#60a5fa' opacity='0.5'/><text x='22' y='140' fill='#94a3b8' font-family='monospace' font-size='8'>Scrivener • Celtx • Notion</text><text x='398' y='140' text-anchor='end' fill='#60a5fa' font-family='monospace' font-size='8'>ACTIVE • 2020 - 2024</text></svg>"
     }
   ]
 }

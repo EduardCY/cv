@@ -1,0 +1,564 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "_comment": "Configuración híbrida de proyectos para tools/sync_projects.py. Edita ignore_repos, featured_repos, repo_overrides o manual_projects y ejecuta python3 tools/sync_all.py.",
+  "github_user": "EduardCY",
+  "ignore_repos": [
+    "desktop-tutorial",
+    "Homeworks_git",
+    "curso-python-pip",
+    "https---github.com-LeonarDPeace-FINAL_RIPS_2025",
+    "Proyecto"
+  ],
+  "featured_repos": [
+    "app-win98-wellness-suite",
+    "uao-proyecto-grado-lora-dtn",
+    "pro-rips-pro-2026",
+    "ai-jarvis-asistente",
+    "m3-proyecto-final-databricks-ia",
+    "UAO-DevOps-Kubernetes-Terraform-Pipeline"
+  ],
+  "repo_overrides": {
+    "app-win98-wellness-suite": {
+      "title": "Win98 Wellness Suite — App Android & PWA de Salud",
+      "sub_category": "Android Nativo, Health Connect & PWA",
+      "domain_tags": ["mobile", "fullstack"],
+      "tagline": "Suite integral de calendario, fitness, sueño y gamificación LevelUp con Google Health Connect",
+      "summary_executive": "Suite privada multiplataforma (Android nativo + PWA) con estética retro Windows 98 que unifica calendario, seguimiento fitness, monitoreo de sueño y gamificación LevelUp integrando datos biométricos mediante Google Health Connect y Firebase.",
+      "description": "Aplicación desarrollada en Kotlin con Jetpack Compose, Room y sincronización Firebase, junto con una PWA complementaria. Integra sensores BLE GATT y Google Health Connect para consolidar métricas de frecuencia cardíaca, actividad física y descanso en una interfaz nostálgica pero reactiva.",
+      "highlights": [
+        "Integración nativa con Google Health Connect y arquitectura offline-first en Android (Room).",
+        "Diseño retro-funcional inspirado en Windows 98 con Jetpack Compose y módulos independientes.",
+        "Sincronización segura con Firebase y enfoque orientado a privacidad de datos de salud."
+      ],
+      "architecture_details": "Kotlin + Jetpack Compose + Room + Health Connect en Android; Firebase como backend sincronizado.",
+      "architecture_nodes": [
+        {"title": "COMPOSE UI", "sub": "Win98 Design"},
+        {"title": "CORE / ROOM", "sub": "Health Connect"},
+        {"title": "FIREBASE", "sub": "Auth & Sync"}
+      ],
+      "tech_stack": ["Kotlin", "Jetpack Compose", "Google Health Connect", "Room", "Firebase", "PWA"],
+      "metrics": "Android Nativo + PWA • Health Connect • Offline-First • Privado",
+      "date": "2026"
+    },
+    "uao-proyecto-grado-lora-dtn": {
+      "title": "Red Mesh LoRa con Triaje SLM Local & Cola DTN (Trabajo de Grado)",
+      "sub_category": "IoT, Redes LoRa/DTN & Edge AI",
+      "domain_tags": ["ai", "systems"],
+      "tagline": "Sistema resiliente de comunicaciones fuera de línea con triaje local mediante SLM y cola persistente DTN",
+      "summary_executive": "Trabajo de Grado en Ingeniería de Sistemas (UAO, licencia GPL-3.0). Arquitectura de red mesh LoRa tolerante a interrupciones (DTN) con triaje inteligente ejecutado localmente por modelos de lenguaje pequeños (SLM vía Ollama) para priorización de alertas críticas sin conectividad a internet.",
+      "description": "Diseñado para escenarios rurales o de emergencia sin cobertura celular. Combina nodos LoRa, almacenamiento y reenvío persistente (Store-and-Forward DTN) y clasificación local de mensajes con SLM en el borde, priorizando tráfico crítico con bajo consumo energético.",
+      "highlights": [
+        "Cola persistente DTN tolerante a particiones y caídas intermitentes de enlace RF.",
+        "Triaje local en el borde mediante Ollama/SLM sin depender de APIs en la nube.",
+        "Enfoque 100% FOSS y hardware accesible bajo licencia GPL-3.0."
+      ],
+      "architecture_details": "Python + Ollama (SLM local) + protocolo Store-and-Forward DTN sobre topología Mesh LoRa.",
+      "architecture_nodes": [
+        {"title": "LORA MESH", "sub": "RF Edge Nodes"},
+        {"title": "SLM TRIAJE", "sub": "Ollama Local"},
+        {"title": "DTN QUEUE", "sub": "Store & Forward"}
+      ],
+      "tech_stack": ["Python", "LoRa Mesh", "DTN Queue", "Ollama (SLM Local)", "Edge AI", "GPL-3.0"],
+      "metrics": "Trabajo de Grado UAO • Offline Mesh • Triaje Edge AI • GPL-3.0",
+      "date": "2026"
+    },
+    "pro-rips-pro-2026": {
+      "title": "RIPS Pro 2026 — Plataforma Modular Resolución 2275",
+      "sub_category": "Ingeniería de Datos, Salud & Microservicios",
+      "domain_tags": ["backend", "fullstack"],
+      "tagline": "Plataforma asíncrona de auditoría, migración y validación normativa RIPS 2275 de 2023",
+      "summary_executive": "Arquitectura moderna y asíncrona para la validación masiva, normalización y generación streaming de Registros Individuales de Prestación de Servicios de Salud (RIPS) conforme a la Resolución 2275 de 2023 del Ministerio de Salud de Colombia.",
+      "description": "Evolución modular de alto rendimiento construida sobre FastAPI, PostgreSQL y Redis. Emplea caché de catálogos normativos (CUPS, CIE-10) en Redis, staging masivo UNLOGGED COPY, promoción atómica y reportes de error estandarizados bajo RFC 7807.",
+      "highlights": [
+        "Validación normativa por lotes con streaming JSON sin bloqueo de memoria.",
+        "Caché de catálogos médicos en Redis y carga masiva optimizada sobre PostgreSQL.",
+        "Trazabilidad detallada y respuestas de error estandarizadas RFC 7807."
+      ],
+      "architecture_details": "FastAPI asíncrono + PostgreSQL (UNLOGGED COPY) + Redis Cache + workers de validación.",
+      "architecture_nodes": [
+        {"title": "INGESTA RIPS", "sub": "JSON / Batch"},
+        {"title": "FASTAPI CORE", "sub": "Redis Catalogs"},
+        {"title": "POSTGRESQL", "sub": "Atomic Copy"}
+      ],
+      "tech_stack": ["Python", "FastAPI", "PostgreSQL", "Redis", "RFC 7807", "Resolución 2275"],
+      "metrics": "MinSalud Res. 2275 • Streaming Async • Redis + PostgreSQL • Privado",
+      "date": "2026"
+    },
+    "ai-jarvis-asistente": {
+      "title": "Jarvis — Asistente Virtual Local-First & Orquestación IA",
+      "sub_category": "Inteligencia Artificial, Agentes & Automatización",
+      "domain_tags": ["ai", "backend"],
+      "tagline": "Asistente personal local-first con LLMs en Ollama, RAG y flujos automatizados con n8n",
+      "summary_executive": "Ecosistema local-first de asistencia virtual y automatización inteligente. Integra inferencia de LLMs/SLMs locales con Ollama, recuperación aumentada por generación (RAG), bots interactivos y orquestación de tareas con n8n manteniendo total soberanía sobre los datos.",
+      "description": "Arquitectura modular en Python orientada a ejecutarse en hardware doméstico. Conecta memoria vectorial/RAG, herramientas MCP, automatizaciones en n8n y pipelines de voz local para responder consultas y ejecutar flujos sin enviar información privada a servicios externos.",
+      "highlights": [
+        "Inferencia 100% local mediante Ollama priorizando privacidad y costo cero de API.",
+        "Orquestación visual de flujos, bots y webhooks mediante n8n.",
+        "Diseño extensible con módulos independientes para herramientas y memoria RAG."
+      ],
+      "architecture_details": "Python + Ollama (LLM local) + n8n Workflows + almacenamiento local RAG.",
+      "architecture_nodes": [
+        {"title": "BOTS / INPUT", "sub": "Text & Commands"},
+        {"title": "OLLAMA LLM", "sub": "Local Inference"},
+        {"title": "N8N / RAG", "sub": "Workflows & Mem"}
+      ],
+      "tech_stack": ["Python", "Ollama (Local LLM)", "n8n", "RAG", "Automatización", "Local-First"],
+      "metrics": "100% Local-First • Soberanía de Datos • Orquestación n8n • Privado",
+      "date": "2026"
+    },
+    "m3-proyecto-final-databricks-ia": {
+      "title": "NeuroScan AI — Clasificador de Tumores Cerebrales (Databricks & IA)",
+      "sub_category": "Ciencia de Datos, Deep Learning & Lakehouse",
+      "domain_tags": ["ai", "backend"],
+      "tagline": "Clasificador resiliente de tumores cerebrales por resonancia magnética con Databricks e IA aplicada",
+      "summary_executive": "Proyecto final de IA aplicada y Big Data construido sobre Databricks. Implementa un pipeline reproducible de preprocesamiento, entrenamiento y evaluación resiliente para clasificación de tumores cerebrales en imágenes de resonancia magnética (MRI).",
+      "description": "Combina notebooks reproducibles en Jupyter/Databricks con prácticas de ciencia de datos aplicadas a salud, gestión de experimentos, validación cruzada y visualización de métricas de clasificación orientadas a soporte diagnóstico.",
+      "highlights": [
+        "Pipeline end-to-end sobre Databricks Lakehouse para procesamiento de imágenes MRI.",
+        "Evaluación rigurosa de métricas de sensibilidad, precisión y resiliencia ante ruido.",
+        "Repositorio público documentado con notebooks reproducibles."
+      ],
+      "architecture_details": "Databricks + Python + Jupyter Notebooks para ingestión MRI, entrenamiento y evaluación IA.",
+      "architecture_nodes": [
+        {"title": "MRI DATASET", "sub": "Preprocessing"},
+        {"title": "DATABRICKS", "sub": "AI Training"},
+        {"title": "CLASSIFIER", "sub": "Metrics & Eval"}
+      ],
+      "tech_stack": ["Python", "Databricks", "Jupyter Notebook", "Machine Learning", "Computer Vision", "Health AI"],
+      "metrics": "Databricks Lakehouse • MRI Classification • Open Source",
+      "date": "2026"
+    },
+    "saas-kautivos-interactive-catalogue": {
+      "title": "Kautivos Jeans — Catálogo Interactivo SaaS",
+      "sub_category": "SaaS Web, E-commerce & Serverless",
+      "domain_tags": ["fullstack", "backend"],
+      "tagline": "Catálogo interactivo comercial con React, Tailwind CSS y Firebase",
+      "summary_executive": "Plataforma web comercial SaaS para exhibición interactiva de inventario y colecciones de Kautivos Jeans. Optimizada para conversión móvil, filtrado instantáneo y administración ágil sobre Firebase.",
+      "description": "Frontend moderno desarrollado con React y Tailwind CSS conectado a Firebase para gestión de catálogo en tiempo real, carga veloz de colecciones y experiencia de navegación fluida en escritorio y móvil.",
+      "highlights": [
+        "Interfaz responsive optimizada para navegación móvil y filtrado rápido de prendas.",
+        "Persistencia y sincronización serverless en tiempo real mediante Firebase.",
+        "Arquitectura modular reutilizable para catálogos comerciales."
+      ],
+      "architecture_details": "React + Tailwind CSS en frontend; Firebase (Auth/Firestore/Hosting) en backend serverless.",
+      "architecture_nodes": [
+        {"title": "REACT UI", "sub": "Tailwind CSS"},
+        {"title": "CATALOG CORE", "sub": "Filters & State"},
+        {"title": "FIREBASE", "sub": "Realtime Cloud"}
+      ],
+      "tech_stack": ["React", "Tailwind CSS", "Firebase", "HTML5 / CSS3", "SaaS"],
+      "metrics": "Serverless SaaS • Mobile-First • Sincronización Realtime",
+      "date": "2026"
+    },
+    "app-ciudad-atlas-pc": {
+      "title": "Ciudad Atlas PC — Visualizador 3D de Almacenamiento Local",
+      "sub_category": "Visualización 3D & Herramientas de Sistema",
+      "domain_tags": ["fullstack", "systems", "creative"],
+      "tagline": "Explorador espacial 3D interactivo del uso de disco local con Python y Three.js",
+      "summary_executive": "Aplicación interactiva que transforma la estructura de carpetas y pesos de un disco local en una ciudad 3D navegable. Combina indexación rápida en Python con renderizado WebGL en Three.js para diagnosticar consumo de espacio de forma intuitiva.",
+      "description": "Escanea volúmenes locales en Python, serializa métricas jerárquicas y proyecta bloques proporcionales en un entorno urbano 3D interactivo con navegación orbital, filtrado y detección visual de archivos pesados.",
+      "highlights": [
+        "Representación urbana 3D proporcional al tamaño real de archivos y directorios.",
+        "Backend ligero en Python desacoplado de la escena WebGL en Three.js.",
+        "Herramienta práctica para auditoría rápida de almacenamiento local."
+      ],
+      "architecture_details": "Python (escaneo de sistema de archivos) + Three.js / WebGL en navegador.",
+      "architecture_nodes": [
+        {"title": "FS SCANNER", "sub": "Python Index"},
+        {"title": "JSON TREE", "sub": "Size Hierarchy"},
+        {"title": "THREE.JS 3D", "sub": "City Viewport"}
+      ],
+      "tech_stack": ["Python", "Three.js", "WebGL", "HTML5 / CSS3", "Data Visualization"],
+      "metrics": "Render 3D WebGL • Auditoría Local • Python + Three.js",
+      "date": "2026"
+    },
+    "art-braille-generator": {
+      "title": "Art Braille Generator — Conversor Batch de Imágenes a Braille",
+      "sub_category": "Herramientas Creativas & Procesamiento de Imágenes",
+      "domain_tags": ["creative", "backend"],
+      "tagline": "Generador por lotes de arte ASCII/Braille de alta densidad a partir de imágenes en Python",
+      "summary_executive": "Utilidad Open Source en Python para convertir colecciones de imágenes en arte de caracteres Unicode Braille de alta resolución mediante muestreo matricial y umbralización configurable.",
+      "description": "Procesa directorios completos por lotes transformando matrices de píxeles en glifos Braille (2×4 puntos por carácter), útil para terminales, arte generativo y documentación estilizada.",
+      "highlights": [
+        "Procesamiento por lotes con parámetros ajustables de resolución y contraste.",
+        "Mapeo determinista de matrices 2×4 píxeles a bloques Unicode Braille.",
+        "Código público liviano y fácil de integrar en flujos CLI."
+      ],
+      "architecture_details": "Python CLI con procesamiento matricial de imágenes y salida Unicode UTF-8.",
+      "tech_stack": ["Python", "Image Processing", "Unicode Braille", "CLI", "Open Source"],
+      "metrics": "Batch Processing • Unicode 2×4 Matrix • Open Source",
+      "date": "2026"
+    },
+    "app-visor-local-comics": {
+      "title": "Visor Local de Cómics — Lector Web Node.js",
+      "sub_category": "Herramientas Creativas & Web Local",
+      "domain_tags": ["creative", "fullstack"],
+      "tagline": "Visor web local de cómics y lectura secuencial servido con Node.js",
+      "summary_executive": "Aplicación web local ligera en Node.js diseñada para navegar, indexar y leer bibliotecas locales de cómics y novelas gráficas desde el navegador sin depender de la nube.",
+      "description": "Servidor local minimalista que expone colecciones en disco con carga secuencial optimizada, navegación por teclado y lectura cómoda en pantalla completa.",
+      "highlights": [
+        "Ejecución 100% local sin subida de archivos a terceros.",
+        "Navegación fluida orientada a lectura de páginas en alta resolución.",
+        "Interfaz limpia y minimalista en HTML/CSS/Node.js."
+      ],
+      "architecture_details": "Servidor HTTP local en Node.js con visor web ligero en HTML5.",
+      "tech_stack": ["Node.js", "HTML5 / CSS3", "JavaScript", "Local-First"],
+      "metrics": "Lectura Local • Zero Cloud Upload • Archivado",
+      "date": "2026"
+    },
+    "nexo-rescate-alimentos": {
+      "title": "Nexo — Plataforma de Rescate y Redistribución de Alimentos",
+      "sub_category": "PWA Serverless & Impacto Social",
+      "domain_tags": ["fullstack", "backend"],
+      "tagline": "PWA serverless para conexión en tiempo real entre donantes y comedores comunitarios",
+      "summary_executive": "Solución tecnológica de impacto social orientada a mitigar el desperdicio de alimentos perecederos en Cali. Conecta restaurantes y comerciantes donantes con comedores comunitarios, asegurando control de cadena de frío y optimización de rutas para voluntarios.",
+      "description": "Progressive Web App (PWA) serverless en TypeScript optimizada para dispositivos móviles de gama baja y media. Categoriza requerimientos de refrigeración, evita duplicidad de traslados y genera reportes auditables de impacto social.",
+      "highlights": [
+        "Validación automatizada de cadena de frío y asignación condicionada a refrigeración verificada.",
+        "Coordinación de voluntarios y rutas logísticas sin duplicidad de recolección.",
+        "Reportes instantáneos de kilos rescatados y beneficiarios atendidos."
+      ],
+      "architecture_details": "PWA Serverless con TypeScript, módulos desacoplados y sincronización reactiva.",
+      "architecture_nodes": [
+        {"title": "DONANTE", "sub": "Cold Chain Tag"},
+        {"title": "LOGÍSTICA", "sub": "Route Dispatch"},
+        {"title": "COMEDOR", "sub": "Impact Audit"}
+      ],
+      "tech_stack": ["TypeScript", "Next.js / React", "PWA Serverless", "Tailwind CSS", "Node.js"],
+      "metrics": "Open Source • Impacto Social • Cadena de Frío • Reportes",
+      "date": "2026"
+    },
+    "UAO-Software2-ServiCiudad-CanaryDeploy": {
+      "title": "SERVICIUDAD Cali — Sistema Empresarial con Despliegues Canarios",
+      "sub_category": "Arquitectura Empresarial & DevOps",
+      "domain_tags": ["backend", "devops"],
+      "tagline": "Sistema de gestión ciudadana con Spring Boot 3, PostgreSQL, Docker y proxy canario NGINX",
+      "summary_executive": "Sistema corporativo para gestión de trámites y servicios públicos en Cali. Implementa backend en Spring Boot 3 con PostgreSQL, contenedorización en Docker y despliegue canario ponderado (90/10) vía NGINX para actualizaciones Zero-Downtime.",
+      "description": "Plataforma empresarial de tres capas (Controller-Service-Repository) con persistencia transaccional ACID sobre PostgreSQL y enrutamiento ponderado en NGINX entre producción estable v1.0 y versión canaria v2.0.",
+      "highlights": [
+        "Estrategia Canary Deployment ponderada (90/10) con NGINX para actualizaciones Zero-Downtime.",
+        "Persistencia transaccional ACID mediante Spring Data JPA y PostgreSQL.",
+        "Orquestación integral de servicios con Docker Compose."
+      ],
+      "architecture_details": "Spring Boot 3 (Java 17+), PostgreSQL, Docker Compose y NGINX Reverse Proxy.",
+      "architecture_nodes": [
+        {"title": "NGINX PROXY", "sub": "90% / 10% Split"},
+        {"title": "SPRING BOOT 3", "sub": "REST & ACID"},
+        {"title": "POSTGRESQL", "sub": "Docker Volume"}
+      ],
+      "tech_stack": ["Java 17+", "Spring Boot 3", "PostgreSQL", "Docker Compose", "NGINX Canary", "DevOps"],
+      "metrics": "Canary 90/10 • Zero Downtime • ACID • Docker",
+      "date": "2026"
+    },
+    "UAO-DevOps-Kubernetes-Terraform-Pipeline": {
+      "title": "Infraestructura Cloud, Kubernetes & DevSecOps con OWASP ZAP",
+      "sub_category": "Infraestructura Cloud, IaC & DevSecOps",
+      "domain_tags": ["devops", "systems"],
+      "tagline": "Aprovisionamiento IaC con Terraform, orquestación Kubernetes, observabilidad y escaneo DAST",
+      "summary_executive": "Plataforma integral de Infraestructura como Código (IaC) y DevSecOps. Automatiza redes y clústeres Kubernetes con Terraform, despliega telemetría con Prometheus/Grafana e integra escaneo dinámico de vulnerabilidades con OWASP ZAP.",
+      "description": "Define módulos declarativos en Terraform (HCL), despliega microservicios en Kubernetes con NGINX Ingress, monitorea métricas operativas en tiempo real con Prometheus y Grafana y ejecuta auditorías DAST automatizadas con OWASP ZAP.",
+      "highlights": [
+        "Aprovisionamiento declarativo e idempotente de infraestructura con Terraform (HCL).",
+        "Orquestación Kubernetes con balanceo Ingress NGINX y escalado.",
+        "Observabilidad con Prometheus/Grafana y auditoría DAST con OWASP ZAP."
+      ],
+      "architecture_details": "Terraform (IaC) + Kubernetes (k8s) + Prometheus/Grafana + OWASP ZAP.",
+      "architecture_nodes": [
+        {"title": "TERRAFORM", "sub": "IaC / HCL"},
+        {"title": "K8S CLUSTER", "sub": "Ingress & Pods"},
+        {"title": "OBSERV. & SEC", "sub": "Prom / OWASP"}
+      ],
+      "tech_stack": ["Kubernetes (k8s)", "Terraform (IaC)", "Prometheus", "Grafana", "OWASP ZAP", "Docker"],
+      "metrics": "IaC Declarativo • Telemetría • DAST OWASP • k8s",
+      "date": "2026"
+    },
+    "UAO-DevOps-Pipeline-CI-CD": {
+      "title": "Pipeline DevOps Integral CI/CD con Herramientas Libres",
+      "sub_category": "Automatización CI/CD & Cloud Delivery",
+      "domain_tags": ["devops", "fullstack"],
+      "tagline": "Integración y entrega continua con GitHub Actions, Docker, Node.js y Render",
+      "summary_executive": "Flujo CI/CD implementado con herramientas Open Source y capas gratuitas de nube. Automatiza linters, pruebas unitarias, imágenes Docker multi-stage y despliegues continuos en Staging y Producción.",
+      "description": "Pipeline multietapa en GitHub Actions que ejecuta ESLint/Prettier, pruebas con Jest/Vitest, build reproducible en Docker y publicación automatizada con gestión segura de secretos.",
+      "highlights": [
+        "Automatización end-to-end desde commit hasta despliegue verificado.",
+        "Dockerfiles multi-etapa para imágenes ligeras y seguras.",
+        "Separación de secretos por entorno con GitHub Secrets."
+      ],
+      "architecture_details": "GitHub Actions + Docker Registry + Render.com con suites automatizadas.",
+      "architecture_nodes": [
+        {"title": "LINT & TEST", "sub": "ESLint / Jest"},
+        {"title": "DOCKER BUILD", "sub": "Multi-Stage"},
+        {"title": "DEPLOY", "sub": "Render Cloud"}
+      ],
+      "tech_stack": ["GitHub Actions", "Docker", "Node.js", "Jest / Vitest", "ESLint", "CI/CD"],
+      "metrics": "CI/CD Automatizado • Zero-Touch Deploy • Open Source",
+      "date": "2026"
+    },
+    "UAO-EDA2-Red-Empresarial-Grafos": {
+      "title": "Red Empresarial mediante Grafos & Optimización de Rutas",
+      "sub_category": "Algoritmos de Grafos & Estructuras Avanzadas",
+      "domain_tags": ["systems", "fullstack"],
+      "tagline": "Modelado de topologías de red y optimización de rutas mínimas (Dijkstra, Prim, Kruskal)",
+      "summary_executive": "Herramienta analítica interactiva para modelar redes corporativas como grafos ponderados G=(V,E), calculando rutas de mínima latencia y árboles de recubrimiento mínimo (MST).",
+      "description": "Desarrollada en React 19 y Vite con implementaciones eficientes de Dijkstra (O(E log V)), Prim y Kruskal, visualización dinámica de topologías y validación continua con GitHub Actions.",
+      "highlights": [
+        "Dijkstra con cola de prioridad para cálculo óptimo O(E log V).",
+        "Cálculo interactivo de árboles MST (Prim/Kruskal) para reducir costos troncales.",
+        "Interfaz reactiva en React 19 + Tailwind CSS 4 con CI."
+      ],
+      "architecture_details": "React 19 + Vite + algoritmos puros de grafos desacoplados.",
+      "tech_stack": ["React 19", "JavaScript", "Tailwind CSS", "Vite", "Grafos / Dijkstra", "GitHub Actions"],
+      "metrics": "Complejidad O(E log V) • Topología Dinámica • MST",
+      "date": "2026"
+    },
+    "UAO-EDA2-Gestion-Bibliotecaria-EDL": {
+      "title": "Gestión Bibliotecaria sobre Estructuras de Datos Lineales (EDL)",
+      "sub_category": "Estructuras de Datos Lineales & Memoria",
+      "domain_tags": ["systems", "fullstack"],
+      "tagline": "Simulación bibliotecaria con Listas Dobles, Pilas LIFO y Colas FIFO con Undo/Redo",
+      "summary_executive": "Sistema de préstamos, devoluciones y reservas fundamentado en Listas Doblemente Enlazadas, Colas FIFO de espera y Pilas transaccionales LIFO con soporte Undo/Redo.",
+      "description": "Modela gestión dinámica de memoria evitando arrays estáticos, preservando invariantes de enlace bidireccional e historial reversible de transacciones en React 19 y Vite.",
+      "highlights": [
+        "Inserciones/eliminaciones O(1) en listas doblemente enlazadas con referencia.",
+        "Soporte Undo/Redo nativo mediante pila transaccional LIFO.",
+        "Interfaz interactiva para inspección visual de nodos."
+      ],
+      "architecture_details": "Nodos enlazados dinámicos + colas/pilas + UI reactiva en React 19.",
+      "tech_stack": ["React 19", "JavaScript", "Vite", "Listas Dobles", "Pilas / Colas"],
+      "metrics": "Operaciones O(1) • Undo/Redo LIFO • React 19",
+      "date": "2026"
+    },
+    "UAO-SistemasOperativos-Kernel-Linux": {
+      "title": "Investigación de Syscalls & Compilación del Kernel Linux",
+      "sub_category": "Sistemas Operativos & Kernel Linux",
+      "domain_tags": ["systems"],
+      "tagline": "Llamadas al sistema en C (Ring 0), personalización de sys_call_table y arranque con GRUB",
+      "summary_executive": "Proyecto experimental sobre la arquitectura interna del Kernel Linux. Implementa nuevas System Calls en C en espacio de núcleo (Ring 0), actualiza sys_call_table y compila el kernel con arranque personalizado mediante GRUB.",
+      "description": "Estudia transiciones User Space (Ring 3) a Kernel Space (Ring 0), modificación de tablas de despacho, compilación modular del kernel y pruebas en entorno aislado.",
+      "highlights": [
+        "Registro y prueba de nuevas llamadas al sistema personalizadas en C.",
+        "Dominio práctico de interrupciones y cambio de contexto Ring 3 → Ring 0.",
+        "Compilación completa del código fuente del Kernel Linux e integración con GRUB."
+      ],
+      "architecture_details": "C (Kernel Space) + Linux Kernel Source + Assembly + GRUB.",
+      "architecture_nodes": [
+        {"title": "USER SPACE", "sub": "Ring 3 / glibc"},
+        {"title": "SYS_CALL_TABLE", "sub": "Trap / Dispatch"},
+        {"title": "KERNEL SPACE", "sub": "Ring 0 / C"}
+      ],
+      "tech_stack": ["C", "Linux Kernel", "Assembly", "GRUB", "Bash"],
+      "metrics": "Kernel Ring 0 • Custom Syscalls • GRUB Boot",
+      "date": "2026"
+    },
+    "UAO-SeguridadInformatica-Lab-Vagrant": {
+      "title": "Laboratorio de Pentesting, Hardening & Redes Seguras con Vagrant",
+      "sub_category": "Ciberseguridad & Infraestructura Virtualizada",
+      "domain_tags": ["systems", "devops"],
+      "tagline": "Entorno aislado reproducible con Vagrant, VirtualBox, IPTables y Fail2ban",
+      "summary_executive": "Laboratorio cliente-servidor virtualizado y reproducible mediante Vagrant y VirtualBox para auditoría de seguridad, segmentación Host-Only y hardening de servidores Linux con IPTables y Fail2ban.",
+      "description": "Aprovisiona máquinas virtuales aisladas en red privada (192.168.50.0/24) con políticas defensivas de firewall, protección contra fuerza bruta SSH y empaquetado en Custom Boxes.",
+      "highlights": [
+        "Aprovisionamiento declarativo multi-VM en red privada aislada.",
+        "Hardening Linux con IPTables, endurecimiento SSH y Fail2ban.",
+        "Empaquetado reproducible en Custom Boxes portables."
+      ],
+      "architecture_details": "Vagrantfile (Ruby) + VirtualBox + Ubuntu LTS + IPTables / Fail2ban.",
+      "tech_stack": ["Vagrant", "VirtualBox", "Linux", "IPTables", "Fail2ban", "Ciberseguridad"],
+      "metrics": "100% Aislado • Hardening Linux • Red Privada",
+      "date": "2026"
+    },
+    "UAO_SI_ProyectoFinal": {
+      "title": "Proyecto Final de Seguridad Informática (UAO)",
+      "sub_category": "Ciberseguridad & Análisis Web",
+      "domain_tags": ["systems", "fullstack"],
+      "tagline": "Implementación final de controles y demostración de seguridad informática académica",
+      "summary_executive": "Entrega final integradora del curso de Seguridad Informática (UAO), documentando análisis de vulnerabilidades, hardening y buenas prácticas defensivas en entornos web.",
+      "tech_stack": ["Ciberseguridad", "HTML5 / CSS3", "Hardening", "Auditoría Web"],
+      "date": "2026"
+    },
+    "cv": {
+      "title": "Suite Profesional Bilingüe — CV, Portafolio Win97 & Pipeline CI/CD",
+      "sub_category": "Arquitectura Frontend & Automatización SSOT",
+      "domain_tags": ["fullstack", "devops"],
+      "tagline": "Portal bilingüe desacoplado con sincronización GitHub API, SVGs vectoriales y PDFs < 5 MB",
+      "summary_executive": "Ecosistema web y documental Single Source of Truth que sincroniza automáticamente repositorios públicos y privados, traduce incrementalmente ES → EN, genera diagramas SVG vectoriales, ofrece un escritorio interactivo estilo Windows 97 y compila 6 PDFs optimizados (< 1.5 MB) vía GitHub Actions.",
+      "description": "Arquitectura sin frameworks pesados con soporte 100% offline (`file:///`) y GitHub Pages. Incluye motor de traducción incremental con caché por hash y glosario técnico protegido, optimización automatizada de imágenes/certificados y auditoría estricta PII (Habéas Data).",
+      "highlights": [
+        "Sincronización automática híbrida de repos públicos y privados desde GitHub API + overrides.",
+        "Traducción incremental ES → EN con caché por hash y cambio de idioma sincronizado en 4 vistas.",
+        "Generación automatizada de 3 variantes PDF (< 5 MB) en ES/EN con Brave/Chromium + Ghostscript."
+      ],
+      "architecture_details": "Vanilla JS ES6+ + Python Pipeline + Ghostscript + GitHub Actions CI/CD + GitHub Pages.",
+      "architecture_nodes": [
+        {"title": "GITHUB API", "sub": "Sync & Cache"},
+        {"title": "SSOT PIPELINE", "sub": "SVG + i18n EN"},
+        {"title": "WEB & 6 PDFs", "sub": "< 5 MB / Pages"}
+      ],
+      "tech_stack": ["JavaScript ES6+", "Python", "HTML5 / CSS3", "SVG Vectorial", "GitHub Actions", "Ghostscript"],
+      "metrics": "SSOT Bilingüe • PDFs < 1.5 MB • Auto-Sync CI/CD",
+      "demo_url": "https://eduardcy.github.io/cv/",
+      "date": "2026"
+    },
+    "UAO-EDA2-Arboles-Grafos-Organizacionales": {
+      "title": "Árboles y Grafos Organizacionales (EDA2)",
+      "sub_category": "Estructuras de Datos & Algoritmos",
+      "domain_tags": ["systems", "fullstack"],
+      "tagline": "Modelado interactivo de jerarquías y relaciones organizacionales con árboles y grafos",
+      "date": "2026"
+    },
+    "UAO-EDA2-Evaluacion-Biblioteca": {
+      "title": "Evaluación de Estructuras para Biblioteca (EDA2)",
+      "sub_category": "Estructuras de Datos & Algoritmos",
+      "domain_tags": ["systems", "fullstack"],
+      "tagline": "Módulo de evaluación comparativa y gestión bibliotecaria en JavaScript",
+      "date": "2026"
+    },
+    "UAO-EDA2-Biblioteca-Interactiva": {
+      "title": "Biblioteca Interactiva (EDA2)",
+      "sub_category": "Estructuras de Datos & Algoritmos",
+      "domain_tags": ["systems", "fullstack"],
+      "tagline": "Visualización interactiva de operaciones bibliotecarias y estructuras lineales",
+      "date": "2026"
+    },
+    "00_Rips_Pro_2025": {
+      "title": "RIPS Pro 2025 — Iteración TypeScript",
+      "sub_category": "Ingeniería de Datos & Salud (Histórico)",
+      "domain_tags": ["backend", "fullstack"],
+      "tagline": "Iteración previa en TypeScript para validación y gestión normativa RIPS en salud",
+      "date": "2025"
+    },
+    "FINAL_RIPS_2025": {
+      "title": "FINAL RIPS 2025 — Versión de Cierre Anual",
+      "sub_category": "Ingeniería de Datos & Salud (Histórico)",
+      "domain_tags": ["backend", "fullstack"],
+      "tagline": "Versión consolidada 2025 del motor de validación de facturación en salud RIPS",
+      "date": "2025"
+    },
+    "RIPS_new_2025": {
+      "title": "RIPS New 2025 — Prototipo Inicial",
+      "sub_category": "Ingeniería de Datos & Salud (Histórico)",
+      "domain_tags": ["backend"],
+      "tagline": "Arquitectura inicial de ingesta y validación de registros médicos RIPS",
+      "date": "2025"
+    }
+  },
+  "manual_projects": [
+    {
+      "id": "proj-sw-veramarket",
+      "repo_name": "veramarket-uao",
+      "category": "software",
+      "sub_category": "Full Stack, Geolocalización & Microservicios",
+      "domain_tags": ["fullstack", "backend"],
+      "origin": "uao",
+      "status": "active",
+      "title": "VeraMarket — Marketplace Universitario Geolocalizado",
+      "tagline": "Marketplace universitario con mapa interactivo del campus, negociación directa y backend asíncrono",
+      "summary_executive": "Plataforma de comercio electrónico geolocalizado diseñada para la comunidad UAO. Integra navegación espacial en tiempo real con Leaflet/OpenStreetMap, frontend reactivo en Next.js 14 y API asíncrona en FastAPI con PostgreSQL + PostGIS.",
+      "description": "Arquitectura monorepo moderna con separación entre frontend (Next.js 14 App Router, TypeScript, Tailwind CSS, Zustand, PWA) y backend (FastAPI, Pydantic v2, SQLAlchemy 2.0 async, PostgreSQL 15 + PostGIS, JWT y bcrypt).",
+      "highlights": [
+        "Indexación geoespacial PostGIS para puntos de entrega y comercio dentro del campus.",
+        "Arquitectura monorepo desacoplada con validación OpenAPI y migraciones Alembic.",
+        "Diseño Mobile-First orientado a PWA."
+      ],
+      "architecture_details": "Next.js 14 App Router + Zustand; FastAPI + SQLAlchemy 2.0 Async + PostGIS + Docker Compose.",
+      "architecture_nodes": [
+        {"title": "NEXT.JS 14", "sub": "PWA + Leaflet"},
+        {"title": "FASTAPI ASYNC", "sub": "JWT & OpenAPI"},
+        {"title": "POSTGIS DB", "sub": "Spatial Index"}
+      ],
+      "tech_stack": ["FastAPI", "Next.js 14", "TypeScript", "PostgreSQL + PostGIS", "SQLAlchemy Async", "Leaflet.js", "Docker"],
+      "primary_language": "TypeScript",
+      "languages": [
+        {"name": "TypeScript", "pct": 55.0},
+        {"name": "Python", "pct": 40.0},
+        {"name": "Dockerfile", "pct": 5.0}
+      ],
+      "metrics": "Geolocalización PostGIS • Monorepo • PWA Mobile-First • Privado",
+      "is_private": true,
+      "visibility": "private",
+      "access_note": "Repositorio privado y confidencial (proyecto local aún no publicado). Demostración técnica disponible bajo solicitud.",
+      "links": {
+        "contact": "mailto:eduardcriolloyule2004@gmail.com?subject=Solicitud%20de%20Demostraci%C3%B3n%20T%C3%A9cnica%20-%20VeraMarket"
+      },
+      "pushed_at": "2026-08-01T00:00:00Z",
+      "date": "2025 - 2026",
+      "featured": false,
+      "source": "manual"
+    },
+    {
+      "id": "proj-cr-001",
+      "category": "creative",
+      "sub_category": "Ilustración Digital & Concept Art",
+      "title": "Chronicles of Aethelgard: Concept Art & Worldbuilding",
+      "tagline": "Diseño de personajes, arquitectura fantástica y estética ambiental de alta precisión",
+      "summary_executive": "Serie de ilustraciones conceptuales que fusionan el rigor del dibujo técnico industrial con el arte conceptual digital para la creación de una civilización arcanotécnica y su arquitectura volumétrica.",
+      "description": "Proyecto integral de diseño visual y ambientación de mundos imaginarios empleando geometría descriptiva, perspectiva cónica de tres puntos de fuga y pintura digital.",
+      "highlights": [
+        "Hojas de modelo (model sheets) de personajes en escala proporcional.",
+        "Fondos arquitectónicos complejos con perspectiva geométrica exacta.",
+        "Guía de estilo visual y paletas cromáticas armónicas."
+      ],
+      "architecture_details": "Model sheets bidimensionales, estudios de perspectiva cónica a 3 puntos de fuga e iluminación volumétrica digital.",
+      "tech_stack": ["Clip Studio Paint", "Adobe Photoshop", "AutoCAD", "Wacom Display Pen", "Teoría del Color"],
+      "metrics": "Colección de 18 Obras en Alta Resolución • Reconocimiento Institucional",
+      "links": {
+        "artstation": "https://artstation.com/eduardyule",
+        "behance": "https://behance.net/eduardcriollo",
+        "github": "https://github.com/EduardCY"
+      },
+      "date": "2024 - 2025",
+      "featured": true,
+      "source": "manual"
+    },
+    {
+      "id": "proj-cr-002",
+      "category": "creative",
+      "sub_category": "Animación 3D & Modelado Cinemático",
+      "title": "Cyber-Genesis: 3D Mech Animation Reel",
+      "tagline": "Modelado 3D de precisión, rigging mecánico y animación de keyframes cinemática en Blender",
+      "summary_executive": "Pieza cinemática y cortometraje 3D centrado en el ensamblaje y articulación de un exoesqueleto biomecánico.",
+      "description": "Producción audiovisual 3D completa desarrollada en Blender con modelado poligonal de precisión, texturizado PBR, rigging IK y renderizado Cycles.",
+      "highlights": [
+        "Rigging de más de 40 piezas rígidas interconectadas sin colisiones.",
+        "Renderizado por pases en Cycles con gradación de color profesional.",
+        "Composición sonora y foley a 60 FPS en 4K."
+      ],
+      "architecture_details": "Modelado sub-d, cinemática inversa con restricciones mecánicas en Blender y post-composición en After Effects.",
+      "tech_stack": ["Blender 3D", "Adobe After Effects", "Adobe Premiere Pro", "Cycles Render Engine", "Audacity"],
+      "metrics": "Animación a 60 FPS • Modelado de >40 Componentes Móviles • Renderizado 4K",
+      "links": {
+        "artstation": "https://artstation.com/eduardyule",
+        "behance": "https://behance.net/eduardcriollo",
+        "github": "https://github.com/EduardCY"
+      },
+      "date": "2025",
+      "featured": true,
+      "source": "manual"
+    },
+    {
+      "id": "proj-cr-003",
+      "category": "creative",
+      "sub_category": "Narrativa Literaria & Guionismo",
+      "title": "El Eco de los Engranajes (Cuentos de Ficción Especulativa)",
+      "tagline": "Antología de relatos cortos de ciencia ficción y guiones técnicos galardonada en certámenes",
+      "summary_executive": "Colección de relatos de ficción especulativa y guiones cinematográficos que exploran la intersección entre la conciencia humana, la automatización mecánica y la memoria social.",
+      "description": "Obra literaria y compendio narrativo premiado en concursos interinstitucionales de cuento y ensayo con adaptación técnica a guiones cinematográficos.",
+      "highlights": [
+        "Primer puesto en certamen interinstitucional de narrativa corta y ficción especulativa.",
+        "Desarrollo de universos coherentes con sistemas sociales y tecnológicos detallados.",
+        "Estructuración de guiones técnicos bilingües (Español / Inglés C1)."
+      ],
+      "architecture_details": "Estructura de tres actos, hojas de personaje y escaleta técnica en formato audiovisual estándar.",
+      "tech_stack": ["Scrivener", "Celtx", "Notion", "LaTeX", "Guionismo Cinematográfico"],
+      "metrics": "Antología de 5 Relatos Completos • Primer Premio en Concurso Juvenil de Cuento",
+      "links": {
+        "behance": "https://behance.net/eduardcriollo",
+        "artstation": "https://artstation.com/eduardyule",
+        "github": "https://github.com/EduardCY"
+      },
+      "date": "2020 - 2024",
+      "featured": true,
+      "source": "manual"
+    }
+  ]
+}

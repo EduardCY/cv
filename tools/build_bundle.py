@@ -2,21 +2,24 @@
 """
 tools/build_bundle.py
 =====================
-Script para compilar y sincronizar automáticamente la fuente única de verdad
-(/data/*.json) hacia /data/bundle.js (window.CV_DATA).
+Compila la fuente única de verdad (/data/*.json + /data/analytics.json)
+hacia /data/bundle.js (window.CV_DATA y window.CV_DATA_EN) para soporte
+instantáneo 100% offline (file:///) y en GitHub Pages.
 
 Uso:
-    python tools/build_bundle.py
+    python3 tools/build_bundle.py
 """
+
+from __future__ import annotations
 
 import json
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 
-# Configurar encoding UTF-8 en terminal de Windows
 if sys.platform == "win32":
     try:
-        sys.stdout.reconfigure(encoding='utf-8')
+        sys.stdout.reconfigure(encoding="utf-8")
     except Exception:
         pass
 
@@ -33,7 +36,9 @@ CR_EN_PATH = DATA_DIR / "profile_creative_en.json"
 CERTS_EN_PATH = DATA_DIR / "certifications_en.json"
 PROJS_EN_PATH = DATA_DIR / "projects_en.json"
 
+ANALYTICS_PATH = DATA_DIR / "analytics.json"
 BUNDLE_PATH = DATA_DIR / "bundle.js"
+
 
 def load_json(path: Path) -> dict:
     """Carga un archivo JSON garantizando codificación UTF-8."""
@@ -43,14 +48,13 @@ def load_json(path: Path) -> dict:
         return json.load(f)
 
 
-def build_bundle():
-    """Genera data/bundle.js combinando los archivos JSON madre (Español e Inglés)."""
-    print("=" * 60)
+def build_bundle() -> None:
+    """Genera data/bundle.js combinando los archivos JSON madre (ES, EN y analítica SVG)."""
+    print("=" * 68)
     print(" COMPILADOR DETERMINISTA DE BUNDLE // SSOT BILINGÜE (ES & EN)")
-    print("=" * 60)
+    print("=" * 68)
 
     try:
-        # Cargar datos en español
         sw_data = load_json(SW_PATH)
         cr_data = load_json(CR_PATH)
         certs_raw = load_json(CERTS_PATH)
@@ -59,46 +63,55 @@ def build_bundle():
         certs_list = certs_raw.get("certifications", [])
         projs_list = projs_raw.get("projects", [])
 
-        # Cargar datos en inglés
-        sw_en_data = load_json(SW_EN_PATH)
-        cr_en_data = load_json(CR_EN_PATH)
+        sw_en_data = load_json(SW_EN_PATH) or sw_data
+        cr_en_data = load_json(CR_EN_PATH) or cr_data
         certs_en_raw = load_json(CERTS_EN_PATH)
         projs_en_raw = load_json(PROJS_EN_PATH)
 
-        certs_en_list = certs_en_raw.get("certifications", [])
-        projs_en_list = projs_en_raw.get("projects", [])
+        certs_en_list = certs_en_raw.get("certifications", []) or certs_list
+        projs_en_list = projs_en_raw.get("projects", []) or projs_list
 
-        # Objeto principal compatible con la arquitectura existente
+        analytics_raw = load_json(ANALYTICS_PATH)
+        analytics_es = analytics_raw.get("es", {})
+        analytics_en = analytics_raw.get("en", {})
+        stats = analytics_raw.get("stats", {})
+
+        meta = {
+            "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "projects_summary": projs_raw.get("summary", stats),
+            "certifications_count": len(certs_list),
+            "github_user": projs_raw.get("github_user", "EduardCY"),
+        }
+
         bundle_obj_es = {
             "profile_software": sw_data,
             "profile_creative": cr_data,
             "certifications": certs_list,
-            "projects": projs_list
+            "projects": projs_list,
+            "analytics": analytics_es,
+            "meta": meta,
         }
 
         bundle_obj_en = {
             "profile_software": sw_en_data,
             "profile_creative": cr_en_data,
-            "certifications": cert_en_list if (cert_en_list := certs_en_list) else certs_list,
-            "projects": projs_en_list if projs_en_list else projs_list
+            "certifications": certs_en_list,
+            "projects": projs_en_list,
+            "analytics": analytics_en or analytics_es,
+            "meta": meta,
         }
 
-        # Estructura combinada
         bundle_combined = {
             **bundle_obj_es,
             "es": bundle_obj_es,
-            "en": bundle_obj_en
+            "en": bundle_obj_en,
         }
 
-        # Generar código JavaScript determinista y seguro
         bundle_content = (
             "/**\n"
-            " * @fileoverview Bundle consolidado de datos profesionales (Software & Creative Arts).\n"
-            " * Incluye soporte bilingüe (Español / Inglés - C1 CEFR).\n"
+            " * @fileoverview Bundle consolidado SSOT bilingüe (ES / EN) + analítica SVG.\n"
             " * Generado automáticamente por tools/build_bundle.py.\n"
-            " * NO EDITAR ESTE ARCHIVO DIRECTAMENTE. Edita los archivos en /data/*.json y ejecuta build_bundle.py.\n"
-            " * \n"
-            " * @author Eduard Criollo Yule\n"
+            " * NO EDITAR DIRECTAMENTE. Edita /data/*.json o /data/projects_meta.json.\n"
             " */\n\n"
             "window.CV_DATA = " + json.dumps(bundle_combined, ensure_ascii=False, indent=2) + ";\n\n"
             "window.CV_DATA_EN = " + json.dumps(bundle_obj_en, ensure_ascii=False, indent=2) + ";\n"
@@ -107,16 +120,17 @@ def build_bundle():
         with open(BUNDLE_PATH, "w", encoding="utf-8") as f:
             f.write(bundle_content)
 
-        print(f"[EXITO] Bundle compilado en: {BUNDLE_PATH}")
-        print(f"  - Perfiles Software (ES & EN): OK")
-        print(f"  - Perfiles Creativo (ES & EN): OK")
-        print(f"  - Certificaciones: {len(certs_list)} ES / {len(certs_en_list)} EN")
-        print(f"  - Proyectos      : {len(projs_list)} ES / {len(projs_en_list)} EN")
-        print("=" * 60)
+        size_kb = BUNDLE_PATH.stat().st_size / 1024
+        print(f"  [EXITO] Bundle compilado : {BUNDLE_PATH.relative_to(WORKSPACE_ROOT)} ({size_kb:.1f} KB)")
+        print(f"  - Certificaciones : {len(certs_list)} ES / {len(certs_en_list)} EN")
+        print(f"  - Proyectos       : {len(projs_list)} ES / {len(projs_en_list)} EN")
+        print(f"  - Analítica SVG   : {'OK' if analytics_es else 'PENDING'}")
+        print("=" * 68)
 
     except Exception as e:
         print(f"[ERROR] Falló la compilación del bundle: {e}")
         sys.exit(1)
+
 
 if __name__ == "__main__":
     build_bundle()

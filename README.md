@@ -1,104 +1,65 @@
-# Portal Profesional de Software & IA — Eduard Criollo Yule
+# Portal Profesional Bilingüe de Software & IA — Eduard Criollo Yule
 
-Bienvenido al repositorio oficial del ecosistema profesional de **Eduard Criollo Yule**, enfocado al 100% en **Ingeniería de Software**, **Desarrollo Full Stack** (Spring Boot 3 & Angular 17+) y **Sistemas de Inteligencia Artificial** (FastAPI, Scikit-Learn, Pipelines de ML).
-
-Diseñado bajo la filosofía **Google Antigravity Premium** (Dark Glassmorphism, accesibilidad WCAG 2.1, soporte bilingüe ES/EN y arquitectura Single Source of Truth).
+Ecosistema profesional **Single Source of Truth (SSOT)** bilingüe (**ES / EN**) con sincronización automática híbrida desde GitHub (repositorios públicos y privados), diagramas vectoriales SVG de doble nivel, Portafolio interactivo estilo **Windows 97** y exportación automatizada de **3 variantes PDF optimizadas (< 5 MB, objetivo ~0.5–1.5 MB)**.
 
 ---
 
-## 🧭 Formatos & Portales Disponibles
+## Formatos & Portales Disponibles
 
-| Entorno / Formato | Ruta / Enlace | Descripción |
+| Entorno / Formato | Ruta | Descripción |
 | :--- | :--- | :--- |
-| **💻 Portal Principal (Root)** | [`index.html`](index.html) | Landing ejecutiva con selector bilingüe interactivo, métricas y accesos rápidos. |
-| **📄 CV Web Profesional (2P)** | [`01_Software_Dev/cv_web/cv_software.html`](01_Software_Dev/cv_web/cv_software.html) | Hoja de vida interactiva optimizada para comités de selección (lectura ejecutiva en 2 minutos). |
-| **🖥️ Portafolio Windows 97** | [`01_Software_Dev/portfolio/option_tron/index.html`](01_Software_Dev/portfolio/option_tron/index.html) | Entorno OS retro interactivo con redimensionamiento 8D libre, auto-snapping magnético y soporte móvil responsive. |
-| **📑 Visor ATS en Texto Plano** | [`01_Software_Dev/cv_plain_text/viewer.html`](01_Software_Dev/cv_plain_text/viewer.html) | Formato estandarizado sin ruido gráfico, optimizado para Applicant Tracking Systems y terminales. |
-| **📥 Descarga Oficial PDF (2P)** | [`01_Software_Dev/cv_web/cv_software_compacto_2p.pdf`](01_Software_Dev/cv_web/cv_software_compacto_2p.pdf) | Documento A4/Carta de 2 páginas con fidelidad tipográfica estricta. |
+| **Portal Principal (Root)** | [`index.html`](index.html) | Centro de control ejecutivo con selector `ES \| EN`, panel analítico SVG global y descargas directas PDF. |
+| **CV Web (Completo & 2P)** | [`01_Software_Dev/cv_web/cv_software.html`](01_Software_Dev/cv_web/cv_software.html) / [`cv_software_en.html`](01_Software_Dev/cv_web/cv_software_en.html) | Hoja de vida bilingüe compartida (`cv_renderer.js` + `cv_style.css`) con switch **Completo / 2 Páginas**. |
+| **Portafolio Windows 97** | [`01_Software_Dev/portfolio/option_tron/index.html`](01_Software_Dev/portfolio/option_tron/index.html) | Escritorio OS retro 100% bilingüe (`ES`/`EN` en barra de tareas, menú y toolbar), filtros por dominio y visibilidad, y panel analítico SVG. |
+| **Visor ATS Texto Plano** | [`01_Software_Dev/cv_plain_text/viewer.html`](01_Software_Dev/cv_plain_text/viewer.html) / [`viewer_en.html`](01_Software_Dev/cv_plain_text/viewer_en.html) | Formato limpio parser-friendly con todos los proyectos, tecnologías y URLs reales. |
+
+### Exportaciones PDF Oficiales (< 5 MB c/u)
+
+| Variante | Español | Inglés |
+| :--- | :--- | :--- |
+| **CV Completo** (todos los proyectos + SVGs) | [`cv_software_completo.pdf`](01_Software_Dev/cv_web/cv_software_completo.pdf) | [`cv_software_completo_en.pdf`](01_Software_Dev/cv_web/cv_software_completo_en.pdf) |
+| **CV Ejecutivo 2P** (estricto 2 páginas) | [`cv_software_compacto_2p.pdf`](01_Software_Dev/cv_web/cv_software_compacto_2p.pdf) (alias `cv_software.pdf`) | [`cv_software_compacto_2p_en.pdf`](01_Software_Dev/cv_web/cv_software_compacto_2p_en.pdf) (alias `cv_software_en.pdf`) |
+| **CV ATS Plano** | [`cv_plain.pdf`](01_Software_Dev/cv_plain_text/cv_plain.pdf) | [`cv_plain_en.pdf`](01_Software_Dev/cv_plain_text/cv_plain_en.pdf) |
 
 ---
 
-## 📦 Estructura del Repositorio
+## Pipeline de Automatización (Comando Único)
 
-```text
-/
-├── index.html                          # 🧭 PORTAL EJECUTIVO PRINCIPAL (Opción B)
-├── sitemap.xml                         # Mapa de sitio para motores de búsqueda
-├── robots.txt                          # Directivas de indexación pública
-├── .gitignore                          # Exclusión estricta de PII y entornos locales
-│
-├── /data                               # 🌟 FUENTE ÚNICA DE VERDAD (SSOT)
-│   ├── profile_software.json           # Perfil madre (ES): Datos, educación, stacks, métricas C1
-│   ├── profile_software_en.json        # Perfil madre (EN): Traducido para mercado internacional
-│   ├── certifications.json             # Catálogo de certificaciones acreditadas (ES)
-│   ├── certifications_en.json          # Catálogo de certificaciones acreditadas (EN)
-│   ├── projects.json                   # Repositorio de proyectos de software & IA (ES)
-│   ├── projects_en.json                # Repositorio de proyectos de software & IA (EN)
-│   ├── bundle.js                       # Bundle JS determinista offline (window.CV_DATA)
-│   ├── /assets                         # Activos visuales y foto de perfil
-│   └── /img                            # Fotografías de alta resolución
-│
-├── /01_Software_Dev                    # 💻 NÚCLEO DE INGENIERÍA DE SOFTWARE & IA
-│   ├── /cv_web
-│   │   ├── cv_software.html            # CV Web (ES) en modo compacto de 2 páginas
-│   │   ├── cv_software_en.html         # CV Web (EN) en modo compacto de 2 páginas
-│   │   ├── cv_software_compacto_2p.pdf # PDF oficial de 2 páginas (ES)
-│   │   └── cv_software_compacto_2p_en.pdf # PDF oficial de 2 páginas (EN)
-│   ├── /cv_plain_text
-│   │   ├── viewer.html                 # Visor ATS interactivo (ES)
-│   │   ├── viewer_en.html              # Visor ATS interactivo (EN)
-│   │   ├── cv_software.ts              # Modelo tipado TypeScript (ES)
-│   │   └── cv_software_en.ts           # Modelo tipado TypeScript (EN)
-│   └── /portfolio
-│       └── /option_tron                # 🖥️ Portafolio Windows 97 (Totalmente responsivo Desktop & Móvil)
-│
-├── /pdf_archive                        # 📂 ACREDITACIONES PÚBLICAS REDACTADAS (Habéas Data)
-│   ├── /academic                       # Resultados ICFES y Oxford Placement Test C1
-│   └── /certifications                 # Certificaciones técnicas (Dev Senior Code Miami, Platzi, etc.)
-│
-├── /export_creative_arts               # 🎨 PAQUETE AUTÓNOMO DE ARTES CREATIVAS (Listo para repo independiente)
-│
-└── /tools                              # 🛠️ AUTOMATIZACIÓN Y COMPILACIÓN
-    ├── build_bundle.py                 # Generador del bundle offline SSOT
-    ├── export_pdf.py                   # Exportador de PDFs vía Chromium headless
-    └── verify_privacy_compliance.py   # Auditor automatizado de PII (cero fugas)
-```
-
----
-
-## 🔒 Auditoría de Privacidad & Cumplimiento (Habéas Data)
-
-Este repositorio aplica políticas estrictas de protección de datos personales (PII):
-- Documentos PDF públicos cuentan con censura visual y remoción binaria de identificadores (`1107••••••`).
-- Teléfonos de contacto enmascarados para evitar scraping malicioso (`+57 314 ••• ••••`).
-- Copias oficiales originales preservadas fuera de Git en almacenamiento local seguro (`pdf_archive_private/`).
-
----
-
-## 🛠️ Comandos de Automatización
-
-### Compilación del Bundle de Datos (SSOT)
 ```bash
-python tools/build_bundle.py
+# Ejecuta las 7 etapas: optimizar imágenes/certs, sync GitHub, SVGs, traducción ES->EN, bundle, 6 PDFs (< 5 MB) y auditoría PII
+python3 tools/sync_all.py --strict-size
 ```
 
-### Generación Automática de Documentos PDF
-```bash
-python tools/export_pdf.py
-```
+### Flags útiles
 
-### Verificación de Cumplimiento de Privacidad (PII)
-```bash
-python tools/verify_privacy_compliance.py
-```
+- `python3 tools/sync_all.py --skip-github` → Usa caché local de proyectos sin consultar la API de GitHub.
+- `python3 tools/sync_all.py --skip-translate` → Reutiliza únicamente `data/i18n_cache.json` y glosario local.
+- `python3 tools/sync_all.py --skip-pdf` → Actualiza datos, SVGs y bundle sin regenerar PDFs.
+
+### Cómo personalizar proyectos
+
+Edita únicamente [`data/projects_meta.json`](data/projects_meta.json):
+- `ignore_repos`: repositorios de GitHub a excluir del portafolio.
+- `featured_repos`: orden y selección para el **CV Ejecutivo 2P**.
+- `repo_overrides`: títulos ejecutivos, resúmenes, `architecture_nodes`, `demo_url`, `custom_svg` o `en_overrides`.
+- `manual_projects`: proyectos locales aún no subidos a GitHub (ej. `VeraMarket`).
 
 ---
 
-## 🌐 Despliegue en GitHub Pages
+## Automatización en GitHub Actions (CI/CD)
 
-1. Repositorio en GitHub: `https://github.com/EduardCY/cv.git`
-2. En GitHub: `Settings` → `Pages` → `Branch: main` → `Folder: / (root)`.
-3. URL pública: `https://eduardcy.github.io/cv/`
+El workflow [`.github/workflows/sync-portfolio.yml`](.github/workflows/sync-portfolio.yml) se ejecuta semanalmente, por disparo manual (`workflow_dispatch`) o al editar `data/projects_meta.json` / `data/profile_software.json` / `data/certifications.json`.
+
+- **Para incluir repositorios privados en CI:** crea un Fine-Grained Personal Access Token con permiso de solo lectura (`Metadata` y `Contents`) y guárdalo como secreto **`PORTFOLIO_SYNC_TOKEN`** en `Settings → Secrets and variables → Actions`. Si no existe, CI hace fallback seguro a repositorios públicos preservando los privados previamente cacheados.
+- **Traducción mejorada (opcional):** configura el secreto **`GEMINI_API_KEY`** para traducir textos nuevos con Gemini; si no existe, usa `deep-translator` / Google Translate con glosario técnico protegido y caché SHA-256 (`data/i18n_cache.json`).
 
 ---
+
+## Privacidad & Cumplimiento (Habéas Data)
+
+- `tools/verify_privacy_compliance.py` audita automáticamente todos los archivos públicos (texto y PDFs, con `PyMuPDF` o fallback `pdftotext`) verificando **0 fugas PII** y **0 PDFs ≥ 5 MB**.
+- Fotos DSLR crudas (`data/img/Yo-CV/`, `FotoPerfil_*.JPG`, `banner.jpg`) y originales sin redactar (`pdf_archive_private/`) están excluidos de Git; la web y PDFs usan únicamente derivadas optimizadas en `data/img/optimized/`.
+
+---
+
 Copyright &copy; 2026 Eduard Criollo Yule. Cali, Colombia.

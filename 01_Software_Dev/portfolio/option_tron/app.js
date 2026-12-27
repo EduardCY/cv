@@ -1,22 +1,237 @@
 /**
- * @fileoverview Motor de Interfaz y Gestor de Ventanas para Windows 97 Edition.
- * Controla el ciclo de vida de ventanas (arrastre, enfoque, minimizar, maximizar, cerrar),
- * la barra de tareas, el menú inicio, y el consumo reactivo del catálogo de proyectos y certificaciones.
- * 
- * @author Eduard Criollo Yule
+ * @fileoverview Motor bilingüe (ES/EN) y Gestor de Ventanas para Windows 97 Edition.
+ * Consume window.CV_DATA (bundle.js) + window.CV_I18N (i18n_core.js).
+ * Soporta filtrado por dominio técnico y visibilidad (público/privado),
+ * panel analítico SVG global, redimensionamiento 8D y auto-snapping.
  */
 
-// Estado global de la sesión Windows 97
 let highestZIndex = 20;
 let currentFilter = 'all';
+let currentVisibility = 'all';
+let currentLang = window.CV_I18N ? window.CV_I18N.getLang('es') : 'es';
 let allSoftwareProjects = [];
 let allCertifications = [];
-const windowStates = {}; // Guarda posición previa para restaurar tras maximizar
+const windowStates = {};
+let pendingSnapAction = null;
 
-/**
- * Inicialización principal al cargar el DOM.
- * Configura manejadores de eventos, reloj, arrastre y carga de datos.
- */
+const WIN97_I18N = {
+    es: {
+        page_title: 'Eduard Criollo Yule — Portafolio Windows 97 (ES)',
+        icon_pc: 'Mi PC',
+        icon_projects: 'Mis Proyectos',
+        icon_certs: 'Certificados.mdb',
+        icon_viewer: 'Visor Multimedia',
+        icon_ie: 'Internet Explorer',
+        icon_cv: 'CV_Software.doc',
+        icon_trash: 'Papelera',
+        win_profile_title: 'Propiedades del Sistema — Eduard Criollo Yule',
+        win_projects_title: 'Explorando — C:\\Eduard_Yule\\Proyectos_Software',
+        win_certs_title: 'Certificaciones.mdb — Catálogo de Acreditaciones',
+        win_viewer_title: 'Visor de Imágenes — Activos Optimizados',
+        win_browser_title: 'Internet Explorer — Red Profesional',
+        menu_file: 'Archivo',
+        menu_view: 'Ver',
+        menu_lang: 'Idioma (ES/EN)',
+        menu_help: 'Ayuda',
+        tab_general: 'General',
+        tab_metrics: 'Métricas & Idiomas',
+        tab_stack: 'Pila Técnica',
+        tab_contact: 'Contacto & Redes',
+        tab_arch: 'Arquitectura',
+        tab_tech: 'Tecnologías',
+        tab_banner: 'Banner (banner_1600.jpg)',
+        tab_photo: 'Perfil (profile_512.jpg)',
+        legend_summary: 'Resumen Ejecutivo',
+        legend_sys: 'Sistema Operativo Profesional',
+        legend_edu: 'Formación Académica',
+        legend_accred: 'Acreditaciones & Métricas',
+        legend_langs: 'Competencia Lingüística',
+        legend_stack: 'Controladores & Tecnologías Instaladas',
+        legend_contact: 'Comunicaciones & Enlaces Externos',
+        btn_view_projects: 'Ver Proyectos ›',
+        btn_open_cv: 'Abrir CV Web',
+        btn_ok: 'Aceptar',
+        btn_close: 'Cerrar',
+        btn_analytics: 'Analítica',
+        btn_layout: 'Organizar',
+        status_ready: 'Sistema preparado • SSOT Bilingüe',
+        status_readonly: 'Solo Lectura',
+        flt_all: 'Todos',
+        flt_ai: 'IA & ML',
+        flt_fullstack: 'Full Stack',
+        flt_backend: 'Backend',
+        flt_devops: 'DevOps',
+        flt_systems: 'Sistemas',
+        flt_mobile: 'Mobile',
+        lbl_visibility: 'Visibilidad:',
+        vis_all: 'Todos',
+        vis_public: '🌐 Públicos',
+        vis_private: '🔒 Privados',
+        lbl_address: 'Dirección:',
+        tree_projects: 'Proyectos',
+        tree_certs: 'Certificaciones',
+        tree_media: 'Multimedia',
+        certs_intro: 'Registros verificados. Doble clic en cualquier fila para abrir el PDF oficial redactado.',
+        th_issuer: 'Institución',
+        th_title: 'Acreditación / Título',
+        th_date: 'Fecha / ID',
+        th_verify: 'Verificación',
+        ie_legend: 'Portales & Documentos de Software',
+        ie_portal_t: 'Portal Principal',
+        ie_portal_d: 'Centro de control y accesos rápidos.',
+        ie_cv_t: 'CV Web (Completo & 2P)',
+        ie_cv_d: 'Versión interactiva con PDFs < 1.5 MB.',
+        ie_ats_t: 'Visor ATS (Texto Plano)',
+        ie_ats_d: 'Formato estandarizado para ATS.',
+        trash_legend: 'Elementos Depurados',
+        start_btn: 'Inicio',
+        start_wallpaper: 'Cambiar Fondo...',
+        start_about: 'Acerca de...',
+        start_shutdown: 'Salir al Portal...',
+        ctx_cascade: 'Cascada',
+        ctx_tile_h: 'Mosaico horizontal',
+        ctx_tile_v: 'Mosaico vertical',
+        ctx_autofit: 'Autoajustar',
+        ctx_min_all: 'Minimizar todas',
+        ctx_restore: 'Restaurar todas',
+        card_props: 'Propiedades...',
+        card_pub: '🌐 PÚBLICO',
+        card_priv: '🔒 PRIVADO',
+        card_active: 'Activo',
+        card_archived: 'Archivado',
+        card_github: 'GitHub',
+        card_demo: 'Demo',
+        card_request: 'Solicitar',
+        empty_folder: '📂 Carpeta vacía — No hay proyectos para este filtro.',
+        modal_prefix: 'Propiedades de:',
+        modal_conf_legend: '🔒 Repositorio Privado / Confidencial',
+        modal_desc_legend: 'Descripción Ejecutiva',
+        modal_metrics_legend: 'Métricas',
+        modal_arch_legend: 'Aspectos Clave de Arquitectura',
+        modal_note_legend: 'Nota Técnica',
+        modal_stack_legend: 'Pila Técnica & Dependencias',
+        modal_links_gh_priv: 'GitHub (Privado)',
+        modal_req_access: '✉ Solicitar Demo',
+        certs_total: (n) => `Total registros: ${n}`,
+        objs_status: (n) => `${n} proyecto(s) mostrados`,
+        vis_summary: (p, pr) => `${p} públicos • ${pr} privados`,
+        about_text: 'Windows 97 Professional — Portafolio de Eduard Criollo Yule\n\n• Full Stack Developer & AI Specialist\n• Inglés C1 CEFR (Oxford 93/120)\n• Proyectos sincronizados automáticamente desde GitHub API (públicos y privados)',
+        shutdown_text: '¿Desea salir de Windows 97 y regresar al Portal Principal?',
+    },
+    en: {
+        page_title: 'Eduard Criollo Yule — Windows 97 Portfolio (EN)',
+        icon_pc: 'My Computer',
+        icon_projects: 'My Projects',
+        icon_certs: 'Certs.mdb',
+        icon_viewer: 'Media Viewer',
+        icon_ie: 'Internet Explorer',
+        icon_cv: 'CV_Software.doc',
+        icon_trash: 'Recycle Bin',
+        win_profile_title: 'System Properties — Eduard Criollo Yule',
+        win_projects_title: 'Exploring — C:\\Eduard_Yule\\Software_Projects',
+        win_certs_title: 'Certifications.mdb — Accredited Records',
+        win_viewer_title: 'Image Viewer — Optimized Assets',
+        win_browser_title: 'Internet Explorer — Professional Network',
+        menu_file: 'File',
+        menu_view: 'View',
+        menu_lang: 'Language (ES/EN)',
+        menu_help: 'Help',
+        tab_general: 'General',
+        tab_metrics: 'Metrics & Languages',
+        tab_stack: 'Tech Stack',
+        tab_contact: 'Contact & Links',
+        tab_arch: 'Architecture',
+        tab_tech: 'Technologies',
+        tab_banner: 'Banner (banner_1600.jpg)',
+        tab_photo: 'Profile (profile_512.jpg)',
+        legend_summary: 'Executive Summary',
+        legend_sys: 'Professional Operating System',
+        legend_edu: 'Formal Education',
+        legend_accred: 'Accreditations & Metrics',
+        legend_langs: 'Language Proficiency',
+        legend_stack: 'Installed Drivers & Tech Stack',
+        legend_contact: 'Communications & External Links',
+        btn_view_projects: 'View Projects ›',
+        btn_open_cv: 'Open Web CV',
+        btn_ok: 'OK',
+        btn_close: 'Close',
+        btn_analytics: 'Analytics',
+        btn_layout: 'Arrange',
+        status_ready: 'System ready • Bilingual SSOT',
+        status_readonly: 'Read Only',
+        flt_all: 'All',
+        flt_ai: 'AI & ML',
+        flt_fullstack: 'Full Stack',
+        flt_backend: 'Backend',
+        flt_devops: 'DevOps',
+        flt_systems: 'Systems',
+        flt_mobile: 'Mobile',
+        lbl_visibility: 'Visibility:',
+        vis_all: 'All',
+        vis_public: '🌐 Public',
+        vis_private: '🔒 Private',
+        lbl_address: 'Address:',
+        tree_projects: 'Projects',
+        tree_certs: 'Certifications',
+        tree_media: 'Media',
+        certs_intro: 'Verified credentials. Double-click any row to open the redacted official PDF.',
+        th_issuer: 'Issuer',
+        th_title: 'Credential / Title',
+        th_date: 'Date / ID',
+        th_verify: 'Verification',
+        ie_legend: 'Software Portals & Documents',
+        ie_portal_t: 'Main Portal',
+        ie_portal_d: 'Executive control center and quick links.',
+        ie_cv_t: 'Web CV (Full & 2P)',
+        ie_cv_d: 'Interactive résumé with PDFs < 1.5 MB.',
+        ie_ats_t: 'ATS Viewer (Plain Text)',
+        ie_ats_d: 'Standardized parser-friendly format.',
+        trash_legend: 'Cleaned Items',
+        start_btn: 'Start',
+        start_wallpaper: 'Change Wallpaper...',
+        start_about: 'About...',
+        start_shutdown: 'Return to Portal...',
+        ctx_cascade: 'Cascade',
+        ctx_tile_h: 'Tile Horizontally',
+        ctx_tile_v: 'Tile Vertically',
+        ctx_autofit: 'Auto-fit Window',
+        ctx_min_all: 'Minimize All',
+        ctx_restore: 'Restore All',
+        card_props: 'Properties...',
+        card_pub: '🌐 PUBLIC',
+        card_priv: '🔒 PRIVATE',
+        card_active: 'Active',
+        card_archived: 'Archived',
+        card_github: 'GitHub',
+        card_demo: 'Demo',
+        card_request: 'Request',
+        empty_folder: '📂 Empty folder — No projects match this filter.',
+        modal_prefix: 'Properties of:',
+        modal_conf_legend: '🔒 Private / Confidential Repository',
+        modal_desc_legend: 'Executive Description',
+        modal_metrics_legend: 'Metrics',
+        modal_arch_legend: 'Key Architecture Highlights',
+        modal_note_legend: 'Technical Note',
+        modal_stack_legend: 'Tech Stack & Dependencies',
+        modal_links_gh_priv: 'GitHub (Private)',
+        modal_req_access: '✉ Request Demo',
+        certs_total: (n) => `Total records: ${n}`,
+        objs_status: (n) => `${n} project(s) shown`,
+        vis_summary: (p, pr) => `${p} public • ${pr} private`,
+        about_text: 'Windows 97 Professional — Eduard Criollo Yule Portfolio\n\n• Full Stack Developer & AI Specialist\n• C1 CEFR English (Oxford 93/120)\n• Projects auto-synced from GitHub API (public & private)',
+        shutdown_text: 'Exit Windows 97 and return to the Main Portal?',
+    },
+};
+
+function t(key) {
+    const dict = WIN97_I18N[currentLang] || WIN97_I18N.es;
+    return dict[key] !== undefined ? dict[key] : key;
+}
+
+function esc(v) {
+    return window.CV_I18N ? window.CV_I18N.escapeHtml(v) : String(v == null ? '' : v);
+}
+
 document.addEventListener('DOMContentLoaded', () => {
     initClock();
     initDraggableWindows();
@@ -24,1323 +239,574 @@ document.addEventListener('DOMContentLoaded', () => {
     initWindowSnappingAndLayouts();
     initDesktopIcons();
     initClickOutside();
-    loadSystemData();
+    applyWin97Language(currentLang);
 });
 
-/**
- * Inicializa y mantiene el reloj de la barra de tareas en tiempo real.
- * Proporciona el feedback visual clásico del system tray de Windows 9x.
- */
-function initClock() {
-    const clockElement = document.getElementById('systemClock');
-    if (!clockElement) return;
-
-    function update() {
-        const now = new Date();
-        let hours = now.getHours();
-        const minutes = String(now.getMinutes()).padStart(2, '0');
-        const seconds = String(now.getSeconds()).padStart(2, '0');
-        const ampm = hours >= 12 ? 'PM' : 'AM';
-        hours = hours % 12;
-        hours = hours ? hours : 12; // Formato 12 horas
-        clockElement.textContent = `${hours}:${minutes}:${seconds} ${ampm}`;
-    }
-
-    update();
-    setInterval(update, 1000);
+function setWin97Language(lang) {
+    currentLang = window.CV_I18N ? window.CV_I18N.setLang(lang) : (lang === 'en' ? 'en' : 'es');
+    applyWin97Language(currentLang);
 }
 
-/**
- * Carga los datos maestros desde window.CV_DATA (offline file:///) y refresca vía fetch HTTP/HTTPS.
- * Garantiza persistencia y tolerancia a fallos en cualquier contexto de ejecución.
- */
-async function loadSystemData() {
-    // 1. Carga inmediata desde bundle local
-    if (window.CV_DATA) {
-        if (window.CV_DATA.projects) {
-            allSoftwareProjects = window.CV_DATA.projects.filter(p => p.category === 'software');
-        }
-        if (window.CV_DATA.certifications) {
-            allCertifications = window.CV_DATA.certifications.filter(c => 
-                (c.track || []).includes('software') || (c.track || []).includes('both')
-            );
-        }
-        if (window.CV_DATA.profile_software && window.CV_DATA.profile_software.personal) {
-            const summary = window.CV_DATA.profile_software.personal.summary_hook;
-            const el = document.getElementById('sysSummaryText');
-            if (el && summary) el.textContent = summary;
-        }
+function toggleWin97Language() {
+    setWin97Language(currentLang === 'es' ? 'en' : 'es');
+}
+
+function applyWin97Language(lang) {
+    currentLang = lang === 'en' ? 'en' : 'es';
+    document.documentElement.lang = currentLang;
+    document.title = t('page_title');
+
+    document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        const val = t(key);
+        if (typeof val === 'string') el.textContent = val;
+    });
+
+    const trayBtn = document.getElementById('trayLangBtn');
+    if (trayBtn) trayBtn.textContent = currentLang.toUpperCase();
+
+    const cvLink = document.getElementById('ieCvLink');
+    const atsLink = document.getElementById('ieAtsLink');
+    if (cvLink) cvLink.setAttribute('data-base-href', currentLang === 'en' ? '../../cv_web/cv_software_en.html' : '../../cv_web/cv_software.html');
+    if (atsLink) atsLink.setAttribute('data-base-href', currentLang === 'en' ? '../../cv_plain_text/viewer_en.html' : '../../cv_plain_text/viewer.html');
+
+    if (window.CV_I18N) {
+        window.CV_I18N.syncSegmentedButtons(currentLang);
+        window.CV_I18N.syncLinks(currentLang);
     }
 
-    renderProjects(allSoftwareProjects);
+    loadSystemData();
+}
+
+function goToCvWeb() {
+    const file = currentLang === 'en' ? 'cv_software_en.html' : 'cv_software.html';
+    window.location.href = `../../cv_web/${file}?lang=${currentLang}`;
+}
+
+function goToPortal() {
+    window.location.href = `../../../index.html?lang=${currentLang}`;
+}
+
+function loadSystemData() {
+    const ds = window.CV_I18N ? window.CV_I18N.getDataset(currentLang) : (window.CV_DATA || {});
+    allSoftwareProjects = (ds.projects || []).filter((p) => p.category === 'software');
+    allCertifications = (ds.certifications || []).filter((c) => (c.track || []).includes('software') || (c.track || []).includes('both'));
+
+    renderProfileWindow(ds.profile_software || {});
+    renderAnalyticsBar(ds.analytics || {});
+    applyFilters();
     renderCertificationsTable(allCertifications);
-
-    // 2. Refresco dinámico si se accede mediante servidor web
-    try {
-        const resProj = await fetch('../../../data/projects.json');
-        if (resProj.ok) {
-            const json = await resProj.json();
-            allSoftwareProjects = (json.projects || []).filter(p => p.category === 'software');
-            renderProjects(allSoftwareProjects);
-        }
-    } catch (_) {}
-
-    try {
-        const resCerts = await fetch('../../../data/certifications.json');
-        if (resCerts.ok) {
-            const json = await resCerts.json();
-            allCertifications = (json.certifications || []).filter(c => 
-                (c.track || []).includes('software') || (c.track || []).includes('both')
-            );
-            renderCertificationsTable(allCertifications);
-        }
-    } catch (_) {}
 }
 
-/**
- * Renderiza las tarjetas de proyectos dentro del panel derecho del Explorador.
- * Cada proyecto adopta la apariencia de un fichero de sistema de Windows 97 con preview y detalles.
- * 
- * @param {Array<Object>} projects Lista de proyectos filtrados a renderizar.
- */
+function renderProfileWindow(prof) {
+    const p = prof.personal || {};
+    const sysInfo = document.getElementById('profileSysInfo');
+    if (sysInfo) {
+        const eduHtml = (prof.education || []).slice(0, 2).map((e) =>
+            `<p class="sys-detail"><strong>${esc(e.degree)}:</strong> ${esc(e.institution)} (${esc(e.period)})</p>`
+        ).join('');
+        sysInfo.innerHTML = `
+            <fieldset class="win97-groupbox">
+                <legend>${esc(t('legend_sys'))}</legend>
+                <p class="sys-strong">${esc(p.name || 'Eduard Criollo Yule')}</p>
+                <p class="sys-detail">${esc(p.headline || '')}</p>
+                <p class="sys-detail">${esc(p.location || '')}</p>
+            </fieldset>
+            <fieldset class="win97-groupbox" style="margin-top:8px;">
+                <legend>${esc(t('legend_edu'))}</legend>
+                ${eduHtml}
+            </fieldset>`;
+    }
+
+    const sumEl = document.getElementById('sysSummaryText');
+    if (sumEl && p.summary_hook) {
+        sumEl.textContent = p.summary_hook.split(/\r?\n\r?\n/)[0];
+    }
+
+    const metricsTab = document.getElementById('metricsTab');
+    if (metricsTab) {
+        metricsTab.innerHTML = `
+            <fieldset class="win97-groupbox">
+                <legend>${esc(t('legend_accred'))}</legend>
+                <div class="metrics-sys-list">
+                    ${(prof.metrics || []).map((m) => `
+                        <div class="metric-row">
+                            <span class="m-icon">🏆</span>
+                            <div class="m-text"><strong>${esc(m.title)} — ${esc(m.score)}</strong><p>${esc(m.breakdown || m.level || '')}</p></div>
+                        </div>`).join('')}
+                </div>
+            </fieldset>
+            <fieldset class="win97-groupbox" style="margin-top:10px;">
+                <legend>${esc(t('legend_langs'))}</legend>
+                ${(prof.languages || []).map((l) => `<p class="sys-detail"><strong>${esc(l.language)}:</strong> ${esc(l.level)} ${l.certification ? '— ' + esc(l.certification) : ''}</p>`).join('')}
+            </fieldset>`;
+    }
+
+    const hwTab = document.getElementById('hardwareTab');
+    if (hwTab) {
+        hwTab.innerHTML = `
+            <fieldset class="win97-groupbox">
+                <legend>${esc(t('legend_stack'))}</legend>
+                <div class="tech-tree">
+                    ${Object.values(prof.skills_matrix || {}).map((g) => `
+                        <div class="tree-node"><span class="tree-bullet">📁</span> <strong>${esc(g.category)}:</strong> <span class="tree-val">${esc((g.skills || []).join(', '))}</span></div>`).join('')}
+                </div>
+            </fieldset>`;
+    }
+
+    const cTab = document.getElementById('contactTab');
+    if (cTab) {
+        const c = p.contact || {};
+        cTab.innerHTML = `
+            <fieldset class="win97-groupbox">
+                <legend>${esc(t('legend_contact'))}</legend>
+                <div class="social-sys-buttons">
+                    <a href="${esc(c.linkedin || '#')}" target="_blank" rel="noopener noreferrer" class="win97-btn social-link">💼 LinkedIn</a>
+                    <a href="${esc(c.github || '#')}" target="_blank" rel="noopener noreferrer" class="win97-btn social-link">🐙 GitHub</a>
+                    <a href="${esc(c.platzi || '#')}" target="_blank" rel="noopener noreferrer" class="win97-btn social-link">🟢 Platzi</a>
+                    <a href="mailto:${esc(c.email || 'eduardcriolloyule2004@gmail.com')}" class="win97-btn social-link">✉️ Email</a>
+                </div>
+            </fieldset>`;
+    }
+}
+
+function renderAnalyticsBar(analytics) {
+    const wrap = document.getElementById('explorerAnalyticsWrap');
+    if (!wrap) return;
+    wrap.innerHTML = analytics.svg_dark || '';
+}
+
+function toggleAnalyticsBar() {
+    const wrap = document.getElementById('explorerAnalyticsWrap');
+    const btn = document.getElementById('btnToggleAnalytics');
+    if (!wrap) return;
+    const collapsed = wrap.classList.toggle('is-collapsed');
+    if (btn) btn.classList.toggle('active', !collapsed);
+}
+
+function applyFilters() {
+    const pubTotal = allSoftwareProjects.filter((p) => !p.is_private).length;
+    const privTotal = allSoftwareProjects.filter((p) => p.is_private).length;
+    const visLbl = document.getElementById('visSummaryLabel');
+    if (visLbl) visLbl.textContent = t('vis_summary')(pubTotal, privTotal);
+
+    let filtered = allSoftwareProjects.slice();
+    if (currentFilter !== 'all') {
+        filtered = filtered.filter((p) => (p.domain_tags || []).includes(currentFilter));
+    }
+    if (currentVisibility === 'public') {
+        filtered = filtered.filter((p) => !p.is_private);
+    } else if (currentVisibility === 'private') {
+        filtered = filtered.filter((p) => p.is_private);
+    }
+
+    const address = document.getElementById('addressInput');
+    if (address) {
+        const suffix = currentFilter === 'all' ? '' : `\\${currentFilter.toUpperCase()}`;
+        const vSuffix = currentVisibility === 'all' ? '' : ` [${currentVisibility.toUpperCase()}]`;
+        address.textContent = `C:\\Eduard_Yule\\${currentLang === 'en' ? 'Software_Projects' : 'Proyectos_Software'}${suffix}${vSuffix}`;
+    }
+
+    renderProjects(filtered);
+}
+
+function filterProjects(category) {
+    currentFilter = category;
+    const btnMap = {
+        all: 'btnFilterAll', ai: 'btnFilterAI', fullstack: 'btnFilterFullstack',
+        backend: 'btnFilterBackend', devops: 'btnFilterDevops', systems: 'btnFilterSystems', mobile: 'btnFilterMobile',
+    };
+    Object.values(btnMap).forEach((id) => { const el = document.getElementById(id); if (el) el.classList.remove('active'); });
+    const active = document.getElementById(btnMap[category]);
+    if (active) active.classList.add('active');
+    applyFilters();
+}
+
+function filterVisibility(vis) {
+    currentVisibility = vis;
+    const map = { all: 'visAllBtn', public: 'visPubBtn', private: 'visPrivBtn' };
+    Object.values(map).forEach((id) => { const el = document.getElementById(id); if (el) el.classList.remove('active'); });
+    const active = document.getElementById(map[vis]);
+    if (active) active.classList.add('active');
+    applyFilters();
+}
+
 function renderProjects(projects) {
     const container = document.getElementById('projectsContainer');
     const statusCell = document.getElementById('projectsCountStatus');
     if (!container) return;
 
-    if (!projects || projects.length === 0) {
-        container.innerHTML = `
-            <div style="grid-column: 1 / -1; text-align: center; padding: 30px; color: #808080;">
-                <p style="font-size: 14px; margin-bottom: 6px;">📂 Carpeta vacía</p>
-                <p>No se encontraron proyectos para el criterio seleccionado.</p>
-            </div>
-        `;
-        if (statusCell) statusCell.textContent = '0 objeto(s) en la carpeta';
+    if (statusCell) statusCell.textContent = t('objs_status')(projects.length);
+
+    if (!projects.length) {
+        container.innerHTML = `<div style="grid-column:1/-1; text-align:center; padding:30px; color:#666;">${esc(t('empty_folder'))}</div>`;
         return;
     }
 
-    if (statusCell) {
-        statusCell.textContent = `${projects.length} objeto(s) en la carpeta (C:\\Proyectos_Software)`;
-    }
+    container.innerHTML = projects.map((p) => {
+        const links = p.links || {};
+        const badgeCls = p.is_private ? 'project-card-badge-priv' : 'project-card-badge-pub';
+        const badgeTxt = p.is_private ? t('card_priv') : t('card_pub');
+        const stTxt = p.status === 'active' ? t('card_active') : t('card_archived');
 
-    container.innerHTML = projects.map(p => `
-        <article class="win97-project-card" data-project-id="${p.id}">
+        return `
+        <article class="win97-project-card" data-project-id="${esc(p.id)}">
             <div>
                 <div class="project-card-header">
-                    <span>${p.is_private ? '🔒 PRIVADO' : (p.sub_category || 'SISTEMA')}</span>
-                    <span>${p.date || '2025-2026'}</span>
+                    <span class="${badgeCls}">${badgeTxt}</span>
+                    <span>${esc(stTxt)} • ${esc(p.date || '2026')}</span>
                 </div>
-
-                ${p.image_svg_badge ? `
-                    <div class="project-preview-wrap">
-                        ${p.image_svg_badge}
-                    </div>
-                ` : ''}
-
-                <h3 class="project-card-title">${p.title}</h3>
-
-                <p class="project-card-desc">
-                    ${p.description || p.summary_executive || p.tagline}
-                </p>
-
+                ${p.image_svg_badge ? `<div class="project-preview-wrap">${p.image_svg_badge}</div>` : ''}
+                <h3 class="project-card-title">${esc(p.title)}</h3>
+                <p class="project-card-desc">${esc(p.summary_executive || p.description || p.tagline)}</p>
                 <div class="project-card-chips">
-                    ${(p.tech_stack || []).slice(0, 4).map(t => `<span class="win97-chip">${t}</span>`).join('')}
+                    ${(p.tech_stack || []).slice(0, 4).map((tech) => `<span class="win97-chip">${esc(tech)}</span>`).join('')}
                 </div>
             </div>
-
             <div class="project-card-actions">
-                <button class="win97-btn default-btn" onclick="openProjectProperties('${p.id}')">
-                    Propiedades...
-                </button>
-                ${p.is_private ? `
-                    <span class="win97-btn" style="opacity:0.8; cursor:default; font-size:11px; padding:3px 6px; display:inline-flex; align-items:center;" title="Repositorio privado (código disponible bajo solicitud)">
-                        🔒 Privado
-                    </span>
-                ` : (p.links && p.links.github ? `
-                    <a href="${p.links.github}" target="_blank" class="win97-btn" style="text-decoration:none; display:flex; align-items:center; justify-content:center;">
-                        GitHub
-                    </a>
-                ` : '')}
+                <button class="win97-btn default-btn" onclick="openProjectProperties('${esc(p.id)}')">${esc(t('card_props'))}</button>
+                ${links.github ? `<a href="${esc(links.github)}" target="_blank" rel="noopener noreferrer" class="win97-btn" style="text-decoration:none;" title="${p.is_private ? 'Private GitHub repository' : 'Public GitHub repository'}">${esc(t('card_github'))}</a>` : ''}
+                ${links.demo ? `<a href="${esc(links.demo)}" target="_blank" rel="noopener noreferrer" class="win97-btn" style="text-decoration:none;">↗ ${esc(t('card_demo'))}</a>` : ''}
+                ${p.is_private && links.contact ? `<a href="${esc(links.contact)}" class="win97-btn" style="text-decoration:none;">✉ ${esc(t('card_request'))}</a>` : ''}
             </div>
-        </article>
-    `).join('');
+        </article>`;
+    }).join('');
 }
 
-/**
- * Renderiza la base de datos de certificaciones en formato tabla tabular clásica de Windows.
- * 
- * @param {Array<Object>} certs Lista de certificaciones acreditadas.
- */
 function renderCertificationsTable(certs) {
     const tbody = document.getElementById('certsTableBody');
     const status = document.getElementById('certsStatusCell');
     if (!tbody) return;
+    if (status) status.textContent = t('certs_total')(certs.length);
+    if (!certs.length) { tbody.innerHTML = '<tr><td colspan="4" style="text-align:center;">—</td></tr>'; return; }
 
-    if (status) status.textContent = `Total registros: ${certs.length}`;
-
-    if (!certs || certs.length === 0) {
-        tbody.innerHTML = `<tr><td colspan="4" style="text-align: center; color: #808080;">Sin registros</td></tr>`;
-        return;
-    }
-
-    tbody.innerHTML = certs.map(c => {
+    tbody.innerHTML = certs.map((c) => {
         const pdfLink = c.pdf_archive_path
-            ? `<a href="../../../${c.pdf_archive_path}" target="_blank" class="win97-table-link" style="color:#000080; font-weight:bold; margin-right:8px;">📄 Ver PDF</a>`
-            : '';
+            ? `<a href="../../../${esc(c.pdf_archive_path)}" target="_blank" rel="noopener noreferrer" class="win97-table-link" style="color:#000080; font-weight:bold; margin-right:6px;">📄 PDF</a>` : '';
         const verifyLink = c.credential_url
-            ? `<a href="${c.credential_url}" target="_blank" rel="noopener noreferrer" class="win97-table-link">🔗 Online</a>`
-            : '';
-
-        const actionLinks = (pdfLink || verifyLink) ? `${pdfLink} ${verifyLink}` : '—';
-        const dblAction = c.pdf_archive_path ? `ondblclick="window.open('../../../${c.pdf_archive_path}', '_blank')"` : '';
-
-        return `
-            <tr ${dblAction} style="cursor:pointer;" title="${c.pdf_archive_path ? 'Doble clic para abrir PDF oficial' : ''}">
-                <td><strong>${c.institution}</strong></td>
-                <td>${c.title}</td>
-                <td style="font-family: var(--win-font-mono); font-size: 10px;">${c.issue_date || 'Acreditado'} ${c.score ? `(${c.score})` : ''}</td>
-                <td>${actionLinks}</td>
-            </tr>
-        `;
+            ? `<a href="${esc(c.credential_url)}" target="_blank" rel="noopener noreferrer" class="win97-table-link">🔗 Online</a>` : '';
+        const dbl = c.pdf_archive_path ? `ondblclick="window.open('../../../${esc(c.pdf_archive_path)}', '_blank')"` : '';
+        return `<tr ${dbl} style="cursor:pointer;">
+            <td><strong>${esc(c.institution)}</strong></td>
+            <td>${esc(c.title)}</td>
+            <td style="font-family:var(--win-font-mono); font-size:10px;">${esc(c.issue_date || '')} ${c.score ? `(${esc(c.score)})` : ''}</td>
+            <td>${pdfLink}${verifyLink || (!pdfLink ? '—' : '')}</td>
+        </tr>`;
     }).join('');
 }
 
-/**
- * Filtra los proyectos del Explorador según categoría funcional.
- * Actualiza la barra de direcciones y resalta la carpeta activa.
- * 
- * @param {'all'|'ai'|'backend'|'fullstack'} category Categoría seleccionada.
- */
-function filterProjects(category) {
-    currentFilter = category;
-
-    // Actualizar botones de barra de herramientas
-    const btnMap = {
-        all: 'btnFilterAll',
-        ai: 'btnFilterAI',
-        backend: 'btnFilterBackend',
-        fullstack: 'btnFilterFullstack'
-    };
-
-    ['btnFilterAll', 'btnFilterAI', 'btnFilterBackend', 'btnFilterFullstack'].forEach(id => {
-        const btn = document.getElementById(id);
-        if (btn) btn.classList.remove('active');
-    });
-
-    const activeBtn = document.getElementById(btnMap[category]);
-    if (activeBtn) activeBtn.classList.add('active');
-
-    // Actualizar barra de direcciones
-    const address = document.getElementById('addressInput');
-    if (address) {
-        const suffix = category === 'all' ? '' : `\\${category.toUpperCase()}`;
-        address.textContent = `C:\\Eduard_Yule\\Proyectos_Software${suffix}`;
-    }
-
-    if (category === 'all') {
-        renderProjects(allSoftwareProjects);
-    } else if (category === 'ai') {
-        renderProjects(allSoftwareProjects.filter(p =>
-            p.sub_category.toLowerCase().includes('inteligencia') ||
-            (p.tech_stack || []).some(t => t.toLowerCase().includes('scikit') || t.toLowerCase().includes('ai'))
-        ));
-    } else if (category === 'backend') {
-        renderProjects(allSoftwareProjects.filter(p =>
-            p.sub_category.toLowerCase().includes('backend') ||
-            p.sub_category.toLowerCase().includes('datos') ||
-            (p.tech_stack || []).some(t => t.toLowerCase().includes('spring') || t.toLowerCase().includes('fastapi') || t.toLowerCase().includes('sql'))
-        ));
-    } else if (category === 'fullstack') {
-        renderProjects(allSoftwareProjects.filter(p =>
-            p.sub_category.toLowerCase().includes('full stack') ||
-            p.sub_category.toLowerCase().includes('reactivo') ||
-            (p.tech_stack || []).some(t => t.toLowerCase().includes('angular') || t.toLowerCase().includes('javascript'))
-        ));
-    }
-}
-
-/**
- * Refresca la vista actual de proyectos.
- */
-function refreshProjects() {
-    filterProjects(currentFilter);
-}
-
-/**
- * Abre el diálogo de Propiedades (inspector) para el proyecto seleccionado.
- * 
- * @param {string} projectId Identificador único del proyecto.
- */
 function openProjectProperties(projectId) {
-    const project = allSoftwareProjects.find(p => p.id === projectId);
+    const project = allSoftwareProjects.find((p) => p.id === projectId);
     if (!project) return;
-
     const modal = document.getElementById('projectModal');
     const content = document.getElementById('modalContentArea');
     const titlebar = document.getElementById('modalTitlebarText');
     const githubBtn = document.getElementById('modalGithubBtn');
+    const demoBtn = document.getElementById('modalDemoBtn');
+    const reqBtn = document.getElementById('modalRequestBtn');
 
-    if (titlebar) titlebar.textContent = `Propiedades de: ${project.title}`;
-
+    if (titlebar) titlebar.textContent = `${t('modal_prefix')} ${project.title}`;
+    const links = project.links || {};
     if (githubBtn) {
-        if (project.links && project.links.github) {
-            githubBtn.href = project.links.github;
-            githubBtn.style.display = 'inline-block';
-        } else {
-            githubBtn.style.display = 'none';
-        }
+        if (links.github) { githubBtn.href = links.github; githubBtn.textContent = project.is_private ? t('modal_links_gh_priv') : 'GitHub'; githubBtn.style.display = 'inline-flex'; }
+        else githubBtn.style.display = 'none';
+    }
+    if (demoBtn) {
+        if (links.demo) { demoBtn.href = links.demo; demoBtn.textContent = `↗ ${t('card_demo')}`; demoBtn.style.display = 'inline-flex'; }
+        else demoBtn.style.display = 'none';
+    }
+    if (reqBtn) {
+        if (project.is_private && links.contact) { reqBtn.href = links.contact; reqBtn.textContent = t('modal_req_access'); reqBtn.style.display = 'inline-flex'; }
+        else reqBtn.style.display = 'none';
     }
 
     if (content) {
         content.innerHTML = `
-            <!-- Tab General -->
             <div class="tab-pane active" id="modGeneral">
-                <div style="display: flex; gap: 12px; margin-bottom: 10px;">
-                    <span style="font-size: 32px;">${project.is_private ? '🔒' : '💾'}</span>
+                <div style="display:flex; gap:10px; margin-bottom:8px; align-items:center;">
+                    <span style="font-size:28px;">${project.is_private ? '🔒' : '💾'}</span>
                     <div>
-                        <h3 style="color: var(--win-navy); font-size: 13px; font-weight: bold;">${project.title}</h3>
-                        <p style="color: #666; font-size: 10px;">ID Sistema: ${project.id.toUpperCase()} • Fecha: ${project.date || '2025-2026'} ${project.is_private ? '• <strong style="color:#b45309;">🔒 Repositorio Privado</strong>' : ''}</p>
+                        <h3 style="color:var(--win-navy); font-size:13px; font-weight:bold;">${esc(project.title)}</h3>
+                        <p style="color:#555; font-size:10px;">${esc(project.sub_category || '')} • ${esc(project.date || '2026')} • ${project.is_private ? t('card_priv') : t('card_pub')}</p>
                     </div>
                 </div>
-
-                ${project.is_private ? `
-                    <fieldset class="win97-groupbox" style="margin-bottom: 8px; border-color: #b45309;">
-                        <legend style="color: #b45309; font-weight: bold;">🔒 Estado de Confidencialidad</legend>
-                        <p style="font-size: 11px; color: #78350f; line-height: 1.4;">
-                            <strong>Repositorio Privado / Confidencial.</strong><br>
-                            ${project.access_note || 'Código fuente y demostración técnica disponibles bajo solicitud profesional.'}
-                        </p>
-                    </fieldset>
-                ` : ''}
-
-                ${project.image_svg_badge ? `
-                    <div style="background: #090d14; border: 1px solid var(--win-gray-dark); margin-bottom: 10px; overflow: hidden;">
-                        ${project.image_svg_badge}
-                    </div>
-                ` : ''}
-
-                <fieldset class="win97-groupbox">
-                    <legend>Descripción Ejecutiva</legend>
-                    <p style="line-height: 1.4; font-size: 11px;">${project.description}</p>
-                </fieldset>
-
-                ${project.metrics ? `
-                    <fieldset class="win97-groupbox" style="margin-top: 6px;">
-                        <legend>Métricas de Rendimiento</legend>
-                        <p style="font-weight: bold; color: #000080;">${project.metrics}</p>
-                    </fieldset>
-                ` : ''}
+                ${project.is_private ? `<fieldset class="win97-groupbox" style="margin-bottom:8px;"><legend style="color:#92400e;">${esc(t('modal_conf_legend'))}</legend><p style="font-size:11px; color:#78350f;">${esc(project.access_note || '')}</p></fieldset>` : ''}
+                ${project.image_svg_badge ? `<div style="background:#090d14; border:1px solid var(--win-gray-dark); margin-bottom:8px; overflow:hidden;">${project.image_svg_badge}</div>` : ''}
+                <fieldset class="win97-groupbox"><legend>${esc(t('modal_desc_legend'))}</legend><p style="line-height:1.4; font-size:11px;">${esc(project.description || project.summary_executive || '')}</p></fieldset>
+                ${project.metrics ? `<fieldset class="win97-groupbox" style="margin-top:6px;"><legend>${esc(t('modal_metrics_legend'))}</legend><p style="font-weight:bold; color:#000080;">${esc(project.metrics)}</p></fieldset>` : ''}
             </div>
-
-            <!-- Tab Arquitectura -->
             <div class="tab-pane" id="modArch">
-                <fieldset class="win97-groupbox">
-                    <legend>Aspectos Clave de Arquitectura</legend>
-                    <ul style="padding-left: 18px; line-height: 1.6; font-size: 11px;">
-                        ${(project.highlights || []).map(h => `<li>${h}</li>`).join('')}
-                    </ul>
-                </fieldset>
-
-                ${project.architecture_details ? `
-                    <fieldset class="win97-groupbox" style="margin-top: 8px;">
-                        <legend>Nota Técnica del Arquitecto</legend>
-                        <p style="font-family: var(--win-font-mono); font-size: 10px; color: #003366; line-height: 1.4;">
-                            ${project.architecture_details}
-                        </p>
-                    </fieldset>
-                ` : ''}
+                <fieldset class="win97-groupbox"><legend>${esc(t('modal_arch_legend'))}</legend><ul style="padding-left:18px; line-height:1.6; font-size:11px;">${(project.highlights || []).map((h) => `<li>${esc(h)}</li>`).join('')}</ul></fieldset>
+                ${project.architecture_details ? `<fieldset class="win97-groupbox" style="margin-top:8px;"><legend>${esc(t('modal_note_legend'))}</legend><p style="font-family:var(--win-font-mono); font-size:10px; color:#003366;">${esc(project.architecture_details)}</p></fieldset>` : ''}
             </div>
-
-            <!-- Tab Tecnologías -->
             <div class="tab-pane" id="modTech">
-                <fieldset class="win97-groupbox">
-                    <legend>Dependencias & Pila Técnica</legend>
-                    <div style="display: flex; flex-wrap: wrap; gap: 4px; padding: 4px;">
-                        ${(project.tech_stack || []).map(t => `
-                            <span class="win97-chip" style="font-size: 11px; padding: 3px 6px;">📦 ${t}</span>
-                        `).join('')}
-                    </div>
-                </fieldset>
-            </div>
-        `;
+                <fieldset class="win97-groupbox"><legend>${esc(t('modal_stack_legend'))}</legend><div style="display:flex; flex-wrap:wrap; gap:4px;">${(project.tech_stack || []).map((s) => `<span class="win97-chip" style="padding:3px 6px;">📦 ${esc(s)}</span>`).join('')}</div></fieldset>
+            </div>`;
     }
-
     if (modal) modal.classList.add('active');
 }
 
-/**
- * Cierra el modal de propiedades del proyecto.
- */
-function closeProjectModal() {
-    const modal = document.getElementById('projectModal');
-    if (modal) modal.classList.remove('active');
-}
+function closeProjectModal() { const m = document.getElementById('projectModal'); if (m) m.classList.remove('active'); }
+function closeModalOnBackdrop(e) { if (e.target.id === 'projectModal') closeProjectModal(); }
 
-/**
- * Cierra modal al hacer clic en el telón de fondo.
- * @param {Event} e Evento de clic.
- */
-function closeModalOnBackdrop(e) {
-    if (e.target.id === 'projectModal') {
-        closeProjectModal();
-    }
-}
-
-/**
- * Alterna entre pestañas del diálogo modal de propiedades.
- * 
- * @param {string} paneId Identificador del panel objetivo.
- * @param {HTMLElement} btn Botón que disparó la acción.
- */
 function switchModalTab(paneId, btn) {
-    const container = btn.closest('.modal-window');
-    if (!container) return;
-
-    container.querySelectorAll('.tab-button').forEach(b => b.classList.remove('active'));
+    const c = btn.closest('.modal-window'); if (!c) return;
+    c.querySelectorAll('.tab-button').forEach((b) => b.classList.remove('active'));
     btn.classList.add('active');
-
-    container.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
-    const target = container.querySelector(`#${paneId}`);
-    if (target) target.classList.add('active');
+    c.querySelectorAll('.tab-pane').forEach((p) => p.classList.remove('active'));
+    const target = c.querySelector(`#${paneId}`); if (target) target.classList.add('active');
 }
 
-/**
- * Alterna entre pestañas de la ventana Mi PC (Perfil).
- * 
- * @param {string} paneId Identificador del panel a mostrar.
- * @param {HTMLElement} btn Botón que disparó la acción.
- */
 function switchProfileTab(paneId, btn) {
-    const windowEl = document.getElementById('winProfile');
-    if (!windowEl) return;
-
-    windowEl.querySelectorAll('.tab-button').forEach(b => b.classList.remove('active'));
+    const win = document.getElementById('winProfile'); if (!win) return;
+    win.querySelectorAll('.tab-button').forEach((b) => b.classList.remove('active'));
     btn.classList.add('active');
-
-    windowEl.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
-    const target = document.getElementById(paneId);
-    if (target) target.classList.add('active');
+    win.querySelectorAll('.tab-pane').forEach((p) => p.classList.remove('active'));
+    const target = document.getElementById(paneId); if (target) target.classList.add('active');
 }
 
-/**
- * Alterna entre Banner y Foto en el Visor Multimedia.
- * 
- * @param {string} displayId Identificador del visor objetivo ('viewBanner'|'viewPhoto').
- * @param {HTMLElement} btn Botón disparador.
- */
 function switchViewerTab(displayId, btn) {
-    const win = document.getElementById('winViewer');
-    if (!win) return;
-
-    win.querySelectorAll('.tab-button').forEach(b => b.classList.remove('active'));
+    const win = document.getElementById('winViewer'); if (!win) return;
+    win.querySelectorAll('.tab-button').forEach((b) => b.classList.remove('active'));
     btn.classList.add('active');
-
-    const viewBanner = document.getElementById('viewBanner');
-    const viewPhoto = document.getElementById('viewPhoto');
-
-    if (displayId === 'viewBanner') {
-        if (viewBanner) viewBanner.style.display = 'block';
-        if (viewPhoto) viewPhoto.style.display = 'none';
-    } else {
-        if (viewBanner) viewBanner.style.display = 'none';
-        if (viewPhoto) viewPhoto.style.display = 'block';
-    }
+    document.getElementById('viewBanner').style.display = displayId === 'viewBanner' ? 'block' : 'none';
+    document.getElementById('viewPhoto').style.display = displayId === 'viewPhoto' ? 'block' : 'none';
 }
 
+function initClock() {
+    const el = document.getElementById('systemClock'); if (!el) return;
+    const upd = () => {
+        const now = new Date();
+        let h = now.getHours();
+        const m = String(now.getMinutes()).padStart(2, '0');
+        const ap = h >= 12 ? 'PM' : 'AM';
+        h = h % 12 || 12;
+        el.textContent = `${h}:${m} ${ap}`;
+    };
+    upd(); setInterval(upd, 1000);
+}
 
-/* ==========================================================================
-   GESTOR DE VENTANAS (ARRIVAR AL FRENTE, MINIMIZAR, MAXIMIZAR, CERRAR)
-   ========================================================================== */
-
-/**
- * Abre y enfoca una ventana por su ID.
- * En pantallas móviles (<=768px) autoajusta al tamaño completo de la pantalla.
- * 
- * @param {string} winId ID de la ventana en el DOM.
- */
 function openWindow(winId) {
     const win = document.getElementById(winId);
     const tab = document.getElementById(`tab-${winId}`);
     if (!win) return;
-
     win.classList.remove('hidden-window', 'minimized');
     win.style.removeProperty('display');
     win.style.display = 'flex';
-    if (tab) {
-        tab.classList.remove('hidden-tab');
-        tab.classList.add('active');
-    }
+    if (tab) { tab.classList.remove('hidden-tab'); tab.classList.add('active'); }
     bringToFront(winId);
-
     if (window.innerWidth <= 768) {
-        win.style.top = '0px';
-        win.style.left = '0px';
-        win.style.width = '100vw';
-        win.style.height = 'calc(100vh - var(--taskbar-height))';
-        updateWindowDynamicLayout(win, window.innerWidth, window.innerHeight - 44);
-    } else {
-        const rect = win.getBoundingClientRect();
-        if (rect.width && rect.height) {
-            updateWindowDynamicLayout(win, rect.width, rect.height);
-        }
+        win.style.top = '0px'; win.style.left = '0px'; win.style.width = '100vw'; win.style.height = 'calc(100vh - var(--taskbar-height))';
     }
 }
 
-/**
- * Cierra una ventana ocultándola del escritorio y de la barra de tareas.
- * En pantallas móviles remueve las clases activas y garantiza display: none.
- * 
- * @param {string} winId ID de la ventana.
- */
 function closeWindow(winId) {
     const win = document.getElementById(winId);
     const tab = document.getElementById(`tab-${winId}`);
-    if (win) {
-        win.classList.remove('active', 'maximized');
-        win.classList.add('hidden-window');
-        win.style.setProperty('display', 'none', 'important');
-    }
-    if (tab) {
-        tab.classList.add('hidden-tab');
-        tab.classList.remove('active');
-    }
-
-    // Transferir foco a la siguiente ventana abierta visible si existe
-    const remainingOpenWindows = Array.from(document.querySelectorAll('.win97-window'))
-        .filter(w => w.id !== winId && !w.classList.contains('hidden-window') && !w.classList.contains('minimized') && w.style.display !== 'none');
-    if (remainingOpenWindows.length > 0) {
-        bringToFront(remainingOpenWindows[remainingOpenWindows.length - 1].id);
-    }
+    if (win) { win.classList.remove('active', 'maximized'); win.classList.add('hidden-window'); win.style.setProperty('display', 'none', 'important'); }
+    if (tab) { tab.classList.add('hidden-tab'); tab.classList.remove('active'); }
+    const rem = Array.from(document.querySelectorAll('.win97-window')).filter((w) => w.id !== winId && w.style.display !== 'none' && !w.classList.contains('hidden-window') && !w.classList.contains('minimized'));
+    if (rem.length) bringToFront(rem[rem.length - 1].id);
 }
 
-/**
- * Minimiza una ventana ocultándola visualmente pero manteniéndola en la barra de tareas.
- * 
- * @param {string} winId ID de la ventana.
- */
 function minimizeWindow(winId) {
     const win = document.getElementById(winId);
     const tab = document.getElementById(`tab-${winId}`);
-    if (win) {
-        win.classList.remove('active');
-        win.classList.add('minimized');
-        win.style.setProperty('display', 'none', 'important');
-    }
-    if (tab) {
-        tab.classList.remove('active');
-    }
-
-    // Transferir foco a la siguiente ventana abierta si existe
-    const remainingOpenWindows = Array.from(document.querySelectorAll('.win97-window'))
-        .filter(w => w.id !== winId && !w.classList.contains('hidden-window') && !w.classList.contains('minimized') && w.style.display !== 'none');
-    if (remainingOpenWindows.length > 0) {
-        bringToFront(remainingOpenWindows[remainingOpenWindows.length - 1].id);
-    }
+    if (win) { win.classList.remove('active'); win.classList.add('minimized'); win.style.setProperty('display', 'none', 'important'); }
+    if (tab) tab.classList.remove('active');
 }
 
-/**
- * Alterna el estado maximizado / restaurado de una ventana.
- * 
- * @param {string} winId ID de la ventana.
- */
 function maximizeWindow(winId) {
-    const win = document.getElementById(winId);
-    if (!win) return;
-
+    const win = document.getElementById(winId); if (!win) return;
     if (win.classList.contains('maximized')) {
-        // Restaurar estado anterior
-        const st = windowStates[winId] || { top: '50px', left: '100px', width: '640px', height: '480px' };
+        const st = windowStates[winId] || { top: '40px', left: '96px', width: '760px', height: '500px' };
         win.classList.remove('maximized');
-        win.style.top = st.top;
-        win.style.left = st.left;
-        win.style.width = st.width;
-        win.style.height = st.height;
-        updateWindowDynamicLayout(win, parseFloat(st.width) || 640, parseFloat(st.height) || 480);
+        Object.assign(win.style, st);
     } else {
-        // Guardar estado actual y maximizar
-        windowStates[winId] = {
-            top: win.style.top,
-            left: win.style.left,
-            width: win.style.width,
-            height: win.style.height
-        };
+        windowStates[winId] = { top: win.style.top, left: win.style.left, width: win.style.width, height: win.style.height };
         win.classList.add('maximized');
-        win.style.top = '0px';
-        win.style.left = '0px';
-        win.style.width = '100vw';
-        win.style.height = 'calc(100vh - var(--taskbar-height))';
-        const desktop = document.getElementById('desktop') || document.body;
-        updateWindowDynamicLayout(win, desktop.clientWidth, desktop.clientHeight);
+        win.style.top = '0px'; win.style.left = '0px'; win.style.width = '100vw'; win.style.height = 'calc(100vh - var(--taskbar-height))';
     }
     bringToFront(winId);
 }
 
-/**
- * Trae una ventana al frente incrementando el z-index global y actualizando el estilo de foco.
- * 
- * @param {string} winId ID de la ventana.
- */
 function bringToFront(winId) {
-    const win = document.getElementById(winId);
-    if (!win) return;
-
-    highestZIndex += 1;
-    win.style.zIndex = highestZIndex;
-
-    // Desactivar todas las demás ventanas
-    document.querySelectorAll('.win97-window').forEach(w => w.classList.remove('active'));
+    const win = document.getElementById(winId); if (!win) return;
+    highestZIndex += 1; win.style.zIndex = highestZIndex;
+    document.querySelectorAll('.win97-window').forEach((w) => w.classList.remove('active'));
     win.classList.add('active');
-    win.classList.remove('hidden-window', 'minimized');
-    win.style.removeProperty('display');
-    win.style.display = 'flex';
-
-    // Sincronizar botones de la barra de tareas
-    document.querySelectorAll('.taskbar-tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.taskbar-tab').forEach((tb) => tb.classList.remove('active'));
     const tab = document.getElementById(`tab-${winId}`);
-    if (tab) {
-        tab.classList.remove('hidden-tab');
-        tab.classList.add('active');
-    }
+    if (tab) { tab.classList.remove('hidden-tab'); tab.classList.add('active'); }
 }
 
-/**
- * Alterna el estado de una ventana al hacer clic en su pestaña de la barra de tareas.
- * 
- * @param {string} winId ID de la ventana.
- */
 function toggleWindowFromTaskbar(winId) {
-    const win = document.getElementById(winId);
-    if (!win) return;
-
-    if (win.style.display === 'none' || win.classList.contains('minimized') || win.classList.contains('hidden-window')) {
-        openWindow(winId);
-    } else if (win.classList.contains('active')) {
-        minimizeWindow(winId);
-    } else {
-        bringToFront(winId);
-    }
+    const win = document.getElementById(winId); if (!win) return;
+    if (win.style.display === 'none' || win.classList.contains('minimized') || win.classList.contains('hidden-window')) openWindow(winId);
+    else if (win.classList.contains('active')) minimizeWindow(winId);
+    else bringToFront(winId);
 }
 
-
-/* ==========================================================================
-   MOTOR DE ARRASTRE DE VENTANAS (DRAG & DROP)
-   ========================================================================== */
-
-/**
- * Inicializa el soporte para arrastrar ventanas mediante puntero (ratón o touch).
- * Aplica restricciones para mantener las ventanas dentro del área visible del escritorio.
- */
 function initDraggableWindows() {
-    const windows = document.querySelectorAll('.win97-window');
-
-    windows.forEach(win => {
-        const handle = win.querySelector('[data-drag-handle]');
-        if (!handle) return;
-
-        // Clic en cualquier parte de la ventana la trae al frente
-        win.addEventListener('pointerdown', () => {
-            bringToFront(win.id);
-        });
-
-        let isDragging = false;
-        let startX = 0;
-        let startY = 0;
-        let initialLeft = 0;
-        let initialTop = 0;
-
+    document.querySelectorAll('.win97-window').forEach((win) => {
+        const handle = win.querySelector('[data-drag-handle]'); if (!handle) return;
+        win.addEventListener('pointerdown', () => bringToFront(win.id));
+        let drag = false, sx = 0, sy = 0, il = 0, it = 0;
         handle.addEventListener('pointerdown', (e) => {
-            // Ignorar si se hizo clic en los botones de control
-            if (e.target.closest('.win97-btn-box')) return;
-            if (window.innerWidth <= 768 || win.classList.contains('maximized')) return;
-
-            isDragging = true;
-            startX = e.clientX;
-            startY = e.clientY;
-
-            const rect = win.getBoundingClientRect();
-            initialLeft = rect.left;
-            initialTop = rect.top;
-
-            handle.setPointerCapture(e.pointerId);
-            bringToFront(win.id);
+            if (e.target.closest('.win97-btn-box') || window.innerWidth <= 768 || win.classList.contains('maximized')) return;
+            drag = true; sx = e.clientX; sy = e.clientY;
+            const r = win.getBoundingClientRect(); il = r.left; it = r.top;
+            handle.setPointerCapture(e.pointerId); bringToFront(win.id);
         });
-
         handle.addEventListener('pointermove', (e) => {
-            if (!isDragging) return;
-
-            const dx = e.clientX - startX;
-            const dy = e.clientY - startY;
-
-            let newLeft = initialLeft + dx;
-            let newTop = initialTop + dy;
-
-            // Restringir a los bordes del escritorio
-            const desktop = document.getElementById('desktop') || document.body;
-            const dw = desktop.clientWidth;
-            const dh = desktop.clientHeight;
-            const maxLeft = dw - 60;
-            const maxTop = dh - 60;
-
-            newLeft = Math.max(0, Math.min(newLeft, maxLeft));
-            newTop = Math.max(0, Math.min(newTop, maxTop));
-
-            win.style.left = `${newLeft}px`;
-            win.style.top = `${newTop}px`;
-
-            // Verificación de Snap Magnético a bordes con previsualización
-            const snapGhost = document.getElementById('snapPreview');
-            const snapThreshold = 22;
+            if (!drag) return;
+            const desk = document.getElementById('desktop');
+            const dw = desk.clientWidth, dh = desk.clientHeight;
+            win.style.left = `${Math.max(0, Math.min(il + (e.clientX - sx), dw - 60))}px`;
+            win.style.top = `${Math.max(0, Math.min(it + (e.clientY - sy), dh - 60))}px`;
+            const ghost = document.getElementById('snapPreview');
             pendingSnapAction = null;
-
-            if (e.clientY <= snapThreshold) {
-                // Ajustar a pantalla completa
-                pendingSnapAction = { type: 'maximize', winId: win.id };
-                if (snapGhost) {
-                    snapGhost.style.left = '2px';
-                    snapGhost.style.top = '2px';
-                    snapGhost.style.width = `${dw - 4}px`;
-                    snapGhost.style.height = `${dh - 4}px`;
-                    snapGhost.classList.add('active');
-                }
-            } else if (e.clientX <= snapThreshold) {
-                // Ajustar a mitad izquierda
-                pendingSnapAction = { type: 'left', winId: win.id };
-                if (snapGhost) {
-                    snapGhost.style.left = '2px';
-                    snapGhost.style.top = '2px';
-                    snapGhost.style.width = `${Math.floor(dw / 2) - 4}px`;
-                    snapGhost.style.height = `${dh - 4}px`;
-                    snapGhost.classList.add('active');
-                }
-            } else if (e.clientX >= dw - snapThreshold) {
-                // Ajustar a mitad derecha
-                pendingSnapAction = { type: 'right', winId: win.id };
-                if (snapGhost) {
-                    snapGhost.style.left = `${Math.floor(dw / 2) + 2}px`;
-                    snapGhost.style.top = '2px';
-                    snapGhost.style.width = `${Math.floor(dw / 2) - 4}px`;
-                    snapGhost.style.height = `${dh - 4}px`;
-                    snapGhost.classList.add('active');
-                }
-            } else {
-                if (snapGhost) snapGhost.classList.remove('active');
-            }
+            if (e.clientY <= 18) { pendingSnapAction = { type: 'maximize', winId: win.id }; if (ghost) { Object.assign(ghost.style, { left: '2px', top: '2px', width: `${dw - 4}px`, height: `${dh - 4}px` }); ghost.classList.add('active'); } }
+            else if (e.clientX <= 18) { pendingSnapAction = { type: 'left', winId: win.id }; if (ghost) { Object.assign(ghost.style, { left: '2px', top: '2px', width: `${Math.floor(dw / 2) - 4}px`, height: `${dh - 4}px` }); ghost.classList.add('active'); } }
+            else if (e.clientX >= dw - 18) { pendingSnapAction = { type: 'right', winId: win.id }; if (ghost) { Object.assign(ghost.style, { left: `${Math.floor(dw / 2) + 2}px`, top: '2px', width: `${Math.floor(dw / 2) - 4}px`, height: `${dh - 4}px` }); ghost.classList.add('active'); } }
+            else if (ghost) ghost.classList.remove('active');
         });
-
-        const stopDrag = (e) => {
-            if (isDragging) {
-                isDragging = false;
-                try {
-                    handle.releasePointerCapture(e.pointerId);
-                } catch (_) {}
-
-                const snapGhost = document.getElementById('snapPreview');
-                if (snapGhost) snapGhost.classList.remove('active');
-
-                // Aplicar Snap pendiente
-                if (pendingSnapAction && pendingSnapAction.winId === win.id) {
-                    const desktop = document.getElementById('desktop') || document.body;
-                    const dw = desktop.clientWidth;
-                    const dh = desktop.clientHeight;
-
-                    if (pendingSnapAction.type === 'maximize') {
-                        maximizeWindow(win.id);
-                    } else if (pendingSnapAction.type === 'left') {
-                        win.classList.remove('maximized');
-                        const targetW = Math.floor(dw / 2) - 4;
-                        const targetH = dh - 4;
-                        win.style.left = '2px';
-                        win.style.top = '2px';
-                        win.style.width = `${targetW}px`;
-                        win.style.height = `${targetH}px`;
-                        updateWindowDynamicLayout(win, targetW, targetH);
-                    } else if (pendingSnapAction.type === 'right') {
-                        win.classList.remove('maximized');
-                        const targetW = Math.floor(dw / 2) - 4;
-                        const targetH = dh - 4;
-                        win.style.left = `${Math.floor(dw / 2) + 2}px`;
-                        win.style.top = '2px';
-                        win.style.width = `${targetW}px`;
-                        win.style.height = `${targetH}px`;
-                        updateWindowDynamicLayout(win, targetW, targetH);
-                    }
-                    pendingSnapAction = null;
-                }
+        const stop = (e) => {
+            if (!drag) return; drag = false;
+            try { handle.releasePointerCapture(e.pointerId); } catch (_) {}
+            const ghost = document.getElementById('snapPreview'); if (ghost) ghost.classList.remove('active');
+            if (pendingSnapAction && pendingSnapAction.winId === win.id) {
+                const desk = document.getElementById('desktop'); const dw = desk.clientWidth, dh = desk.clientHeight;
+                if (pendingSnapAction.type === 'maximize') maximizeWindow(win.id);
+                else if (pendingSnapAction.type === 'left') { win.classList.remove('maximized'); Object.assign(win.style, { left: '2px', top: '2px', width: `${Math.floor(dw / 2) - 4}px`, height: `${dh - 4}px` }); }
+                else if (pendingSnapAction.type === 'right') { win.classList.remove('maximized'); Object.assign(win.style, { left: `${Math.floor(dw / 2) + 2}px`, top: '2px', width: `${Math.floor(dw / 2) - 4}px`, height: `${dh - 4}px` }); }
+                pendingSnapAction = null;
             }
         };
-
-        handle.addEventListener('pointerup', stopDrag);
-        handle.addEventListener('pointercancel', stopDrag);
+        handle.addEventListener('pointerup', stop);
+        handle.addEventListener('pointercancel', stop);
     });
 }
 
-
-/* ==========================================================================
-   ICONOS DEL ESCRITORIO
-   ========================================================================== */
-
-/**
- * Inicializa los eventos de selección y doble clic para los iconos del escritorio.
- */
-function initDesktopIcons() {
-    const icons = document.querySelectorAll('.desktop-icon');
-
-    icons.forEach(icon => {
-        // Selección al hacer clic simple (y abrir inmediatamente en móvil)
-        icon.addEventListener('click', (e) => {
-            icons.forEach(i => i.classList.remove('active-icon'));
-            icon.classList.add('active-icon');
-
-            if (window.innerWidth <= 768) {
-                const winTarget = icon.getAttribute('data-window');
-                if (winTarget) {
-                    openWindow(winTarget);
-                }
-            }
-        });
-
-        // Doble clic abre la ventana asociada
-        icon.addEventListener('dblclick', () => {
-            const winTarget = icon.getAttribute('data-window');
-            if (winTarget) {
-                openWindow(winTarget);
-            }
-        });
-
-        // Soporte táctil / tecla Enter
-        icon.addEventListener('keydown', (e) => {
-            if (e.key === 'Enter') {
-                const winTarget = icon.getAttribute('data-window');
-                if (winTarget) openWindow(winTarget);
-            }
-        });
-    });
-}
-
-
-/* ==========================================================================
-   MENÚ INICIO & DIÁLOGOS RETRO
-   ========================================================================== */
-
-/**
- * Alterna la visibilidad del Menú Inicio clásico de Windows 97.
- */
-function toggleStartMenu() {
-    const menu = document.getElementById('startMenu');
-    const btn = document.getElementById('startButton');
-    if (!menu || !btn) return;
-
-    menu.classList.toggle('active');
-    btn.classList.toggle('active');
-}
-
-/**
- * Cierra menús contextuales al hacer clic fuera de ellos.
- */
-function initClickOutside() {
-    document.addEventListener('click', (e) => {
-        const startMenu = document.getElementById('startMenu');
-        const startBtn = document.getElementById('startButton');
-
-        if (startMenu && startMenu.classList.contains('active')) {
-            if (!startMenu.contains(e.target) && !startBtn.contains(e.target)) {
-                startMenu.classList.remove('active');
-                startBtn.classList.remove('active');
-            }
-        }
-    });
-}
-
-/**
- * Alterna el fondo de pantalla del escritorio entre paletas icónicas de la era 90s.
- */
-function toggleDesktopWallpaper() {
-    const themes = ['theme-classic-teal', 'theme-clouds', 'theme-slate', 'theme-matrix'];
-    const currentTheme = themes.find(t => document.body.classList.contains(t)) || 'theme-classic-teal';
-    const nextIndex = (themes.indexOf(currentTheme) + 1) % themes.length;
-
-    themes.forEach(t => document.body.classList.remove(t));
-    document.body.classList.add(themes[nextIndex]);
-}
-
-/**
- * Muestra el diálogo clásico "Acerca de Windows / Eduard Criollo Yule".
- */
-function showAboutDialog() {
-    alert(
-        "Microsoft Windows 97 Professional\n" +
-        "Portafolio Arquitectónico de Eduard Criollo Yule\n\n" +
-        "• Especialidad: Full Stack Developer & AI Specialist\n" +
-        "• Dominio: Spring Boot, Angular, FastAPI, Machine Learning\n" +
-        "• Idioma: Inglés C1 CEFR (Oxford University Press)\n" +
-        "• Universidad Autónoma de Occidente • Cali, Colombia\n\n" +
-        "Copyright © 2026 Eduard Criollo Yule. Todos los derechos reservados."
-    );
-}
-
-/**
- * Muestra el diálogo clásico de confirmación de apagado.
- */
-function showShutdownDialog() {
-    const ok = confirm("¿Desea apagar el sistema y regresar al Portal Principal de Software?");
-    if (ok) {
-        window.location.href = '../../../index.html';
-    }
-}
-
-
-/* ==========================================================================
-   MOTOR DE REDIMENSIONAMIENTO LIBRE & AUTODISPOSICIÓN DE VENTANAS
-   ========================================================================== */
-
-let pendingSnapAction = null; // 'left' | 'right' | 'top' | null
-
-/**
- * Adapta dinámicamente las propiedades de texto, escala tipográfica, espaciado y
- * límites verticales de las ventanas en función de sus dimensiones de alto y ancho reales.
- * 
- * @param {HTMLElement} win Elemento de la ventana.
- * @param {number} [width] Ancho actual en px.
- * @param {number} [height] Alto actual en px.
- */
-function updateWindowDynamicLayout(win, width, height) {
-    if (!win) return;
-
-    // En pantallas táctiles o móviles, fijar escala legible sin recorte forzado
-    if (window.innerWidth <= 768) {
-        win.style.setProperty('--win-w', '100vw');
-        win.style.setProperty('--win-h', 'calc(100vh - var(--taskbar-height))');
-        win.style.setProperty('--win-scale', '1');
-        win.style.setProperty('--win-font-base', '12px');
-        win.style.setProperty('--win-font-sm', '10.5px');
-        win.style.setProperty('--win-font-lg', '13.5px');
-        win.style.setProperty('--win-line-height', '1.45');
-        win.style.setProperty('--project-desc-lines', '8');
-        return;
-    }
-
-    const w = width || win.offsetWidth;
-    const h = height || win.offsetHeight;
-    if (!w || !h) return;
-
-    // Factor de escala armónico considerando tanto ancho como alto
-    const scaleW = w / 640;
-    const scaleH = h / 450;
-    const scale = Math.min(1.3, Math.max(0.85, (scaleW * 0.45 + scaleH * 0.55)));
-
-    const baseFontSize = (11 * scale).toFixed(1);
-    const smFontSize = (10 * scale).toFixed(1);
-    const lgFontSize = (12 * scale).toFixed(1);
-    const lineHeight = (1.4 * Math.min(1.25, Math.max(0.9, scaleH))).toFixed(2);
-
-    // Cantidad de líneas permitidas en descripciones antes de recorte según altura
-    let descLines = 3;
-    if (h >= 620) descLines = 8;
-    else if (h >= 500) descLines = 5;
-    else if (h >= 400) descLines = 3;
-    else descLines = 2;
-
-    win.style.setProperty('--win-w', `${w}px`);
-    win.style.setProperty('--win-h', `${h}px`);
-    win.style.setProperty('--win-scale', scale.toFixed(3));
-    win.style.setProperty('--win-font-base', `${baseFontSize}px`);
-    win.style.setProperty('--win-font-sm', `${smFontSize}px`);
-    win.style.setProperty('--win-font-lg', `${lgFontSize}px`);
-    win.style.setProperty('--win-line-height', lineHeight);
-    win.style.setProperty('--project-desc-lines', descLines);
-}
-
-/**
- * Inicializa tiradores interactivos de redimensionamiento (8 direcciones) en cada ventana.
- * Permite al usuario estirar y redimensionar libremente desde cualquier borde o esquina.
- */
 function initResizableWindows() {
-    const windows = document.querySelectorAll('.win97-window');
-    const directions = ['t', 'b', 'l', 'r', 'tl', 'tr', 'bl', 'br'];
-
-    windows.forEach(win => {
-        // Inicializar escala y variables dinámicas
-        const rectInit = win.getBoundingClientRect();
-        if (rectInit.width && rectInit.height) {
-            updateWindowDynamicLayout(win, rectInit.width, rectInit.height);
-        }
-
-        // Evitar duplicar resizers si ya existen
+    const dirs = ['t', 'b', 'l', 'r', 'tl', 'tr', 'bl', 'br'];
+    document.querySelectorAll('.win97-window').forEach((win) => {
         if (win.querySelector('.win97-resizer')) return;
-
-        directions.forEach(dir => {
-            const resizer = document.createElement('div');
-            resizer.className = `win97-resizer resizer-${dir}`;
-            resizer.setAttribute('data-direction', dir);
-            win.appendChild(resizer);
-
-            resizer.addEventListener('pointerdown', (e) => {
+        dirs.forEach((dir) => {
+            const rs = document.createElement('div');
+            rs.className = `win97-resizer resizer-${dir}`;
+            win.appendChild(rs);
+            rs.addEventListener('pointerdown', (e) => {
                 if (window.innerWidth <= 768 || win.classList.contains('maximized')) return;
-                e.stopPropagation();
-
-                bringToFront(win.id);
-                document.body.classList.add('is-resizing');
-
-                const rect = win.getBoundingClientRect();
-                const startX = e.clientX;
-                const startY = e.clientY;
-                const startWidth = rect.width;
-                const startHeight = rect.height;
-                const startLeft = rect.left;
-                const startTop = rect.top;
-
-                const minW = 320;
-                const minH = 200;
-                const desktop = document.getElementById('desktop') || document.body;
-                const maxW = desktop.clientWidth;
-                const maxH = desktop.clientHeight;
-
-                resizer.setPointerCapture(e.pointerId);
-
-                const onPointerMove = (moveEvt) => {
-                    const dx = moveEvt.clientX - startX;
-                    const dy = moveEvt.clientY - startY;
-
-                    let currentW = startWidth;
-                    let currentH = startHeight;
-
-                    // Ajuste horizontal
-                    if (dir.includes('r')) {
-                        const newWidth = Math.max(minW, Math.min(startWidth + dx, maxW - startLeft));
-                        win.style.width = `${newWidth}px`;
-                        currentW = newWidth;
-                    } else if (dir.includes('l')) {
-                        const newWidth = Math.max(minW, startWidth - dx);
-                        if (newWidth > minW || dx < 0) {
-                            const newLeft = Math.max(0, startLeft + (startWidth - newWidth));
-                            win.style.width = `${newWidth}px`;
-                            win.style.left = `${newLeft}px`;
-                            currentW = newWidth;
-                        }
-                    }
-
-                    // Ajuste vertical
-                    if (dir.includes('b')) {
-                        const newHeight = Math.max(minH, Math.min(startHeight + dy, maxH - startTop));
-                        win.style.height = `${newHeight}px`;
-                        currentH = newHeight;
-                    } else if (dir.includes('t')) {
-                        const newHeight = Math.max(minH, startHeight - dy);
-                        if (newHeight > minH || dy < 0) {
-                            const newTop = Math.max(0, startTop + (startHeight - newHeight));
-                            win.style.height = `${newHeight}px`;
-                            win.style.top = `${newTop}px`;
-                            currentH = newHeight;
-                        }
-                    }
-
-                    // Autoajuste dinámico de texto y estructura vertical en tiempo real
-                    updateWindowDynamicLayout(win, currentW, currentH);
+                e.stopPropagation(); bringToFront(win.id);
+                const r = win.getBoundingClientRect();
+                const sx = e.clientX, sy = e.clientY, sw = r.width, sh = r.height, sl = r.left, st = r.top;
+                rs.setPointerCapture(e.pointerId);
+                const move = (m) => {
+                    const dx = m.clientX - sx, dy = m.clientY - sy;
+                    if (dir.includes('r')) win.style.width = `${Math.max(320, sw + dx)}px`;
+                    if (dir.includes('l')) { const nw = Math.max(320, sw - dx); win.style.width = `${nw}px`; win.style.left = `${Math.max(0, sl + (sw - nw))}px`; }
+                    if (dir.includes('b')) win.style.height = `${Math.max(220, sh + dy)}px`;
+                    if (dir.includes('t')) { const nh = Math.max(220, sh - dy); win.style.height = `${nh}px`; win.style.top = `${Math.max(0, st + (sh - nh))}px`; }
                 };
-
-                const onPointerUp = (upEvt) => {
-                    document.body.classList.remove('is-resizing');
-                    try {
-                        resizer.releasePointerCapture(upEvt.pointerId);
-                    } catch (_) {}
-                    resizer.removeEventListener('pointermove', onPointerMove);
-                    resizer.removeEventListener('pointerup', onPointerUp);
-                    resizer.removeEventListener('pointercancel', onPointerUp);
-                };
-
-                resizer.addEventListener('pointermove', onPointerMove);
-                resizer.addEventListener('pointerup', onPointerUp);
-                resizer.addEventListener('pointercancel', onPointerUp);
+                const up = (u) => { try { rs.releasePointerCapture(u.pointerId); } catch (_) {} rs.removeEventListener('pointermove', move); rs.removeEventListener('pointerup', up); };
+                rs.addEventListener('pointermove', move); rs.addEventListener('pointerup', up);
             });
         });
     });
 }
 
-/**
- * Inicializa escuchadores para Autoajuste y Snapping magnético a los bordes de la pantalla.
- */
+function initDesktopIcons() {
+    const icons = document.querySelectorAll('.desktop-icon');
+    icons.forEach((icon) => {
+        icon.addEventListener('click', () => {
+            icons.forEach((i) => i.classList.remove('active-icon'));
+            icon.classList.add('active-icon');
+            if (window.innerWidth <= 768 && icon.dataset.window) openWindow(icon.dataset.window);
+        });
+        icon.addEventListener('dblclick', () => { if (icon.dataset.window) openWindow(icon.dataset.window); });
+        icon.addEventListener('keydown', (e) => { if (e.key === 'Enter' && icon.dataset.window) openWindow(icon.dataset.window); });
+    });
+}
+
+function toggleStartMenu() {
+    document.getElementById('startMenu')?.classList.toggle('active');
+    document.getElementById('startButton')?.classList.toggle('active');
+}
+
+function initClickOutside() {
+    document.addEventListener('click', (e) => {
+        const sm = document.getElementById('startMenu'), sb = document.getElementById('startButton');
+        if (sm && sm.classList.contains('active') && !sm.contains(e.target) && !sb.contains(e.target)) {
+            sm.classList.remove('active'); sb.classList.remove('active');
+        }
+        const cm = document.getElementById('taskbarContextMenu'), lb = document.getElementById('btnWindowLayouts');
+        if (cm && cm.classList.contains('active') && !cm.contains(e.target) && (!lb || !lb.contains(e.target))) {
+            cm.classList.remove('active'); lb?.classList.remove('active');
+        }
+    });
+}
+
 function initWindowSnappingAndLayouts() {
-    // 1. Doble clic en titlebar para maximizar/restaurar
-    document.querySelectorAll('.win97-titlebar').forEach(tb => {
+    document.querySelectorAll('.win97-titlebar').forEach((tb) => {
         tb.addEventListener('dblclick', (e) => {
             if (e.target.closest('.win97-btn-box')) return;
-            const win = tb.closest('.win97-window');
-            if (win) maximizeWindow(win.id);
+            const win = tb.closest('.win97-window'); if (win) maximizeWindow(win.id);
         });
     });
-
-    // 2. Clic derecho en el escritorio o barra de tareas para abrir menú contextual
-    const taskbar = document.querySelector('.win97-taskbar');
-    const desktop = document.getElementById('desktop');
-
-    if (taskbar) {
-        taskbar.addEventListener('contextmenu', (e) => {
-            if (e.target.closest('.taskbar-tab') || e.target.closest('.start-button')) return;
-            e.preventDefault();
-            openTaskbarContextMenu(e.clientX, e.clientY);
-        });
-    }
-
-    if (desktop) {
-        desktop.addEventListener('contextmenu', (e) => {
-            if (e.target.closest('.win97-window') || e.target.closest('.desktop-icon')) return;
-            e.preventDefault();
-            openTaskbarContextMenu(e.clientX, e.clientY);
-        });
-    }
-
-    // 3. Autoajuste responsivo al cambiar tamaño de la pantalla
-    window.addEventListener('resize', debounceAutoAdjustWindows, 150);
 }
 
-/**
- * Muestra el menú contextual de disposición de ventanas en coordenadas de pantalla.
- */
-function openTaskbarContextMenu(x, y) {
-    const menu = document.getElementById('taskbarContextMenu');
-    if (!menu) return;
-
-    // Calcular límites para que no desborde la pantalla
-    const menuWidth = 210;
-    const menuHeight = 190;
-    const maxX = window.innerWidth - menuWidth - 5;
-    const maxY = window.innerHeight - menuHeight - 35;
-
-    const posX = Math.max(5, Math.min(x, maxX));
-    const posY = Math.max(5, Math.min(y, maxY));
-
-    menu.style.left = `${posX}px`;
-    menu.style.top = `${posY}px`;
-    menu.classList.add('active');
-}
-
-/**
- * Alterna el menú contextual desde el botón Organizar en la barra de tareas.
- */
 function toggleTaskbarContextMenu(e) {
     e.stopPropagation();
-    const menu = document.getElementById('taskbarContextMenu');
-    const btn = document.getElementById('btnWindowLayouts');
-    if (!menu) return;
-
-    if (menu.classList.contains('active')) {
-        menu.classList.remove('active');
-        if (btn) btn.classList.remove('active');
-    } else {
-        const rect = btn.getBoundingClientRect();
-        openTaskbarContextMenu(rect.left, rect.top - 195);
-        if (btn) btn.classList.add('active');
+    const cm = document.getElementById('taskbarContextMenu'), btn = document.getElementById('btnWindowLayouts');
+    if (!cm) return;
+    if (cm.classList.contains('active')) { cm.classList.remove('active'); btn?.classList.remove('active'); }
+    else {
+        const r = btn.getBoundingClientRect();
+        cm.style.left = `${Math.max(5, Math.min(r.left, window.innerWidth - 210))}px`;
+        cm.style.top = `${Math.max(5, r.top - 180)}px`;
+        cm.classList.add('active'); btn?.classList.add('active');
     }
 }
 
-/**
- * Cierra el menú contextual al hacer clic fuera.
- */
-document.addEventListener('click', (e) => {
-    const menu = document.getElementById('taskbarContextMenu');
-    const btn = document.getElementById('btnWindowLayouts');
-    if (menu && menu.classList.contains('active')) {
-        if (!menu.contains(e.target) && (!btn || !btn.contains(e.target))) {
-            menu.classList.remove('active');
-            if (btn) btn.classList.remove('active');
-        }
-    }
-});
-
-/**
- * Obtiene todas las ventanas visibles actualmente en el escritorio.
- * @returns {Array<HTMLElement>}
- */
 function getVisibleWindows() {
-    return Array.from(document.querySelectorAll('.win97-window')).filter(w =>
-        w.style.display !== 'none' && !w.classList.contains('minimized')
-    );
+    return Array.from(document.querySelectorAll('.win97-window')).filter((w) => w.style.display !== 'none' && !w.classList.contains('minimized'));
 }
 
-/**
- * Dispone todas las ventanas abiertas en Cascada clásica de Windows 97.
- */
 function cascadeWindows() {
-    const menu = document.getElementById('taskbarContextMenu');
-    if (menu) menu.classList.remove('active');
-
-    let wins = getVisibleWindows();
-    if (wins.length === 0) {
-        openWindow('winProfile');
-        openWindow('winProjects');
-        wins = getVisibleWindows();
-    }
-
-    const desktop = document.getElementById('desktop') || document.body;
-    const dw = desktop.clientWidth;
-    const dh = desktop.clientHeight;
-
-    const targetW = Math.max(380, Math.min(680, Math.floor(dw * 0.72)));
-    const targetH = Math.max(260, Math.min(480, Math.floor(dh * 0.70)));
-
-    wins.forEach((w, idx) => {
-        w.classList.remove('maximized');
-        const offset = 26 * idx;
-        const left = Math.min(25 + offset, dw - targetW - 10);
-        const top = Math.min(20 + offset, dh - targetH - 10);
-
-        w.style.left = `${Math.max(10, left)}px`;
-        w.style.top = `${Math.max(10, top)}px`;
-        w.style.width = `${targetW}px`;
-        w.style.height = `${targetH}px`;
-        bringToFront(w.id);
-        updateWindowDynamicLayout(w, targetW, targetH);
-    });
+    document.getElementById('taskbarContextMenu')?.classList.remove('active');
+    const desk = document.getElementById('desktop'), dw = desk.clientWidth, dh = desk.clientHeight;
+    let wins = getVisibleWindows(); if (!wins.length) { openWindow('winProfile'); openWindow('winProjects'); wins = getVisibleWindows(); }
+    wins.forEach((w, i) => { w.classList.remove('maximized'); Object.assign(w.style, { left: `${24 + i * 26}px`, top: `${20 + i * 26}px`, width: `${Math.min(720, dw - 80)}px`, height: `${Math.min(500, dh - 60)}px` }); bringToFront(w.id); });
 }
-
-/**
- * Dispone las ventanas abiertas en Mosaico Horizontal (apiladas verticalmente en renglones).
- */
 function tileWindowsHorizontally() {
-    const menu = document.getElementById('taskbarContextMenu');
-    if (menu) menu.classList.remove('active');
-
-    let wins = getVisibleWindows();
-    if (wins.length === 0) {
-        openWindow('winProfile');
-        openWindow('winProjects');
-        wins = getVisibleWindows();
-    }
-
-    const desktop = document.getElementById('desktop') || document.body;
-    const dw = desktop.clientWidth;
-    const dh = desktop.clientHeight;
-    const count = wins.length;
-    const rowH = Math.floor(dh / count);
-
-    wins.forEach((w, idx) => {
-        w.classList.remove('maximized');
-        w.style.left = '4px';
-        w.style.top = `${idx * rowH + 2}px`;
-        w.style.width = `${dw - 8}px`;
-        w.style.height = `${rowH - 4}px`;
-        updateWindowDynamicLayout(w, dw - 8, rowH - 4);
-    });
+    document.getElementById('taskbarContextMenu')?.classList.remove('active');
+    const desk = document.getElementById('desktop'), dw = desk.clientWidth, dh = desk.clientHeight;
+    const wins = getVisibleWindows(); if (!wins.length) return;
+    const rh = Math.floor(dh / wins.length);
+    wins.forEach((w, i) => { w.classList.remove('maximized'); Object.assign(w.style, { left: '4px', top: `${i * rh + 2}px`, width: `${dw - 8}px`, height: `${rh - 4}px` }); });
 }
-
-/**
- * Dispone las ventanas abiertas en Mosaico Vertical (columnas paralelas lado a lado).
- */
 function tileWindowsVertically() {
-    const menu = document.getElementById('taskbarContextMenu');
-    if (menu) menu.classList.remove('active');
-
-    let wins = getVisibleWindows();
-    if (wins.length === 0) {
-        openWindow('winProfile');
-        openWindow('winProjects');
-        wins = getVisibleWindows();
-    }
-
-    const desktop = document.getElementById('desktop') || document.body;
-    const dw = desktop.clientWidth;
-    const dh = desktop.clientHeight;
-    const count = wins.length;
-    const colW = Math.floor(dw / count);
-
-    wins.forEach((w, idx) => {
-        w.classList.remove('maximized');
-        w.style.left = `${idx * colW + 2}px`;
-        w.style.top = '4px';
-        w.style.width = `${colW - 4}px`;
-        w.style.height = `${dh - 8}px`;
-        updateWindowDynamicLayout(w, colW - 4, dh - 8);
-    });
+    document.getElementById('taskbarContextMenu')?.classList.remove('active');
+    const desk = document.getElementById('desktop'), dw = desk.clientWidth, dh = desk.clientHeight;
+    const wins = getVisibleWindows(); if (!wins.length) return;
+    const cw = Math.floor(dw / wins.length);
+    wins.forEach((w, i) => { w.classList.remove('maximized'); Object.assign(w.style, { left: `${i * cw + 2}px`, top: '4px', width: `${cw - 4}px`, height: `${dh - 8}px` }); });
 }
-
-/**
- * Autoajusta la ventana activa al centro de la pantalla con dimensiones óptimas.
- */
 function autoFitActiveWindow() {
-    const menu = document.getElementById('taskbarContextMenu');
-    if (menu) menu.classList.remove('active');
-
-    const activeWin = document.querySelector('.win97-window.active') || getVisibleWindows()[0];
-    if (!activeWin) {
-        openWindow('winProjects');
-        return;
-    }
-
-    const desktop = document.getElementById('desktop') || document.body;
-    const dw = desktop.clientWidth;
-    const dh = desktop.clientHeight;
-
-    const optW = Math.max(340, Math.min(840, Math.floor(dw * 0.78)));
-    const optH = Math.max(260, Math.min(540, Math.floor(dh * 0.75)));
-
-    activeWin.classList.remove('maximized');
-    activeWin.style.width = `${optW}px`;
-    activeWin.style.height = `${optH}px`;
-    activeWin.style.left = `${Math.floor((dw - optW) / 2)}px`;
-    activeWin.style.top = `${Math.floor((dh - optH) / 2)}px`;
-    bringToFront(activeWin.id);
-    updateWindowDynamicLayout(activeWin, optW, optH);
+    document.getElementById('taskbarContextMenu')?.classList.remove('active');
+    const w = document.querySelector('.win97-window.active') || getVisibleWindows()[0]; if (!w) return;
+    const desk = document.getElementById('desktop'), ow = Math.min(880, Math.floor(desk.clientWidth * 0.82)), oh = Math.min(580, Math.floor(desk.clientHeight * 0.8));
+    w.classList.remove('maximized');
+    Object.assign(w.style, { width: `${ow}px`, height: `${oh}px`, left: `${Math.floor((desk.clientWidth - ow) / 2)}px`, top: `${Math.floor((desk.clientHeight - oh) / 2)}px` });
 }
-
-/**
- * Minimiza todas las ventanas visibles para mostrar el escritorio limpio.
- */
-function minimizeAllWindows() {
-    const menu = document.getElementById('taskbarContextMenu');
-    if (menu) menu.classList.remove('active');
-
-    getVisibleWindows().forEach(w => minimizeWindow(w.id));
+function minimizeAllWindows() { document.getElementById('taskbarContextMenu')?.classList.remove('active'); getVisibleWindows().forEach((w) => minimizeWindow(w.id)); }
+function restoreAllWindows() { document.getElementById('taskbarContextMenu')?.classList.remove('active'); document.querySelectorAll('.taskbar-tab:not(.hidden-tab)').forEach((tb) => openWindow(tb.id.replace('tab-', ''))); }
+function toggleDesktopWallpaper() {
+    const themes = ['theme-classic-teal', 'theme-clouds', 'theme-slate', 'theme-matrix'];
+    const cur = themes.find((x) => document.body.classList.contains(x)) || themes[0];
+    document.body.classList.remove(...themes);
+    document.body.classList.add(themes[(themes.indexOf(cur) + 1) % themes.length]);
 }
-
-/**
- * Restaura todas las ventanas abiertas en la barra de tareas.
- */
-function restoreAllWindows() {
-    const menu = document.getElementById('taskbarContextMenu');
-    if (menu) menu.classList.remove('active');
-
-    document.querySelectorAll('.taskbar-tab:not(.hidden-tab)').forEach(tab => {
-        const winId = tab.id.replace('tab-', '');
-        openWindow(winId);
-    });
-}
-
-/**
- * Evita desbordamiento de ventanas cuando se modifica la resolución del navegador.
- */
-function debounceAutoAdjustWindows() {
-    const desktop = document.getElementById('desktop');
-    if (!desktop) return;
-    const dw = desktop.clientWidth;
-    const dh = desktop.clientHeight;
-
-    if (window.innerWidth <= 768) {
-        document.querySelectorAll('.win97-window').forEach(w => {
-            if (w.style.display !== 'none') {
-                w.style.top = '0px';
-                w.style.left = '0px';
-                w.style.width = '100vw';
-                w.style.height = 'calc(100vh - var(--taskbar-height))';
-                updateWindowDynamicLayout(w, dw, dh);
-            }
-        });
-        return;
-    }
-
-    document.querySelectorAll('.win97-window').forEach(w => {
-        if (w.classList.contains('maximized')) {
-            updateWindowDynamicLayout(w, dw, dh);
-            return;
-        }
-        const rect = w.getBoundingClientRect();
-        if (rect.right > dw) {
-            const newLeft = Math.max(0, dw - rect.width - 10);
-            w.style.left = `${newLeft}px`;
-        }
-        if (rect.bottom > dh) {
-            const newTop = Math.max(0, dh - rect.height - 10);
-            w.style.top = `${newTop}px`;
-        }
-        updateWindowDynamicLayout(w, rect.width, rect.height);
-    });
-}
+function showAboutDialog() { alert(t('about_text')); }
+function showShutdownDialog() { if (confirm(t('shutdown_text'))) goToPortal(); }

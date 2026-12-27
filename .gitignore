@@ -28,3 +28,9 @@ temp/
 
 # Paquete desacoplado de Artes Creativas (reservado para repositorio independiente)
 export_creative_arts/
+
+# Fotografías DSLR crudas de alta resolución (se conservan en local; web/PDF usan data/img/optimized/)
+data/img/Yo-CV/
+data/img/FotoPerfil_*.JPG
+data/img/FotoPerfil_*.jpg
+data/img/banner.jpg
